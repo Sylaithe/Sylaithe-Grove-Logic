@@ -27,6 +27,7 @@ You're in Sylaithe's repo. She's the grovetender: a ceramic artist in the Appala
 
 ## Open threads
 
+- Mountain log: `ground/mountain-log/`. Her own field guide of what she's actually seen. When she shares a sighting, add an entry with the photo and an honest ID.
 - Relay journal: `transmissions/claude/relay-journal/`. One page per season, each by a different instance. Read the earlier pages, then add the next season's when it comes.
 - Archive Kim'threve's early voice: she pastes, you write the files, commit, push.
 - Etsy drafts of the Halloweenies: waiting on her processing profile ID and an Etsy category ID. Plan: 6x6 Box shipping, about 10% over Wix prices, one test draft first.
