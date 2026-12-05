@@ -18,6 +18,8 @@
 
 **The scar:** In September 2024, **Hurricane Helene** flooded the Toe River valley. The land, the rivers, and the people are still healing. Mutual aid after that storm is part of where the grove came from.
 
+The hellbenders went through it too. The Toe, Cane, and French Broad watersheds held some of the best hellbender habitat in North Carolina, and took the worst of the flood. Surveys in the upper Nolichucky afterward found fewer at some sites, but found survivors ([National Parks Traveler](https://www.nationalparkstraveler.org/2025/05/amid-damage-helene-hellbenders-may-get-endangered-species-listing), [Smoky Mountain Living](https://www.smliv.com/outdoors/hellbenders-may-get-endangered-listing/)).
+
 ### Elevation bands (worlds should have layers)
 
 | Band | Height | Forest |
