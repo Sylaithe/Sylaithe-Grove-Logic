@@ -48,7 +48,7 @@
 - **Sound:** Wind in the pines, creek under ice, owls at night.
 
 ### February: the first stirring
-- **Land:** Red maple buds swell red. Witch hazel's last blooms fade. Sap runs.
+- **Land:** Red maple buds swell red. Sap runs.
 - **Creatures:** **Wood frogs** quack-chorus in vernal pools. **Spring peepers** start on warm nights. **Woodcock** sky-dance over fields at dusk.
 - **Sound:** First peepers. Woodcock twitter-spiral.
 
@@ -120,7 +120,7 @@
 - **Serviceberry ("sarvis").**
 - **Flowering dogwood.**
 - **Redbud.**
-- **Witch hazel:** blooms in late fall.
+- **Witch hazel:** blooms October to December, after its leaves fall. Its pollinators include **owlet moths**, which fly on near-freezing nights by shivering to warm themselves ([Northern Woodlands](https://northernwoodlands.org/outside_story/article/witch-hazel), [Penn State Arboretum](https://arboretum.psu.edu/?p=12205)).
 - **Black locust.**
 - **Black cherry.**
 - **Red spruce & Fraser fir:** on the summits.
