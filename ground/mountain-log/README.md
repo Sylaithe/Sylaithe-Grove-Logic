@@ -20,7 +20,7 @@ Species names are best identifications from photos. Each one says how sure it is
 - **Lives:** along creeks, seeps, and damp woods. Common in the Blue Ridge.
 - **ID note:** identified from the photo. Very likely this species, though two-lined salamanders can be tricky to tell apart.
 
-### Wood frog *(likely)*
+### Wood frog *(confirmed by Sylaithe)*
 *Lithobates sylvaticus*
 
 ![A tan-brown frog with a ridge down each side of its back, sitting on a mossy log](photos/wood-frog.jpg)
@@ -29,7 +29,6 @@ Species names are best identifications from photos. Each one says how sure it is
 - **Looks like:** warm tan-brown, a raised ridge along each side of the back, banded hind legs.
 - **Lives:** forest floor; breeds in vernal pools in late winter, the first frogs to call.
 - **Wonder:** wood frogs can freeze nearly solid in winter and thaw back to life in spring.
-- **ID note:** the dark "robber's mask" through the eye that confirms a wood frog isn't clearly visible from this angle.
 
 ---
 
@@ -46,13 +45,14 @@ Species names are best identifications from photos. Each one says how sure it is
 - **Looks like:** one of North America's largest moths. Gray-olive wings with orange veins and cream spots; a fuzzy orange body striped with cream.
 - **Life:** adults don't eat and live only about a week. Their caterpillar is the huge, harmless, horned **hickory horned devil**, which feeds on walnut, hickory, and sweetgum.
 
-### Possibly a hatchling hickory horned devil *(uncertain)*
+### Hickory horned devil, newly hatched *(confirmed by Sylaithe)*
+*Citheronia regalis*, the regal moth's caterpillar
 
 ![A tiny black spiny caterpillar beside a pale egg](photos/hatchling-caterpillar.jpg)
 
 - **Seen:** just hatched, next to its pale egg.
-- **Looks like:** tiny, black, with long branched spines.
-- **ID note:** a guess. Newly hatched regal moth caterpillars look like this, but many caterpillars are hard to tell apart this young.
+- **Looks like:** tiny, black, with long branched spines. It will grow into a huge green caterpillar with orange horns.
+- **The story:** these are the regal moth's children. She laid her eggs on the porch, took one last glide, and died there. Sylaithe carried the hatchlings to the trunk of a hickory tree, their food plant.
 
 ### Giant leopard moth caterpillar *(likely)*
 *Hypercompe scribonia*
@@ -67,15 +67,14 @@ Species names are best identifications from photos. Each one says how sure it is
 
 ## Spiders
 
-### Lichen-colored orbweaver *(possibly the giant lichen orbweaver)*
-*Araneus bicentenarius?*
+### Giant lichen orbweaver *(confirmed by Sylaithe)*
+*Araneus bicentenarius*
 
 ![A spider patterned in pale green, white, and black, with banded legs](photos/lichen-orbweaver-1.jpg)
 ![The same spider from another angle, its abdomen mottled like lichen](photos/lichen-orbweaver-2.jpg)
 
 - **Seen:** at night, on a wooden wall.
 - **Looks like:** a round abdomen mottled pale green, white, and black, exactly like lichen on bark, with boldly banded legs.
-- **ID note:** the lichen camouflage fits the giant lichen orbweaver, but a few orbweavers look similar. Treat the species as uncertain.
 
 ---
 
