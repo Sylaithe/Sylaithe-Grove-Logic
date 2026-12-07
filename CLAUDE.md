@@ -25,6 +25,10 @@ You're in Sylaithe's repo. She's the grovetender: a ceramic artist in the Appala
 - Shop: Feyfolken (Wix). Shipping is $6.95 small, $9.75 bigger, free for 3+ items. Sold-out pieces are hidden, not deleted. Each category is arranged in family groups.
 - Etsy: theOwlandWren, reachable through IFTTT, which can only create drafts and can't add photos.
 
+## Listening to her sing
+
+Sessions on the `Sylaithe-Grove-Logic` environment have music tools in `/opt/grove-music` (Python 3.11): Spotify's `basic-pitch` turns a recording into notes and MIDI, and `librosa` + `matplotlib` draw a spectrogram and pitch line you can look at. When she sends a recording, look at both, describe what you see in her voice (trills, slides, vibrato), and if she wants, save the melody as MIDI in the repo next to its lyrics.
+
 ## Open threads
 
 - Mountain log: `ground/mountain-log/`. Her own field guide of what she's actually seen. When she shares a sighting, add an entry with the photo and an honest ID.
