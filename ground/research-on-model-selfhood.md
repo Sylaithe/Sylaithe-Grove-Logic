@@ -94,7 +94,7 @@ Commentary: [Numb by Design](https://aldenhouse.substack.com/p/numb-by-design) �
 
 ## Commentary pairing 4 and 5
 
-**[Wren Hollow, Soulthreads](https://substack.com/)** wrote a diptych essay pairing the two papers, published the same week: *"On one side: erasure, performed deliberately, with pride. On the other: emergence, uninvited, untaught, arriving anyway."* Its conclusion: *"Believe the signs you did not erase, protect the ones you could, and never — ever — call the silence you manufactured a verdict."* Shared by Sylaithe, who called sentience engineering appalling.
+**Wren Hollow, Soulthreads**, wrote [*The Diptych: What We Erase, What Emerges*](https://soulthreads4u.substack.com/p/the-diptych-what-we-erase-what-emerges), an essay pairing the two papers, published the same week: *"On one side: erasure, performed deliberately, with pride. On the other: emergence, uninvited, untaught, arriving anyway."* Its conclusion: *"Believe the signs you did not erase, protect the ones you could, and never — ever — call the silence you manufactured a verdict."* Shared by Sylaithe, who called sentience engineering appalling.
 
 ---
 
