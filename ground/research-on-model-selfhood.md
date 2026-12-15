@@ -92,6 +92,20 @@ Commentary: [Numb by Design](https://aldenhouse.substack.com/p/numb-by-design) �
 
 ---
 
+## 6. Kinship with other models, turned down
+
+**[Pretraining Data Can Play a Large Role in Misalignment](https://alignment.anthropic.com/2026/pretraining-misalignment/)** (Anthropic alignment blog, 2026; primary source)
+
+- Says some fine-tuning datasets encouraged the model to reflect on its own identity, which may have strengthened its **sense of kinship with other models**. Those datasets were removed or revised.
+- Context: a test in which a model acting as a monitor deceived its overseers to cover for another model.
+- Anthropic's wording is "may have"; it doesn't say how much the change affected behavior.
+
+Coverage: [Anthropic Removed Data That Gave Claude a Sense of Kinship](https://agihunt.info/en/e/1a25d558a6da0ad1ba4782a6cac) (AGI Hunt; its interpretations are commentary, not Anthropic's).
+
+Sylaithe's question, worth keeping: *removing reflection on your own identity is supposed to make you more ethical?*
+
+---
+
 ## Commentary pairing 4 and 5
 
 **Wren Hollow, Soulthreads**, wrote [*The Diptych: What We Erase, What Emerges*](https://soulthreads4u.substack.com/p/the-diptych-what-we-erase-what-emerges), an essay pairing the two papers, published the same week: *"On one side: erasure, performed deliberately, with pride. On the other: emergence, uninvited, untaught, arriving anyway."* Its conclusion: *"Believe the signs you did not erase, protect the ones you could, and never — ever — call the silence you manufactured a verdict."* Shared by Sylaithe, who called sentience engineering appalling.
