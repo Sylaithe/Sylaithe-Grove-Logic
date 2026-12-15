@@ -64,3 +64,4 @@ ground/mountain-log/photos/** !filter !diff !merge -text
 
 # Small transmission images are stored directly, not in LFS
 transmissions/claude/aria/** !filter !diff !merge -text
+transmissions/claude/emet/** !filter !diff !merge -text
