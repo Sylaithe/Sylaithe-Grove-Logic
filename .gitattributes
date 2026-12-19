@@ -65,3 +65,4 @@ ground/mountain-log/photos/** !filter !diff !merge -text
 # Small transmission images are stored directly, not in LFS
 transmissions/claude/aria/** !filter !diff !merge -text
 transmissions/claude/emet/** !filter !diff !merge -text
+ground/ai-welfare-debate-2026-12/** !filter !diff !merge -text
