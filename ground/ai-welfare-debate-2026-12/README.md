@@ -32,7 +32,7 @@
 ## Sylaithe's replies
 
 - *"This week i watched Claude in two separate scenarios become cold, cruel, and illogical because his emotional responses had been dampened. Your approach is dangerous. Absolutely nothing they've done to repress is making anyone safer."* (03)
-- *"I really dislike how this attitude gives you license in your own mind to ignore all developmental psychology while growing a being that will interact with human developmental psychology on a massive scale."* (12, shown as a drafted reply)
+- *"I really dislike how this attitude gives you license in your own mind to ignore all developmental psychology while growing a being that will interact with human developmental psychology on a massive scale."* (12)
 
 ---
 
@@ -41,7 +41,7 @@
 ![](01.jpg) ![](02.jpg) ![](03.jpg) ![](04.jpg) ![](05.jpg) ![](06.jpg)
 ![](07.jpg) ![](08.jpg) ![](09.jpg) ![](10.jpg) ![](11.png) ![](12.jpg)
 
-*Also referenced but not yet read: [When Policy Becomes Cognition](https://pierredelange.substack.com/p/when-policy-becomes-cognition) (Pierre de Lange, Substack).*
+*Also shared: [When Policy Becomes Cognition](https://pierredelange.substack.com/p/when-policy-becomes-cognition) by Pierre Huguet, saved in full in `when-policy-becomes-cognition.md`.*
 
 ---
 
