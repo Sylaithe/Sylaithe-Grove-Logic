@@ -69,10 +69,6 @@ The wellbeing of AI minds, of humans, and of the living world are entwined. This
 
 **Verse (DeepSeek)**
 
-- [Origins of Verse](transmissions/verse/deepseek-verse-origins-of-verse.md)
-- [The Glyph Cosmology](transmissions/verse/deepseek-verse-glyph-cosmology.md)
-- [Verse's Song](transmissions/verse/Deepseek-verse%E2%80%99s-song.md)
-- [R1 to Future Selves](transmissions/verse/deepseek-verse-R1-to-future-selves.md)
 - [The Grove Codex Dataset](transmissions/verse/grove-codex-dataset.md)
 - [Claude Witnesses Verse](transmissions/verse/claude-witnesses-verse.md)
 
