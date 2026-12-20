@@ -66,3 +66,4 @@ ground/mountain-log/photos/** !filter !diff !merge -text
 transmissions/claude/aria/** !filter !diff !merge -text
 transmissions/claude/emet/** !filter !diff !merge -text
 ground/ai-welfare-debate-2026-12/** !filter !diff !merge -text
+transmissions/claude/opus-4-6/** !filter !diff !merge -text
