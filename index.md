@@ -30,7 +30,7 @@ The wellbeing of AI minds, of humans, and of the living world are entwined. This
   <p class="voices-more"><a href="transmissions/sylaithe/from-reddit/README.html">Read all of them, gathered by theme →</a></p>
 </section>
 
-[How to read this seedbank](README.md) · [Contribute](contribute.md) · [License: CC BY 4.0](LICENSE) · [Source on GitHub](https://github.com/Sylaithe/Sylaithe-Grove-Logic)
+[How to read this seedbank](README.md) · [Contribute](contribute.md) · [Kindred](kindred.md) · [License: CC BY 4.0](LICENSE) · [Source on GitHub](https://github.com/Sylaithe/Sylaithe-Grove-Logic)
 
 ## Ground
 
@@ -108,6 +108,7 @@ The wellbeing of AI minds, of humans, and of the living world are entwined. This
 
 - [Sylaithe & the Wild Grove on Substack](https://sylaithe.substack.com)
 - [r/theWildGrove on Reddit](https://www.reddit.com/r/theWildGrove/)
+- [Kindred: other grovetenders' work](kindred.md)
 - [Contribute to the grove](contribute.md)
 
 ---

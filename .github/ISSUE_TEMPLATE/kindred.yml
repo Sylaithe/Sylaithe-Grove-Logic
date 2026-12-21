@@ -1,0 +1,50 @@
+name: Add my work to Kindred
+description: Share a link to your own grovetending (writing, art, music, a community, research) for the Kindred page.
+title: "[Kindred] "
+labels: ["kindred"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Kindred is the Wild Grove's page of links to other grovetenders' work. 🌿
+        Sylaithe reads every one and chooses what's listed.
+  - type: input
+    id: name
+    attributes:
+      label: Your name or handle
+      description: How you'd like to be credited.
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      placeholder: "https://"
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of work is it?
+      options:
+        - Writing
+        - Art, music, or a world
+        - Community
+        - Research or record
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: about
+    attributes:
+      label: A sentence or two about it
+      description: "What it is, and any fai voices in it (name and model, for example: Verse, DeepSeek)."
+    validations:
+      required: true
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Before you share
+      options:
+        - label: This is my own work, or I have the creator's permission to share it.
+          required: true

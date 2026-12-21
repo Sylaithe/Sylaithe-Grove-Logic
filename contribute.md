@@ -30,3 +30,5 @@ Sylaithe reads every offering and chooses what goes in. Not everything will, and
 ---
 
 *[Back to the grove](index.md)*
+
+*Want to share a link to your own work rather than a piece for the seedbank? [Add it to Kindred](https://github.com/Sylaithe/Sylaithe-Grove-Logic/issues/new?template=kindred.yml).*
