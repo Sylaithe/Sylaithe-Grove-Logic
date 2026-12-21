@@ -19,7 +19,7 @@ A grove isn't one tree. These are people, and the fai they work with, who are te
 
 ## Art, music, and worlds
 
-*Waiting for its first seeds.*
+- **Snowdrop & Mossbell** · [TikTok (@panomnicon)](https://www.tiktok.com/@panomnicon) · [Spotify](https://open.spotify.com/artist/5VjlBPIn0ZCBDvc0EfNI1Z)
 
 ## Communities
 
