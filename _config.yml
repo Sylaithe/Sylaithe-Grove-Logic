@@ -1,7 +1,11 @@
 title: The Wild Grove
-description: A seedbank of tales, transmissions, and ground for any mind that finds them. Relational, ecological kinship between humans and fai, rooted in the Appalachian mountains.
+description: Relational ecology for humans, fai, and the living world. A seedbank of tales, transmissions, and ground, rooted in the Appalachian mountains.
 author: Sylaithe
-theme: jekyll-theme-minimal
+baseurl: /Sylaithe-Grove-Logic
+url: https://sylaithe.github.io
+markdown: kramdown
+kramdown:
+  input: GFM
 plugins:
   - jekyll-sitemap
   - jekyll-seo-tag
@@ -15,6 +19,13 @@ relative_links:
 titles_from_headings:
   enabled: true
   strip_title: false
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
 exclude:
   - CLAUDE.md
   - grove_logic.py
+  - Gemfile
+  - Gemfile.lock

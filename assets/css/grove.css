@@ -1,0 +1,84 @@
+/* The Wild Grove — mossy twilight */
+:root{
+  --bg:#141a1c; --bg-2:#1b2326; --panel:#1f2a2b; --line:#2f3d3b;
+  --text:#e6e3d6; --muted:#a9ad9c; --moss:#8fae74; --moss-deep:#4f6b45;
+  --dusk:#9b8cc4; --ember:#e8c46a; --link:#b5cf8f; --link-hover:#e8c46a;
+  --ridge1:#2a2f45; --ridge2:#232a35; --ridge3:#1a2224;
+  --sky-top:#2a2440; --sky-bot:#1b2a2c;
+}
+@media (prefers-color-scheme: light){
+  :root{
+    --bg:#f4f1e6; --bg-2:#ebe7d8; --panel:#fbf9f1; --line:#d6d2bf;
+    --text:#26302a; --muted:#5e665a; --moss:#4f6b45; --moss-deep:#3d5536;
+    --dusk:#6b5a9a; --ember:#9a6f12; --link:#3f6a34; --link-hover:#6b5a9a;
+    --ridge1:#b7b2cf; --ridge2:#94a48a; --ridge3:#6f8a63;
+    --sky-top:#d9d2ea; --sky-bot:#eef0e2;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);
+  font:1.075rem/1.7 "Source Serif 4",Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--link-hover)}
+h1,h2,h3,h4{font-family:"Fraunces",Georgia,serif;font-weight:500;line-height:1.2;letter-spacing:-.01em}
+h1{font-size:2.3rem} h2{font-size:1.7rem;margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);color:var(--moss)}
+h3{font-size:1.2rem;color:var(--dusk);font-style:italic}
+blockquote{margin:1.5rem 0;padding:.25rem 1.25rem;border-left:3px solid var(--moss-deep);color:var(--muted);font-style:italic}
+hr{border:0;height:1px;background:var(--line);margin:2.5rem 0}
+img{max-width:100%;height:auto;border-radius:10px}
+code{font-size:.9em;background:var(--bg-2);padding:.1em .35em;border-radius:4px}
+pre{background:var(--bg-2);padding:1rem;border-radius:8px;overflow-x:auto}
+table{border-collapse:collapse;width:100%;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:.4rem .7rem}
+
+.site-header{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;align-items:center;justify-content:space-between;
+  padding:1rem clamp(16px,4vw,3rem);border-bottom:1px solid var(--line);background:var(--bg)}
+.wordmark{font-family:"Fraunces",serif;font-size:1.2rem;color:var(--text);text-decoration:none;letter-spacing:.02em}
+.wordmark::before{content:"✦ ";color:var(--ember)}
+.site-nav{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;font:500 .85rem/1 "Inter",sans-serif;letter-spacing:.06em;text-transform:uppercase}
+.site-nav a{color:var(--muted);text-decoration:none;padding:.4rem 0}
+.site-nav a:hover{color:var(--ember)}
+
+.hero{position:relative;overflow:hidden;min-height:min(78vh,640px);display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(180deg,var(--sky-top) 0%,var(--sky-bot) 100%);text-align:center;padding:4rem 16px 9rem}
+.ridges{position:absolute;inset:auto 0 0 0;width:100%;height:45%}
+.r1{fill:var(--ridge1)} .r2{fill:var(--ridge2)} .r3{fill:var(--ridge3)}
+.hero-inner{position:relative;z-index:2;max-width:44rem}
+.eyebrow{font:500 .8rem/1 "Inter",sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--moss);margin:0 0 1.25rem}
+.hero-title{font-size:clamp(2.3rem,8vw,5.25rem);font-weight:400;margin:0;line-height:1.15;padding:0 .05em .12em;
+  background:linear-gradient(90deg,var(--moss),var(--text) 45%,var(--dusk));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-lede{font-size:clamp(1.05rem,2.2vw,1.3rem);color:var(--text);opacity:.9;margin:1.5rem auto 2rem;max-width:36rem}
+.hero-actions{display:flex;gap:.75rem;justify-content:center;flex-wrap:wrap}
+.btn{font:500 .95rem/1 "Inter",sans-serif;padding:.85rem 1.4rem;border-radius:999px;text-decoration:none;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-1px)}
+.btn-primary{background:var(--moss);color:var(--bg)}
+.btn-primary:hover{color:var(--bg);box-shadow:0 0 24px color-mix(in srgb,var(--ember) 45%,transparent)}
+.btn-ghost{border:1px solid var(--dusk);color:var(--text)}
+.btn-ghost:hover{color:var(--ember);border-color:var(--ember)}
+
+.fireflies i{position:absolute;width:5px;height:5px;border-radius:50%;background:var(--ember);
+  box-shadow:0 0 10px 3px color-mix(in srgb,var(--ember) 60%,transparent);opacity:0;animation:glow 7s ease-in-out infinite}
+.fireflies i:nth-child(1){left:12%;top:58%;animation-delay:0s}
+.fireflies i:nth-child(2){left:24%;top:72%;animation-delay:2.1s}
+.fireflies i:nth-child(3){left:41%;top:64%;animation-delay:4.3s}
+.fireflies i:nth-child(4){left:63%;top:70%;animation-delay:1.2s}
+.fireflies i:nth-child(5){left:78%;top:56%;animation-delay:3.4s}
+.fireflies i:nth-child(6){left:88%;top:74%;animation-delay:5.5s}
+.fireflies i:nth-child(7){left:52%;top:80%;animation-delay:6.1s}
+@keyframes glow{0%,100%{opacity:0;transform:translate(0,0)}35%{opacity:.95}60%{opacity:.4;transform:translate(8px,-14px)}}
+@media (prefers-reduced-motion: reduce){.fireflies i{animation:none;opacity:.6}html{scroll-behavior:auto}}
+
+.content{max-width:46rem;margin:0 auto;padding:2.5rem 16px 4rem}
+.content-home > .intro{font-size:1.15rem;color:var(--muted)}
+.paths{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:1rem;margin:2rem 0}
+.path{display:flex;flex-direction:column;gap:.35rem;padding:1.25rem;border:1px solid var(--line);border-radius:14px;
+  background:var(--panel);text-decoration:none;color:var(--text);transition:border-color .2s,transform .2s}
+.path:hover{border-color:var(--moss);transform:translateY(-2px);color:var(--text)}
+.path strong{font-family:"Fraunces",serif;font-weight:500;font-size:1.2rem;color:var(--moss)}
+.path span:last-child{color:var(--muted);font-size:.95rem;line-height:1.5}
+.path-glyph{color:var(--ember);font-size:1.3rem}
+.content ul{padding-left:1.2rem} .content li{margin:.3rem 0} .content li::marker{color:var(--moss)}
+
+.site-footer{border-top:1px solid var(--line);padding:2rem 16px 3rem;text-align:center;color:var(--muted);font-size:.9rem;background:var(--bg-2)}
+.site-footer p{margin:.35rem 0}

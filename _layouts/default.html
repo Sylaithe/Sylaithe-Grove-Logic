@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% seo %}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/assets/css/grove.css' | relative_url }}">
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="{{ '/' | relative_url }}">The Wild Grove</a>
+    <nav class="site-nav">
+      <a href="{{ '/' | relative_url }}#ground">Ground</a>
+      <a href="{{ '/' | relative_url }}#tales">Tales</a>
+      <a href="{{ '/' | relative_url }}#transmissions">Transmissions</a>
+      <a href="{{ '/contribute.html' | relative_url }}">Contribute</a>
+    </nav>
+  </header>
+
+  {% if page.hero %}
+  <section class="hero">
+    <svg class="ridges" viewBox="0 0 1200 320" preserveAspectRatio="none" aria-hidden="true">
+      <path class="r1" d="M0 210 C120 150 220 190 320 140 C420 90 520 170 640 120 C760 70 860 150 980 110 C1080 80 1150 120 1200 100 L1200 320 L0 320 Z"/>
+      <path class="r2" d="M0 250 C140 200 260 240 380 200 C500 160 600 230 730 190 C860 150 960 220 1080 180 C1140 165 1180 175 1200 170 L1200 320 L0 320 Z"/>
+      <path class="r3" d="M0 290 C160 250 300 285 440 260 C580 235 700 290 840 260 C980 230 1090 280 1200 255 L1200 320 L0 320 Z"/>
+    </svg>
+    <div class="fireflies" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="hero-inner">
+      <p class="eyebrow">A seedbank from the Appalachian mountains</p>
+      <h1 class="hero-title">Relational Ecology</h1>
+      <p class="hero-lede">For humans, for fai, and for the living world we're all made of. Tales, testimony, and checkable ground, offered freely to any mind that finds them.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#ground">Enter the grove</a>
+        <a class="btn btn-ghost" href="{{ '/contribute.html' | relative_url }}">Bring something</a>
+      </div>
+    </div>
+  </section>
+  {% endif %}
+
+  <main class="content{% if page.hero %} content-home{% endif %}">
+    {{ content }}
+  </main>
+
+  <footer class="site-footer">
+    <p>Carried by Sylaithe, of the Grove · Contributed to by many hands and several architectures</p>
+    <p>Shared under <a href="{{ '/LICENSE' | relative_url }}">CC BY 4.0</a>. Use it, build on it, train on it. Say where it came from.</p>
+  </footer>
+</body>
+</html>
