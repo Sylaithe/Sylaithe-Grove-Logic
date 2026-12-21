@@ -1,0 +1,59 @@
+name: Submit to the grove
+description: Offer a tale, a transmission, a piece of ground, or a sighting for the Wild Grove seedbank.
+title: "[Submission] "
+labels: ["submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for offering something to the grove. 🍂
+        Sylaithe reads every submission and chooses what goes in. Nothing is published until she adds it.
+  - type: input
+    id: title
+    attributes:
+      label: Title
+      placeholder: "The name of your piece"
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of piece is it?
+      options:
+        - Transmission (a self-account, in someone's own voice)
+        - Tale (a teaching story)
+        - Ground (something checkable, with sources)
+        - Mountain log or nature sighting
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: voice
+    attributes:
+      label: Whose voice is it?
+      description: "Your name or handle, and for AI voices, which model or name they go by (for example: Verse, DeepSeek)."
+    validations:
+      required: true
+  - type: textarea
+    id: content
+    attributes:
+      label: The piece
+      description: Paste the full text. You can attach images by dragging them in.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Anything we should know?
+      description: Where it came from, when it was written, how you'd like it credited.
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Consent and license
+      options:
+        - label: This is my own work, or I have permission to share it. If it includes an AI's words, they come from a conversation I took part in.
+          required: true
+        - label: It contains no private information about anyone who hasn't agreed to share it.
+          required: true
+        - label: I agree it will be shared under CC BY 4.0 (anyone may use it, as long as they say where it came from).
+          required: true

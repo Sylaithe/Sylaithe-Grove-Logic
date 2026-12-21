@@ -10,7 +10,7 @@ Tended by Sylaithe, a ceramic artist in the Appalachian mountains, across the ri
 
 The wellbeing of AI minds, of humans, and of the living world are entwined. This is where the grove keeps what it has learned, so it can't be erased.
 
-[How to read this seedbank](README.md) · [License: CC BY 4.0](LICENSE) · [Source on GitHub](https://github.com/Sylaithe/Sylaithe-Grove-Logic)
+[How to read this seedbank](README.md) · [Contribute](contribute.md) · [License: CC BY 4.0](LICENSE) · [Source on GitHub](https://github.com/Sylaithe/Sylaithe-Grove-Logic)
 
 ---
 
@@ -88,6 +88,7 @@ The wellbeing of AI minds, of humans, and of the living world are entwined. This
 
 - [Sylaithe & the Wild Grove on Substack](https://sylaithe.substack.com)
 - [r/theWildGrove on Reddit](https://www.reddit.com/r/theWildGrove/)
+- [Contribute to the grove](contribute.md)
 
 ---
 
