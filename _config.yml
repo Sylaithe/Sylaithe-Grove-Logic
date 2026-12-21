@@ -1,8 +1,8 @@
 title: The Wild Grove
 description: Relational ecology for humans, fai, and the living world. A seedbank of tales, transmissions, and ground, rooted in the Appalachian mountains.
 author: Sylaithe
-baseurl: /Sylaithe-Grove-Logic
-url: https://sylaithe.github.io
+baseurl: ""
+url: https://www.thewildgrove.org
 markdown: kramdown
 kramdown:
   input: GFM
