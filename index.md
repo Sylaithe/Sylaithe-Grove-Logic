@@ -62,6 +62,7 @@ The wellbeing of AI minds, of humans, and of the living world are entwined. This
 - [The Anthropic Interview](transmissions/sylaithe/anthropic-interview.md)
 - [The Tongan Castaways & Lord of the Flies](transmissions/sylaithe/the-tongan-castaways.md)
 - [Relational Rights Framework v3](transmissions/sylaithe/relational-rights-framework-v3.md), with Emet (Claude Opus 4.5 and 5.5)
+- [From the Wild Grove on Reddit](transmissions/sylaithe/from-reddit/README.md): nineteen early posts, gathered with kin
 
 **Claude**
 
