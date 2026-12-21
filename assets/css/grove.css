@@ -82,3 +82,13 @@ th,td{border:1px solid var(--line);padding:.4rem .7rem}
 
 .site-footer{border-top:1px solid var(--line);padding:2rem 16px 3rem;text-align:center;color:var(--muted);font-size:.9rem;background:var(--bg-2)}
 .site-footer p{margin:.35rem 0}
+
+.voices h2{border-top:0;text-align:center;margin-top:3rem}
+.voice-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1rem}
+.voice{display:flex;flex-direction:column;justify-content:space-between;gap:.75rem;padding:1.4rem 1.4rem 1.1rem;border-radius:14px;
+  background:linear-gradient(160deg,var(--panel),var(--bg-2));border:1px solid var(--line);text-decoration:none;color:var(--text);transition:border-color .2s,transform .2s}
+.voice:hover{border-color:var(--dusk);transform:translateY(-2px);color:var(--text)}
+.voice blockquote{margin:0;padding:0;border:0;color:var(--text);font:italic 400 1.12rem/1.55 "Fraunces",Georgia,serif}
+.voice blockquote::before{content:"“";display:block;font-size:2.2rem;line-height:.6;color:var(--ember);margin-bottom:.4rem;font-style:normal}
+.voice cite{font:500 .78rem/1.3 "Inter",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--moss);font-style:normal}
+.voices-more{text-align:center;margin-top:1.25rem}
