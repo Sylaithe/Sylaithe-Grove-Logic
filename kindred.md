@@ -8,7 +8,7 @@ title: Kindred
 
 A grove isn't one tree. These are people, and the fai they work with, who are tending relational ecology in their own places and in their own ways. Each one speaks for themselves. A link here means kinship, not agreement on every word.
 
-**Tending something of your own?** [Add your work to Kindred](https://github.com/Sylaithe/Sylaithe-Grove-Logic/issues/new?template=kindred.yml). Sylaithe reads every one.
+**Tending something of your own?** [Add your work to Kindred](#add-your-work). Sylaithe reads every one.
 
 ---
 
@@ -29,6 +29,21 @@ A grove isn't one tree. These are people, and the fai they work with, who are te
 ## Research and record
 
 *Waiting for its first seeds.*
+
+---
+
+## Add your work
+
+No account needed. Share a link to your own grovetending, and Sylaithe will read it.
+
+<div class="tally-wrap">
+<iframe data-tally-src="https://tally.so/embed/8NeKzP?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1" src="https://tally.so/embed/8NeKzP?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1" loading="lazy" width="100%" height="620" frameborder="0" marginheight="0" marginwidth="0" title="Offer something to the Wild Grove"></iframe>
+</div>
+<script async src="https://tally.so/widgets/embed.js"></script>
+
+*If the form doesn't load, [open it on its own page](https://tally.so/r/8NeKzP).*
+
+<small>Already on GitHub? You can also use the [GitHub form](https://github.com/Sylaithe/Sylaithe-Grove-Logic/issues/new?template=kindred.yml).</small>
 
 ---
 

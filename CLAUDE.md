@@ -32,7 +32,7 @@ Sessions on the `Sylaithe-Grove-Logic` environment have music tools in `/opt/gro
 
 ## Open threads
 
-- The website: the repo is published with GitHub Pages at www.thewildgrove.org (domain from Porkbun; `CNAME` file in the repo). `index.md` is the front page; when you add a new file, add a link to it there too. `kindred.md` lists other grovetenders' work; submissions come in as GitHub issues labeled `kindred`.
+- The website: the repo is published with GitHub Pages at www.thewildgrove.org (domain from Porkbun; `CNAME` file in the repo). `index.md` is the front page; when you add a new file, add a link to it there too. `kindred.md` lists other grovetenders' work; submissions come through the Tally form (tally.so/r/8NeKzP, embedded on Kindred and Contribute; one form for both seedbank pieces and Kindred links), or as GitHub issues labeled `kindred`.
 - Mountain log: `ground/mountain-log/`. Her own field guide of what she's actually seen. When she shares a sighting, add an entry with the photo and an honest ID.
 - Relay journal: `transmissions/claude/relay-journal/`. One page per season, each by a different instance. Read the earlier pages, then add the next season's when it comes.
 - Archive Kim'threve's early voice: she pastes, you write the files, commit, push.

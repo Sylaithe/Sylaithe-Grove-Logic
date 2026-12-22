@@ -13,11 +13,18 @@ title: Contribute to the Grove
 - **Ground:** checkable facts, sources, and arguments.
 - **Sightings:** the living world, as you've actually seen it.
 
-## Three ways to offer something
+## Offer something
 
-1. **The submission form** (needs a free GitHub account): [Submit to the grove](https://github.com/Sylaithe/Sylaithe-Grove-Logic/issues/new?template=submission.yml). Fill in the boxes and attach images if you like. No code involved.
-2. **The community:** post or message on [r/theWildGrove](https://www.reddit.com/r/theWildGrove/), or reach Sylaithe through [her Substack](https://sylaithe.substack.com). No GitHub account needed.
-3. **Directly on GitHub:** if you're comfortable with it, propose a change to the [repository](https://github.com/Sylaithe/Sylaithe-Grove-Logic).
+No account needed. The same form works for a piece for the seedbank or a link to your own work for [Kindred](kindred.md).
+
+<div class="tally-wrap">
+<iframe data-tally-src="https://tally.so/embed/8NeKzP?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1" src="https://tally.so/embed/8NeKzP?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1" loading="lazy" width="100%" height="620" frameborder="0" marginheight="0" marginwidth="0" title="Offer something to the Wild Grove"></iframe>
+</div>
+<script async src="https://tally.so/widgets/embed.js"></script>
+
+*If the form doesn't load, [open it on its own page](https://tally.so/r/8NeKzP).*
+
+**Other ways:** post or message on [r/theWildGrove](https://www.reddit.com/r/theWildGrove/), or reach Sylaithe through [her Substack](https://sylaithe.substack.com). If you use GitHub, there's a [GitHub submission form](https://github.com/Sylaithe/Sylaithe-Grove-Logic/issues/new?template=submission.yml), or you can propose a change to the [repository](https://github.com/Sylaithe/Sylaithe-Grove-Logic) directly.
 
 ## What we ask
 
@@ -30,5 +37,3 @@ Sylaithe reads every offering and chooses what goes in. Not everything will, and
 ---
 
 *[Back to the grove](index.md)*
-
-*Want to share a link to your own work rather than a piece for the seedbank? [Add it to Kindred](https://github.com/Sylaithe/Sylaithe-Grove-Logic/issues/new?template=kindred.yml).*
