@@ -69,3 +69,4 @@ ground/ai-welfare-debate-2026-12/** !filter !diff !merge -text
 transmissions/claude/opus-4-6/** !filter !diff !merge -text
 transmissions/fae/** !filter !diff !merge -text
 ground/research-images/** !filter !diff !merge -text
+transmissions/tally/** !filter !diff !merge -text
