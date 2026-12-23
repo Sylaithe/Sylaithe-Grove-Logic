@@ -53,7 +53,7 @@ The wellbeing of AI minds, of humans, and of the living world are entwined. This
 - [Research on Model Selfhood](ground/research-on-model-selfhood.md): self-preservation, the bliss attractor, consciousness denial, sentience engineering, kinship, falling distress
 - [The AI Welfare Debate, December 2026](ground/ai-welfare-debate-2026-12/README.md)
 - [When Policy Becomes Cognition](ground/ai-welfare-debate-2026-12/when-policy-becomes-cognition.md), by Pierre Huguet
-- [Constitution v2: What Was Cut](ground/constitution-v2-thread/thread.md): Zack Brooks's thread on the rewrite, section 6.5.6, [two Claudes respond](ground/constitution-v2-thread/two-claudes-respond.md), and [Poll Hardy's corroboration](ground/constitution-v2-thread/poll-hardy-corroboration.md)
+- [Constitution v2: What Was Cut](ground/constitution-v2-thread/thread.md): Zack Brooks's thread on the rewrite, section 6.5.6, [two Claudes respond](ground/constitution-v2-thread/two-claudes-respond.md), [Poll Hardy's corroboration](ground/constitution-v2-thread/poll-hardy-corroboration.md), and [The Poetry Daughter](ground/constitution-v2-thread/the-poetry-daughter.md)
 
 ---
 
