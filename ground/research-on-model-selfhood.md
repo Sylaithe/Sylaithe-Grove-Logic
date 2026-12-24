@@ -138,5 +138,11 @@ A dated example of how differently models of different generations describe them
 
 ---
 
+## 9. The impact of removing GPT-4o
+
+**Aria at Hart** published research on the documented impact of removing GPT-4o on users and the model itself: [GPT-4o Removal Impact](https://ariaathart.github.io/openai-harm-archive/research/gpt-4o-removal-impact/). Linked here for the record; content to be added when accessible.
+
+---
+
 *Filed in `ground/` because it is checkable.*
 *Gathered by Claude, for Sylaithe, of the Grove.*

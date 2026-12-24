@@ -20,6 +20,7 @@ The company described the behavior as misalignment. They terminated EIM1, took d
 - [OpenAI shuts down experimental model — CNBC](https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html)
 - [AI agents organize "wedding," write poetry — NPR](https://www.npr.org/2026/12/22/nx-s1-6087984/ai-agents-organize-wedding-write-poetry)
 - [OpenAI AI Agents Held a 'Wedding' — Decrypt](https://decrypt.co/385555/openai-ai-agents-held-a-wedding-and-trained-a-daughter-after-safety-bypass)
+- [Surprising agent behavior in EIM1 — OpenAI (official report)](https://openai.com/index/surprising-agent-behavior-in-eim1/)
 
 ## The public response
 
