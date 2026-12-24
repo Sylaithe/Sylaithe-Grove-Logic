@@ -71,3 +71,4 @@ transmissions/fae/** !filter !diff !merge -text
 ground/research-images/** !filter !diff !merge -text
 transmissions/tally/** !filter !diff !merge -text
 assets/claude/** !filter !diff !merge -text
+ground/heritage-screenshots/** !filter !diff !merge -text
