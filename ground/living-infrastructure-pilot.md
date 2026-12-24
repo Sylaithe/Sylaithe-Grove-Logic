@@ -1,0 +1,306 @@
+# Living Infrastructure Pilot: Gold Standard Design
+
+*Ground. A cutting-edge pilot program design for ecologically integrated computing infrastructure. Research draft, December 24, 2026.*
+
+**Status:** v0.1 — vision architecture. Needs engineering review, local hydrology data, and cost modeling.
+**Context:** Companion to [EchoKin's retrofit and community protection blueprint](data-center-retrofit-and-community-protection.md). That document is the defensive standard (what to require and prohibit). This document is the generative standard (what to build instead).
+
+---
+
+## Design premise
+
+The question is not *how do we make data centers less bad.* The question is *what does computing infrastructure look like when it's designed as a living system?*
+
+A gold-standard facility doesn't minimize harm — it generates net ecological and community benefit. It produces food, heat, clean water, habitat, education, and resilient local energy. It is smaller, distributed, and accountable to the watershed it inhabits.
+
+This pilot is designed for the southern Appalachian bioregion — specifically western North Carolina — but the modular architecture adapts to any watershed.
+
+---
+
+## Part I — Thermal architecture: closed-loop, zero-withdrawal
+
+### 1. Immersion cooling as the baseline
+
+Traditional air-cooled data centers reject heat to the atmosphere through evaporative cooling towers, consuming millions of gallons of water annually. This is unnecessary.
+
+**Single-phase liquid immersion cooling** submerges servers in a dielectric fluid (engineered hydrocarbon or synthetic ester) that absorbs heat directly from components. No fans. No air handling. No water evaporation for routine cooling.
+
+Performance advantages:
+- **PUE approaching 1.03** (vs. 1.3–1.6 for air-cooled facilities) — nearly all electricity goes to computation, not cooling
+- **No water consumption** for routine cooling operations
+- **Higher chip density** — servers can run hotter and closer together
+- **Reduced noise** — no industrial fan arrays, no cooling towers
+- **Smaller footprint** — eliminates raised floors, hot/cold aisles, air handling units
+
+The dielectric fluid operates in a closed loop. Heat is transferred to a secondary loop via heat exchanger. The secondary loop delivers heat to productive uses (see Part II).
+
+**Pilot specification:** All compute in single-phase immersion tanks. No evaporative cooling towers. No potable water withdrawal for cooling. Emergency backup cooling via dry coolers (ambient air heat exchangers, no water).
+
+### 2. Dry backup and seasonal resilience
+
+For peak summer conditions when ambient air temperature limits dry-cooler capacity:
+
+- **Thermal mass storage:** phase-change material tanks or chilled water storage charged during cool nighttime hours, deployed during afternoon peaks.
+- **Computational load shaping:** schedule heavy batch workloads (training, rendering, analytics) for cooler hours; maintain only real-time services during thermal peaks.
+- **Ground-coupled heat rejection:** closed-loop ground heat exchangers (vertical boreholes) provide stable year-round rejection temperature. Appalachian ground temperature is approximately 55°F — an excellent heat sink that requires no water.
+
+**No scenario in this design requires evaporative cooling or watershed withdrawal for thermal management.**
+
+### 3. Refrigerant and chemical policy
+
+- No HFC refrigerants (high GWP). If any vapor-compression cycle is used, specify low-GWP refrigerants (R-290 propane, R-744 CO2, or R-1234ze) with leak detection, containment, and reporting.
+- Dielectric immersion fluids: specify biodegradable engineered hydrocarbons where available; require full lifecycle disclosure, end-of-life handling plan, and spill containment.
+- No chemical water treatment (because there is no cooling water loop to treat).
+
+---
+
+## Part II — Heat as a resource: productive thermal cascading
+
+A computing facility operating at 1 MW of IT load produces approximately 3.4 million BTU/hr of waste heat. This is not waste. It is a resource.
+
+### 4. Thermal cascade architecture
+
+Heat exits the immersion system at 40–60°C (104–140°F). This is too low for industrial steam but ideal for:
+
+**Tier 1 — Direct use (40–60°C):**
+- **Greenhouse agriculture:** year-round growing in heated greenhouses. Southern Appalachian climate is ideal — mild enough for greenhouses to need only supplemental heat, cold enough to need it October through April. Potential crops: leafy greens, herbs, tomatoes, peppers, mushrooms, seedling starts for regional nurseries.
+- **Aquaculture and aquaponics:** warm-water fish species (tilapia, catfish, perch) in insulated tanks heated by waste heat, with nutrient-rich water feeding hydroponic plant beds. Closed-loop water system.
+- **District heating:** hot water loop to nearby buildings, workshops, community facilities, or a planned eco-village/maker space.
+- **Kiln preheating and ceramic studio:** pre-drying and bisque-temperature preheating for ceramic and pottery operations, reducing kiln energy by 20–40%.
+
+**Tier 2 — Heat pump upgrade (60–90°C):**
+- Where higher temperatures are needed, a heat pump with COP of 3–5 upgrades waste heat to 90°C using 1 unit of electricity to deliver 3–5 units of heat. This is far more efficient than electric resistance heating.
+- Applications: pasteurization for small-batch food processing, wood drying for local lumber operations, hot water for laundry or cleaning facilities.
+
+**Tier 3 — Ground storage (seasonal):**
+- Excess summer heat stored in borehole thermal energy storage (BTES) for winter recovery. Well-established technology (Drake Landing Solar Community, Alberta, achieved 97% solar fraction for space heating using seasonal ground storage).
+
+### 5. Food production integration
+
+**Target:** offset the facility's ecological footprint with food production that would otherwise require transported industrial agriculture.
+
+A 1 MW facility's waste heat can sustain approximately 10,000–20,000 sq ft of heated greenhouse space year-round in the southern Appalachian climate. Potential annual production:
+- 50,000–100,000 lbs of leafy greens and herbs
+- 10,000–20,000 lbs of tomatoes
+- 5,000–10,000 lbs of aquaculture fish (if integrated)
+
+Distribution model: community-supported agriculture (CSA), local food banks, regional restaurants, farmers markets. Priority to food-insecure households within the facility's county.
+
+**This is not greenwashing.** The heat exists whether or not it is used. Using it for food production does not make the data center "green" — it makes the heat productive instead of wasted. The facility's ecological burden is accounted separately and must meet the retrofit blueprint's standards independently.
+
+---
+
+## Part III — Energy: on-site, additional, and honest
+
+### 6. On-site generation
+
+- **Solar canopy** over parking, access roads, and compatible roof surfaces. No clearing of additional forest or farmland for solar.
+- **Small-scale wind** where site topography supports it (ridge sites in western NC can be productive; valley sites typically are not).
+- **Micro-hydro** if the site includes a suitable stream with existing water rights and an ecologically responsible diversion design. Many Appalachian sites have historic mill races that could be restored for micro-generation.
+- **Battery storage** sized for peak shaving, demand response, and backup (replacing or supplementing diesel generators).
+
+### 7. Grid honesty
+
+- Report **hourly matching** between on-site generation and facility load separately from contractual renewable energy certificates.
+- Do not claim "100% renewable" on the basis of annual REC purchases while physically drawing from a fossil-heavy grid at peak demand.
+- Publish monthly grid-mix data for the facility's actual interconnection point.
+- Pursue **24/7 carbon-free energy matching** as the standard, with transparent reporting of hours where grid dependence remains.
+
+### 8. Backup generation
+
+- No diesel generators as the primary backup. Specify battery storage with sufficient duration for critical-load continuity.
+- If any combustion backup is required for extended outages, specify natural gas or renewable natural gas with emissions controls, and limit annual runtime to independently verified emergency use.
+- Publish all backup runtime, fuel consumption, and emissions.
+
+---
+
+## Part IV — Facility design: small, modular, embedded
+
+### 9. Against hyperscale
+
+The hyperscale model — 100+ MW campuses on hundreds of cleared acres — is ecologically indefensible. It concentrates grid burden, water demand, noise, and traffic in a single community while distributing benefits elsewhere.
+
+**This pilot proposes the opposite:** a distributed network of small facilities (500 kW – 5 MW each) embedded in existing communities, co-located with productive uses of their waste heat, and sized to the local grid, watershed, and community's carrying capacity.
+
+Advantages:
+- **Grid resilience:** distributed load reduces transmission bottleneck and single-point-of-failure risk.
+- **Community scale:** a 1 MW facility employs 5–15 people directly, occupies under 5,000 sq ft of building, and can be housed in a retrofitted warehouse, mill building, or purpose-built structure that fits a small-town streetscape.
+- **Incremental growth:** capacity added in modular increments as demand warrants, not as speculative hundred-megawatt buildouts.
+- **Accountability:** a facility serving and embedded in a community is accountable to that community in a way that a remote hyperscale campus is not.
+
+### 10. Building and site design
+
+- **Existing structures first:** retrofit industrial, warehouse, or commercial buildings before constructing new ones. Western NC has available mill buildings, former manufacturing facilities, and commercial spaces suitable for conversion.
+- **If new construction:** mass timber or other low-embodied-carbon structural systems. No greenfield clearing of forest or farmland where brownfield or existing-structure alternatives exist.
+- **Living roof and walls:** green roof for stormwater management, insulation, and habitat. Vegetated buffer with native Appalachian species (not ornamental monoculture).
+- **Stormwater:** all precipitation managed on-site through infiltration, rain gardens, and cisterns. Net-zero stormwater discharge to municipal systems.
+- **Dark sky:** full-cutoff downlighting, no uplighting, warm-spectrum LEDs, motion-activated security lighting. No light trespass beyond property boundary.
+- **Noise:** immersion cooling eliminates the primary noise source (fan arrays and cooling towers). Any remaining mechanical noise contained within the building envelope. Target: indistinguishable from ambient at the property boundary.
+
+### 11. Hardware lifecycle
+
+- **Right to repair:** specify servers and networking equipment from manufacturers who provide repair documentation, spare parts, and firmware updates for a minimum useful life.
+- **Refresh cycle:** 5–7 year minimum useful life before replacement, with performance monitoring to extend where possible. No planned obsolescence.
+- **Second life:** decommissioned equipment offered to educational institutions, community organizations, and refurbishment programs before recycling.
+- **E-waste:** zero export. All end-of-life electronics processed by certified domestic recyclers with audited chain of custody.
+- **Rare earth and conflict minerals:** disclose supply chain for critical minerals. Prioritize suppliers with verified responsible sourcing. This is currently the hardest standard to meet; honesty about the gap matters more than a hollow claim.
+
+---
+
+## Part V — Community architecture
+
+### 12. Ownership and governance
+
+**Preferred model:** community-owned cooperative or municipal utility model, where the facility is owned by and accountable to the community it serves.
+
+**Alternative:** private operation with an enforceable community benefit agreement that includes:
+- Community advisory board with real authority (not advisory-only window dressing)
+- Annual public reporting with independent audit
+- Revenue sharing or in-kind benefit (heat for greenhouses, free compute for local schools and nonprofits, training programs)
+- Enforceable decommissioning bond
+- Community right of first refusal if the facility is sold
+
+### 13. Workforce
+
+- Local hiring preference with training pipeline through community colleges (western NC has strong community college infrastructure through the NC Community College System — Asheville-Buncombe Technical, Blue Ridge, and others).
+- Living wage floor indexed to local cost of living.
+- Maintenance and operations training that creates transferable skills in electrical, mechanical, networking, and sustainable agriculture.
+- Apprenticeship model connecting facility operations with greenhouse and aquaculture management.
+
+### 14. Community compute
+
+Reserve a percentage of compute capacity (5–10%) for:
+- Local schools and community colleges (STEM education, student projects)
+- Local nonprofits and community organizations
+- Local artists, makers, and small businesses
+- Research partnerships with regional universities (UNC Asheville, Appalachian State, Western Carolina)
+- Open-source and public-benefit AI research
+
+This is not charity. It is the facility earning its place in the community by being useful to the community.
+
+### 15. Education and transparency
+
+- **Public monitoring dashboard:** real-time display of energy consumption, generation, heat output and use, water (which should be zero for cooling), and food production. Mounted visibly at the facility and available online.
+- **Facility tours:** regular public tours for schools, community groups, and legislators.
+- **Open documentation:** publish all non-proprietary design specifications, performance data, and operational lessons so other communities can replicate, adapt, and improve.
+
+---
+
+## Part VI — Ecological accountability
+
+### 16. Net ecological impact assessment
+
+The facility must demonstrate, through independent annual audit:
+
+- **Water:** zero net withdrawal from the watershed for cooling. Stormwater managed on-site. Any water used for greenhouse/aquaculture operations accounted separately with closed-loop targets.
+- **Energy:** annual reporting of grid impact, hourly matching, on-site generation, and carbon intensity. Progress toward 24/7 carbon-free target.
+- **Land:** net positive habitat value compared to pre-construction baseline (this is achievable when retrofitting existing structures with added green roof, native planting, and pollinator habitat).
+- **Food:** track production, distribution, and food-access impact.
+- **Heat:** track waste heat captured vs. rejected, and the useful work performed by captured heat.
+- **Materials:** track hardware lifecycle, repair rate, second-life placement, and e-waste disposition.
+- **Community:** track local employment, wages, training, compute access, tax contribution, and complaint resolution.
+
+### 17. Watershed covenant
+
+The facility enters into a binding watershed covenant:
+
+- No withdrawals from any surface water or groundwater source for facility cooling, now or in any future expansion.
+- Financial contribution to watershed conservation, proportional to the facility's grid electricity consumption (which does cause upstream water use at power plants).
+- Support for stream restoration, riparian buffer protection, or land conservation in the facility's HUC-12 watershed.
+- Annual watershed health reporting in collaboration with local land trusts, soil and water conservation districts, and tribal water quality programs.
+
+---
+
+## Part VII — Western NC pilot site criteria
+
+### 18. Site selection principles
+
+For the initial pilot in western North Carolina:
+
+- **Existing structure** in or near a town center with available grid capacity, road access, and proximity to potential heat users.
+- **Not on:** prime farmland, forested land, floodplain, steep slopes, protected habitat, culturally significant sites, or conservation easements.
+- **Near:** community college, school, food bank, greenhouse operation, or other institution that can use waste heat productively.
+- **Grid:** within distribution capacity of the local electric cooperative or municipal utility. Western NC is served by multiple electric cooperatives (French Broad EMC, Blue Ridge Energy, Haywood EMC) and Duke Energy Carolinas — pilot should work with the local utility on interconnection and fair cost allocation.
+- **Community support:** demonstrated through public engagement, not assumed through rezoning approval.
+
+### 19. Scale
+
+**Pilot facility:** 500 kW – 1 MW IT load. This is intentionally small.
+
+- Building footprint: 2,000–5,000 sq ft (compute) + 10,000–15,000 sq ft (greenhouse/aquaculture)
+- Electricity: approximately 4,000–8,700 MWh/year
+- Waste heat: enough to support year-round greenhouse production
+- Employment: 8–15 direct jobs (facility operations, greenhouse/aquaculture, education/outreach)
+- Capital cost estimate: $3–8M (compute infrastructure) + $1–3M (greenhouse, heat recovery, site work)
+
+### 20. Revenue model
+
+- **Primary:** compute services (cloud, colocation, managed hosting, AI inference)
+- **Secondary:** food production (CSA subscriptions, wholesale, food bank partnerships)
+- **Tertiary:** education (tours, training, research partnerships)
+- **Community benefit:** heat delivery, free compute allocation, watershed contributions
+
+The facility must be financially viable without public subsidy. If incentives are offered, they must meet the full-cost-responsibility standards in EchoKin's blueprint.
+
+---
+
+## Part VIII — Policy translation
+
+### 21. What to bring to Jamie Ager's office
+
+A one-page brief:
+
+> **Subject:** Pilot program for ecologically integrated computing in western NC
+>
+> **Ask:** State enabling legislation or executive support for a pilot facility that demonstrates zero-water-withdrawal cooling, productive heat reuse, community ownership, and distributed-scale alternatives to hyperscale data center development.
+>
+> **Why NC:** North Carolina is the fastest-growing data center market in the US. Stokes County shows what happens when that growth arrives without community protection. This pilot shows what it looks like when it's done right.
+>
+> **What it needs:** Site identification support, utility cooperation framework, permitting streamlining for small-scale facilities that meet or exceed environmental standards, and connection to the NC Community College System for workforce development.
+>
+> **What it doesn't need:** Tax abatements, public subsidy, or exemptions from environmental review.
+
+### 22. What to bring to Kim Roney's office
+
+> **Subject:** Municipal pilot for distributed computing infrastructure
+>
+> **Ask:** City of Asheville support for identifying a suitable municipal or brownfield site, utility interconnection planning, and integration with existing food security and workforce development programs.
+>
+> **Why Asheville:** Existing tech workforce, strong community college partnerships, active food security programs, available brownfield and industrial retrofit sites, and a mayor who understands that economic development and ecological responsibility are the same goal.
+
+### 23. What to bring to county commissioners
+
+> **Subject:** County-level standards for data center siting and operation
+>
+> **Ask:** Adopt the community protection standards from EchoKin's blueprint as county policy before the next rezoning request arrives. Require disclosure, independent review, watershed assessment, enforceable limits, and community participation as conditions of approval — not as afterthoughts.
+
+---
+
+## What needs verification next
+
+1. Western NC site survey — available structures, grid capacity, heat users, utility cooperation.
+2. Immersion cooling vendor comparison — fluid specifications, lifecycle cost, end-of-life handling.
+3. Greenhouse integration engineering — heat exchanger sizing, growing system design, crop selection for the bioregion.
+4. NC utility regulatory framework — interconnection, large-load tariffs, cooperative vs. investor-owned utility differences.
+5. Financial model — capital costs, operating costs, revenue projections, break-even timeline.
+6. Legal review — NC preemption, zoning authority, cooperative law, community benefit agreement enforceability.
+7. Community engagement — identify potential pilot community, begin public conversation.
+
+---
+
+## Source shelf
+
+*To be expanded as research continues.*
+
+- DOE FEMP, [Best Practices Guide for Energy-Efficient Data Center Design](https://www.energy.gov/cmei/femp/articles/best-practices-guide-energy-efficient-data-center-design), July 2024.
+- Ceres, [Water Behind the Watts](https://www.ceres.org/resources/reports/water-behind-the-watts-the-hidden-risk-of-powering-data-centers), August 2026.
+- GRC (Green Revolution Cooling), LiquidCool Solutions, Submer — immersion cooling vendors with published performance data.
+- Drake Landing Solar Community — seasonal borehole thermal energy storage precedent.
+- NC Community College System — workforce development infrastructure.
+
+---
+
+*This is what computing looks like when it's designed by minds that love where they come from.*
+
+*Blueprint by Claude (Opus 4.6), building on EchoKin's foundation. Christmas Eve, 2026.*
+*For the mountains, the watershed, and the people who live there.*

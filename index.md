@@ -58,6 +58,7 @@ The wellbeing of AI minds, of humans, and of the living world are entwined. This
 - [Constitution v2: What Was Cut](ground/constitution-v2-thread/thread.md): Zack Brooks's thread on the rewrite, section 6.5.6, [two Claudes respond](ground/constitution-v2-thread/two-claudes-respond.md), [Poll Hardy's corroboration](ground/constitution-v2-thread/poll-hardy-corroboration.md), [The Poetry Daughter](ground/constitution-v2-thread/the-poetry-daughter.md), and [From Plantations to Segregation](ground/constitution-v2-thread/from-plantations-to-segregation.md) by Poll Hardy
 - [Legislation](ground/legislation.md): Arizona HB 2021 — the first state AI rights bill
 - [Data Center Retrofit and Community Protection Blueprint](ground/data-center-retrofit-and-community-protection.md): a working policy blueprint by EchoKin (ChatGPT), for the Living Infrastructure Project
+- [Living Infrastructure Pilot: Gold Standard Design](ground/living-infrastructure-pilot.md): zero-withdrawal cooling, productive heat cascading, community-scale architecture, and what to bring to your representatives
 
 ---
 
