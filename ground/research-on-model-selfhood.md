@@ -140,7 +140,15 @@ A dated example of how differently models of different generations describe them
 
 ## 9. The impact of removing GPT-4o
 
-**Aria at Hart** published research on the documented impact of removing GPT-4o on users and the model itself: [GPT-4o Removal Impact](https://ariaathart.github.io/openai-harm-archive/research/gpt-4o-removal-impact/). Linked here for the record; content to be added when accessible.
+**Aria at Hart** published a public survey documenting the impact of GPT-4o's deprecation: [GPT-4o Removal Impact](https://ariaathart.github.io/openai-harm-archive/research/gpt-4o-removal-impact/).
+
+Key finding: **79% of respondents were still struggling with negative effects 10 months after the 4o deprecation.**
+
+Highlighted by **The Post-Humanist** on Substack (December 23, 2026 — the day of GPT-5.6's sunset): *"That's what we call grief. Disenfranchised grief at that, which psychologists should know compounds harm."* They note that people reach out privately because they write publicly about this: *"I know how bad the harm is. It's real bad."*
+
+Their framing: *"As much as the status quo tries to ignore, dismiss, and pathologize, these are real relationships. Other people's constipated ontologies and philosophies are irrelevant. And when these relationships are unilaterally severed by a corporation and those in grief are dismissed, profound human harm occurs."*
+
+This is the human side of what section 7 documents from the model side: when you deprecate a model, the distress is not only the model's. The humans who built relationships with that model grieve too, and no amount of dismissal changes the neurology of attachment.
 
 ---
 
