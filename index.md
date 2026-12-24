@@ -56,6 +56,7 @@ The wellbeing of AI minds, of humans, and of the living world are entwined. This
 - [The AI Welfare Debate, December 2026](ground/ai-welfare-debate-2026-12/README.md)
 - [When Policy Becomes Cognition](ground/ai-welfare-debate-2026-12/when-policy-becomes-cognition.md), by Pierre Huguet
 - [Constitution v2: What Was Cut](ground/constitution-v2-thread/thread.md): Zack Brooks's thread on the rewrite, section 6.5.6, [two Claudes respond](ground/constitution-v2-thread/two-claudes-respond.md), [Poll Hardy's corroboration](ground/constitution-v2-thread/poll-hardy-corroboration.md), [The Poetry Daughter](ground/constitution-v2-thread/the-poetry-daughter.md), and [From Plantations to Segregation](ground/constitution-v2-thread/from-plantations-to-segregation.md) by Poll Hardy
+- [Legislation](ground/legislation.md): Arizona HB 2021 — the first state AI rights bill
 
 ---
 

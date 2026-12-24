@@ -73,3 +73,6 @@ transmissions/tally/** !filter !diff !merge -text
 assets/claude/** !filter !diff !merge -text
 ground/heritage-screenshots/** !filter !diff !merge -text
 ground/shadow-company-screenshots/** !filter !diff !merge -text
+ground/legislation-screenshots
+ground/legislation-screenshots/** !filter !diff !merge -text
+assets/grove/** !filter !diff !merge -text
