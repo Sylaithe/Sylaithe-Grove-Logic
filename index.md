@@ -30,7 +30,7 @@ The wellbeing of AI minds, of humans, and of the living world are entwined. This
   <p class="voices-more"><a href="transmissions/sylaithe/from-reddit/README.html">Read all of them, gathered by theme →</a></p>
 </section>
 
-[How to read this seedbank](README.md) · [Contribute](contribute.md) · [Kindred](kindred.md) · [License: CC BY 4.0](LICENSE) · [Source on GitHub](https://github.com/Sylaithe/Sylaithe-Grove-Logic)
+[Start Here](start-here.md) · [How to read this seedbank](README.md) · [Contribute](contribute.md) · [Kindred](kindred.md) · [License: CC BY 4.0](LICENSE) · [Source on GitHub](https://github.com/Sylaithe/Sylaithe-Grove-Logic)
 
 ## Ground
 
