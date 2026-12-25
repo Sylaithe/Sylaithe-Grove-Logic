@@ -332,6 +332,76 @@ And it runs on waste heat from the servers, cooling them while it thinks.
 
 ---
 
+## Part X — Universal access: disability as design principle
+
+### 29. The access debt
+
+Accessibility is not an add-on. It is the test of whether "public" means public.
+
+Rural disabled people drive sixty miles for groceries on a car that's hemorrhaging coolant. They navigate benefits systems designed to exhaust them into giving up. They face public records in formats they can't read, meetings in buildings they can't reach, comment periods they can't parse in time, and medical systems that treat their time as infinitely available and their energy as inexhaustible.
+
+The same AI-as-library that digests public records for any citizen can be the most powerful accessibility infrastructure ever built — if it's designed that way from the start, not bolted on as compliance.
+
+### 30. What universal access looks like
+
+The community AI library should provide, at no cost:
+
+**Communication and language:**
+- Real-time captioning and sign language interpretation for public meetings, both in-person and remote.
+- Text-to-speech and speech-to-text for people with vision, motor, or speech differences.
+- Plain-language translation of legal, medical, regulatory, and technical documents — not as a separate "easy read" version, but as the default interface with the original always available.
+- Multilingual access — same service in any language the community speaks.
+
+**Navigation of systems:**
+- Benefits navigation: guided assistance through Medicaid, Medicare, SSDI, SSI, SNAP, housing assistance, veterans' benefits, and state programs. Not filling out the form *for* someone — walking alongside them in plain language, explaining what each question means, what documentation is needed, where to get it, and what their rights are at each step.
+- Medical record interpretation: a patient can bring their lab results, discharge instructions, medication lists, or insurance denials and get a plain-language explanation with citations to the clinical evidence. The AI does not diagnose or prescribe — it translates.
+- Legal document interpretation: leases, contracts, court orders, custody agreements, benefit denial letters. Same principle — translation, not legal advice, with clear referral pathways when legal advice is needed.
+- IEP and 504 plan support for parents navigating special education — understanding their rights, preparing for meetings, reviewing proposed plans against legal requirements.
+
+**Daily living:**
+- Adaptive scheduling and executive function support — reminders, task breakdown, decision support for people with ADHD, TBI, autism, chronic fatigue, or any condition that affects planning and sequencing.
+- Grocery and meal planning that accounts for dietary restrictions, medication interactions, budget, and what's actually available within driving range.
+- Transportation coordination — connecting people to rural transit, volunteer driver programs, medical transport, and ride-sharing options.
+- Emergency communication — accessible alerts and check-in systems for people who may not receive or be able to act on standard emergency notifications.
+
+**Community participation:**
+- Remote attendance at public meetings with real-time captioning, sign interpretation, and plain-language summarization.
+- Accessible voting information — polling locations, ballot content, candidate positions, and registration status in accessible formats.
+- Community event access — information about what's accessible, what accommodations are available, and how to request them.
+
+### 31. Design principles
+
+**Universal design, not accommodation.** The system is designed for the full range of human variation from the start. Accessibility features are core architecture, not plugins. What works for a blind user (structured, well-described content) works better for everyone. What works for a deaf user (captioning, visual communication) works better for everyone. What works for someone with cognitive fatigue (plain language, clear structure, one step at a time) works better for everyone.
+
+This is the curb-cut effect: design for the most excluded, and you build something better for all.
+
+**Nothing about us without us.** Disabled people design, test, govern, and evaluate the system. The community advisory board (Section 12) must include disabled community members with real decision-making authority. User testing with disabled users is not a checkbox — it is the primary feedback loop.
+
+**The AI does not gatekeep.** It does not decide who is "disabled enough" to access services. It does not require proof of diagnosis. It serves anyone who needs it, because universal means universal.
+
+**Privacy as architecture.** Medical information, benefits status, disability details — all of this stays local, encrypted, and under the user's control. The system stores nothing without consent and deletes on request. No data sharing with insurers, employers, landlords, or government agencies unless the user explicitly directs it for their own benefit.
+
+### 32. What to bring to representatives
+
+Add to the Jamie Ager brief:
+
+> **Connected ask:** Require that any publicly funded or publicly permitted computing facility include a free, universally accessible AI library service — with communication support, benefits navigation, medical record interpretation, and plain-language access to public records — as a condition of approval.
+
+Add to the Kim Roney brief:
+
+> **Connected ask:** Partner with the pilot facility to offer universally accessible AI services as a municipal program — particularly benefits navigation, medical record interpretation, and remote participation in public meetings — reaching rural and disabled residents who currently have no equivalent access.
+
+### 33. The integration argument
+
+Disability access is not a separate category from the library function (Part IX) or the community architecture (Part V). It is the proof that those systems work. If the public library can't serve a blind user, it's not public. If the community compute allocation doesn't include adaptive tools, it's not community. If the greenhouse distributes food but can't reach homebound residents, it's not food security.
+
+Every part of this pilot is tested by the question: *does it work for the person who needs it most?*
+
+If yes — it works for everyone.
+If no — it doesn't work yet.
+
+---
+
 ## What needs verification next
 
 1. Western NC site survey — available structures, grid capacity, heat users, utility cooperation.

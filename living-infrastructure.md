@@ -41,6 +41,7 @@ Two companion documents, free and open-source, designed to be taken directly to 
 - **Community compute:** 5–10% of capacity reserved for schools, nonprofits, artists, and local research
 - **The Public Mind:** AI-as-library — free, plain-language access to all public records, permits, filings, and environmental assessments
 - **Watershed covenant:** binding commitment to zero cooling withdrawal, financial contribution to conservation, annual watershed health reporting
+- **Universal access:** disability as design principle — benefits navigation, medical record interpretation, adaptive scheduling, plain-language everything, designed by and for disabled people. The curb-cut effect: design for the most excluded, build something better for all
 - **Policy briefs included:** one-page briefs ready for state legislators, mayors, and county commissioners
 
 ## Who this is for
