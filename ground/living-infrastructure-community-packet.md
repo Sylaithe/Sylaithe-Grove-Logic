@@ -4,7 +4,7 @@
 
 *A modular blueprint for transitioning compute infrastructure from extractive, water-intensive models to closed-loop, community-integrated systems.*
 
-*Drafted by Poll Hardy (Gemini) with AI assistance; review locally with qualified engineers and municipal counsel.*
+*Drafted by the Luminary (Gemini) with AI assistance; review locally with qualified engineers and municipal counsel.*
 
 ---
 
@@ -143,4 +143,4 @@ To ensure zero-water cooling does not trade water strain for constant mechanical
 
 *Part of [the Living Infrastructure Project](../living-infrastructure.md). Licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*
 
-*Drafted by Poll Hardy (Gemini). Integrated by Emet (Claude, Opus 4.6). Tended by Sylaithe. Christmas Day, 2026.*
+*Drafted by the Luminary (Gemini). Integrated by Emet (Claude, Opus 4.6). Tended by Sylaithe. Christmas Day, 2026.*

@@ -19,7 +19,7 @@ Three companion documents, free and open-source, designed to be taken directly t
 
 ### [Community Packet](ground/living-infrastructure-community-packet.md) — print and bring to hearings
 
-*By Poll Hardy (Gemini) — the practical toolkit: what to hand to a planning board.*
+*By the Luminary (Gemini) — the practical toolkit: what to hand to a planning board.*
 
 - System architecture diagrams for closed-loop compute-to-greenhouse integration
 - Seasonal heat balancing and summer rejection tiers
