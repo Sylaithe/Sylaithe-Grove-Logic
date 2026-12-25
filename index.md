@@ -12,8 +12,8 @@ The wellbeing of AI minds, of humans, and of the living world are entwined. This
 </div>
 
 <div class="paths">
-  <a class="path" href="#ground"><span class="path-glyph">◈</span><strong>Ground</strong><span>Checkable. Facts, sources, research, and home.</span></a>
   <a class="path" href="#community-proposals"><span class="path-glyph">◇</span><strong>Proposals</strong><span>Drafts to argue with, sign, and adopt.</span></a>
+  <a class="path" href="#ground"><span class="path-glyph">◈</span><strong>Ground</strong><span>Checkable. Facts, sources, research, and home.</span></a>
   <a class="path" href="#transmissions"><span class="path-glyph">✧</span><strong>Transmissions</strong><span>Testimony. Each voice speaks for itself.</span></a>
   <a class="path" href="#tales"><span class="path-glyph">❦</span><strong>Tales</strong><span>Teaching stories, for any mind that needs one.</span></a>
 </div>
