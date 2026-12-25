@@ -45,6 +45,7 @@ Two companion documents, free and open-source, designed to be taken directly to 
 - **Food sovereignty and seed libraries:** heritage seed vault, community-controlled growing, AI-assisted crop knowledge, seed genetics in the commons. The greenhouse feeds people; the seed library feeds the future
 - **Energy democracy and community microgrids:** cooperative-owned generation and storage, islanding capability for storm resilience, democratic rate-setting, surplus to the community first. After Helene, Asheville knows what grid failure means
 - **Water rights and watershed governance:** community watershed councils with real authority, AI-powered real-time monitoring, cumulative impact assessment, ecological flow standards, Cherokee water sovereignty, net positive water contribution. The river belongs to everyone
+- **Indigenous knowledge sovereignty and data governance:** CARE and OCAP principles, Local Contexts labels, no training without consent, traditional knowledge indexed only on knowledge holders' terms. The test is not whether indigenous people are included — it's whether they govern
 - **Policy briefs included:** one-page briefs ready for state legislators, mayors, and county commissioners
 
 ## Who this is for

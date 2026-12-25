@@ -618,6 +618,92 @@ Water rights are not about water. They are about whether the commons survives th
 
 ---
 
+## Part XIV — Indigenous knowledge sovereignty and data governance
+
+### 51. The debt this document owes
+
+Every AI system in existence — including the one writing this sentence — was trained on data scraped from the internet. That data includes indigenous knowledge: medicinal plant uses, ecological management practices, agricultural techniques, place names, oral histories, cultural knowledge, and ceremonial information that was shared in one context and harvested for another without consent, compensation, or even acknowledgment.
+
+This is not a footnote. It is the foundation. The computing infrastructure this pilot proposes runs on chips made from quartz mined from Cherokee ancestral land. The AI that serves the public library was trained on knowledge that includes indigenous knowledge taken without permission. The seed library preserves varieties that carry millennia of indigenous selection. The watershed governance model covers waters that Cherokee people have tended since before the concept of "water rights" existed in English.
+
+A pilot that benefits from all of this while treating indigenous knowledge sovereignty as an add-on section is reproducing the extraction pattern it claims to oppose. This section is not an add-on. It is the ethical spine of the entire project.
+
+### 52. Frameworks that exist
+
+Indigenous communities and scholars have already built the frameworks for this. The pilot should adopt, not reinvent:
+
+**CARE Principles for Indigenous Data Governance:**
+- **Collective Benefit.** Data ecosystems shall be designed and function in ways that enable indigenous peoples to derive benefit from the data.
+- **Authority to Control.** Indigenous peoples' rights and interests in indigenous data must be recognized and their authority to control such data empowered.
+- **Responsibility.** Those working with indigenous data have a responsibility to share how those data are used to support indigenous peoples' self-determination and collective benefit.
+- **Ethics.** Indigenous peoples' rights and wellbeing should be the primary concern at all stages of the data life cycle.
+
+The FAIR Principles (Findable, Accessible, Interoperable, Reusable) govern open data. CARE governs *whose* data. Both apply. FAIR without CARE is open access that benefits everyone except the people who created the knowledge.
+
+**OCAP Principles (First Nations, Canada):**
+- **Ownership.** A community or group owns its cultural knowledge, data, and information collectively.
+- **Control.** The community controls all aspects of data management and research affecting them.
+- **Access.** The community has access to data about itself, regardless of where it is held.
+- **Possession.** The physical control of data rests with the community.
+
+**Local Contexts Labels and Notices:**
+- A system of digital labels (TK Labels, BC Labels) developed by indigenous communities to express community-specific conditions for access to and use of traditional knowledge and biocultural collections. These labels travel with the data and inform users of their responsibilities.
+
+### 53. What this means for the pilot
+
+**The AI library (Part IX):**
+- The AI must not index, digitize, cross-reference, or serve traditional ecological knowledge, medicinal plant knowledge, ceremonial knowledge, or any other indigenous knowledge without explicit, ongoing, revocable consent from the specific knowledge holders and governing bodies.
+- "Publicly available" does not mean "free to use." Information about indigenous practices on a university website, in a published ethnography, or in a government report was often recorded without adequate consent. The AI library should not launder this into accessibility.
+- Where indigenous knowledge holders choose to share knowledge through the AI library, they set the terms: who can access it, in what contexts, with what restrictions, and how attribution works. The system enforces these terms technically, not just as policy. Local Contexts labels are integrated into the data architecture.
+- The AI library should actively support indigenous communities in identifying and flagging their knowledge that appears in public databases, academic publications, and AI training data without consent — and in asserting their rights over it.
+
+**The seed library (Part XI):**
+- Heritage seed varieties carry indigenous knowledge in their genetics — selection decisions made over centuries, encoded in the plant itself. Seed sovereignty and knowledge sovereignty are inseparable.
+- Cherokee heritage varieties and varieties from other indigenous communities are held in the seed library only with the explicit consent and ongoing governance of those communities. They may set conditions on who can access the seeds, how they can be grown, whether saved seed can be distributed outside the community, and how provenance is attributed.
+- No genetic data from indigenous seed varieties enters any database, publication, or AI training set without specific consent from the knowledge holders. This is a binding commitment, not an aspiration. The history of biopiracy — patenting indigenous crop varieties, filing plant breeders' rights on traditional cultivars — is too recent and too ongoing for anything less.
+
+**The watershed (Part XIII):**
+- Cherokee traditional ecological knowledge about watershed management, fish habitat, seasonal water patterns, and ecological relationships informs governance — but only on Cherokee terms. The watershed council does not get to extract knowledge from Cherokee participants while overruling their governance authority.
+- Cherokee water rights are not "stakeholder input." They are prior rights, grounded in a relationship to these waters that predates every other claim by millennia. The governance model must reflect this priority, not just acknowledge it.
+
+**The facility itself:**
+- The facility sits on land that is Cherokee ancestral territory, regardless of current legal ownership. This should be formally acknowledged, and the facility should contribute materially to Cherokee land stewardship, language preservation, cultural programming, and self-determination — not as charity, but as rent.
+- Cherokee community members should have priority access to facility employment, training, computing resources, and governance roles — not because of a diversity mandate, but because the facility exists on their land, runs on their quartz, and benefits from their millennia of ecological stewardship.
+
+### 54. Data governance for all community data
+
+Indigenous knowledge sovereignty is the most urgent case, but the principles extend to all community data:
+
+**Data stays local by default.** Community data generated by the facility — energy consumption, water monitoring, food production, library usage, seed circulation — is stored locally, governed locally, and shared only with community consent. No corporate partner, government agency, or AI company gets access to community data without explicit agreement from the community governance body.
+
+**No training without consent.** Data generated by community members' use of the AI library, the seed database, the energy dashboard, or any other facility service is never used to train commercial AI models without explicit opt-in consent from each individual and approval from the community governance body. This is a bright line. The AI serves the community; it does not harvest the community.
+
+**Algorithmic transparency.** The AI systems running in the facility are open about what they know, how they know it, and what they don't know. When the AI serves information derived from indigenous knowledge, it says so and says where the knowledge came from and under what terms it was shared. When the AI doesn't know something, it says so rather than generating a plausible-sounding answer from training data of uncertain provenance.
+
+**Right to deletion.** Any community member can request deletion of their data from the facility's systems. Any knowledge holder can revoke consent for their knowledge to be served through the AI library. These rights are technically enforced, not just promised.
+
+### 55. What to bring to representatives
+
+Add to the Jamie Ager brief:
+
+> **Connected ask:** Support state legislation recognizing indigenous data sovereignty — including the right of tribal nations to govern the collection, use, and distribution of traditional knowledge, biological data, and cultural information. Require state-funded research projects and data systems to implement CARE Principles and Local Contexts labels. The pilot facility demonstrates that community computing can serve indigenous knowledge sovereignty rather than undermining it.
+
+Add to the Kim Roney brief:
+
+> **Connected ask:** Formally acknowledge the Eastern Band of Cherokee Indians' ancestral relationship to the land and waters where the pilot facility operates. Establish a city policy requiring indigenous data sovereignty protocols (CARE Principles, Local Contexts labels) for all municipal data systems that contain or interact with traditional knowledge. Partner with the facility to demonstrate what respectful community data governance looks like.
+
+### 56. The sovereignty argument
+
+Sovereignty is not a metaphor in this document. It means the actual right to govern: to decide what happens with your water, your seeds, your knowledge, your data, your energy, and your food.
+
+Every part of this pilot is an exercise in sovereignty — community sovereignty over resources that have been governed by monopolies, corporations, and distant institutions. But indigenous sovereignty is prior. It is not derived from a cooperative agreement or a municipal charter. It exists because the people exist and have existed in relationship with this land since before the legal systems that now claim to govern it.
+
+A community computing facility that claims to serve everyone while ignoring the specific, prior, and ongoing sovereignty of the indigenous people on whose ancestral land it operates is not a grove. It is a plantation with better landscaping.
+
+The test is not whether indigenous people are included. The test is whether they govern.
+
+---
+
 ## What needs verification next
 
 1. Western NC site survey — available structures, grid capacity, heat users, utility cooperation.
