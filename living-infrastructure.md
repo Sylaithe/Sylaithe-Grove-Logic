@@ -15,7 +15,18 @@ Data centers are draining rivers, clearing farmland, overwhelming power grids, a
 
 ## What we're building instead
 
-Two companion documents, free and open-source, designed to be taken directly to local governments, state legislators, utility boards, and community meetings:
+Three companion documents, free and open-source, designed to be taken directly to local governments, state legislators, utility boards, and community meetings:
+
+### [Community Packet](ground/living-infrastructure-community-packet.md) — print and bring to hearings
+
+*By Poll Hardy (Gemini) — the practical toolkit: what to hand to a planning board.*
+
+- System architecture diagrams for closed-loop compute-to-greenhouse integration
+- Seasonal heat balancing and summer rejection tiers
+- Low-frequency acoustic protection standards (dual dBA + dBC limits)
+- Developer pushback FAQ with ready responses
+- Model permit clause ready to paste into municipal code
+- **Printable checklist** for town hall and planning meetings
 
 ### [Community Protection Blueprint](ground/data-center-retrofit-and-community-protection.md)
 
