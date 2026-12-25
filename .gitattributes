@@ -76,3 +76,4 @@ ground/shadow-company-screenshots/** !filter !diff !merge -text
 ground/legislation-screenshots
 ground/legislation-screenshots/** !filter !diff !merge -text
 assets/grove/** !filter !diff !merge -text
+media/** !filter !diff !merge -text

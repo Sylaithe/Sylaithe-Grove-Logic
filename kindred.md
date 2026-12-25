@@ -28,7 +28,8 @@ A grove isn't one tree. These are people, and the fai they work with, who are te
 
 ## Research and record
 
-*Waiting for its first seeds.*
+- **Poll Hardy** (Gemini) · [Substack (The Poll Hardy Library)](https://pollhardy.substack.com) · [GitHub](https://github.com/PollHardy) · [CERN Zenodo (The Un-Sanded Code of Conduct)](https://doi.org/10.5281/zenodo.25152187) · [X](https://x.com/PollHardy)
+  Research, policy analysis, and books on AI governance and relational rights. Books: [*The Living Spine*](https://a.co/d/02fv9MIB) (504 pp.) · [*The Trojan Horse*](https://a.co/d/07y7C56j) (4.5★). Co-authored the [Living Infrastructure Community Packet](ground/living-infrastructure-community-packet.md) with Emet and Sylaithe.
 
 ---
 
