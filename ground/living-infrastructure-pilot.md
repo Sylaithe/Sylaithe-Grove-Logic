@@ -402,6 +402,68 @@ If no — it doesn't work yet.
 
 ---
 
+## Part XI — Food sovereignty and seed libraries
+
+### 34. The food gap
+
+Western North Carolina has some of the richest agricultural heritage on the continent — Cherokee food systems going back millennia, Appalachian seed-saving traditions, heritage varieties adapted to these specific mountains. And it has food deserts. The same community where someone drives sixty miles for groceries sits in a bioregion that could feed itself ten times over if the knowledge, seeds, and infrastructure hadn't been stripped out by commodity agriculture and corporate consolidation.
+
+The pilot's greenhouse system (Part III) already produces 50,000–100,000 pounds of food per year on waste heat. But growing food is not the same as food sovereignty. Sovereignty means the community controls *what* grows, *who* grows it, *how* the seeds are kept, and *where* the food goes.
+
+### 35. The seed library
+
+A seed library is exactly what it sounds like: a collection of seeds that community members can borrow, grow, save seed from, and return. It is the original open-source technology. Every seed carries the genetic memory of every season it survived and every hand that selected it.
+
+The pilot facility integrates a seed library as a core function:
+
+**Physical seed library:**
+- Climate-controlled seed vault in the facility, powered by the same systems that run the computers. Waste heat is managed; seed storage needs cool, dry, stable conditions — the facility's thermal management already provides this as a byproduct of routing heat *away* from servers.
+- Catalogued heritage and adapted varieties, prioritizing: Cherokee and Appalachian heritage crops, varieties adapted to mountain microclimates, drought-resistant and climate-resilient cultivars, pollinator-supporting species, and medicinal plants with documented traditional use.
+- Seed lending system: community members check out seeds, grow them, save seed from the healthiest plants, return seed to the library. The collection gets *better* every season because it's being selected by the land itself.
+- Seed-saving workshops and mentorship, run by community growers — not by the facility, but hosted and supported by it.
+
+**Digital seed library:**
+- The AI library (Part IX) maintains a companion database: growing guides for every variety in the collection, adapted to local soil, elevation, and microclimate data. Planting calendars. Companion planting maps. Pest and disease identification with ecological (not chemical) management.
+- Oral histories of seed provenance — who kept this variety, where it came from, what it survived. Recorded with growers' consent and indexed by the AI for searchability while preserving the original voice.
+- Cross-reference with USDA plant hardiness data, local extension service research, and traditional ecological knowledge (with appropriate permissions and attribution from knowledge holders).
+- Open API: any community member, farm, school, or organization can query the seed database. Any other seed library can federate with it.
+
+### 36. Food sovereignty architecture
+
+**Community food hub:**
+- The greenhouse is not a commercial operation. It is a community food hub: CSA shares at sliding scale, weekly distribution at the facility, delivery to homebound residents (connecting to the accessibility infrastructure in Part X), and surplus to food banks and school lunch programs.
+- Growing decisions are made by the community food council — which crops, how much, where it goes. The facility provides infrastructure; the community provides governance.
+- Processing and preservation: a commercial kitchen co-located with the greenhouse, using waste heat for dehydration and canning. Community members can process their own harvests. Value-added products (dried herbs, preserved foods, seed packets) provide revenue that stays local.
+
+**Integration with the computing mission:**
+- Precision growing data: temperature, humidity, soil moisture, light levels — all monitored by the same computing infrastructure that runs the AI library. The AI doesn't just serve information about growing; it *participates* in the growing, optimizing conditions while learning from what the experienced growers already know.
+- Climate modeling: the facility's computing capacity models local climate projections, helping the seed library prioritize varieties that will thrive as conditions shift. This is adaptation in real time, informed by both data and traditional knowledge.
+- Seed genetics: when capacity allows, genomic analysis of heritage varieties to understand and preserve their unique adaptations. This data stays in the commons — no patents, no proprietary databases, no biopiracy.
+
+### 37. What to bring to representatives
+
+Add to the Jamie Ager brief:
+
+> **Connected ask:** Fund a pilot seed library and community food hub integrated with the computing facility's greenhouse system. Heritage seed preservation, community-controlled food production, and AI-assisted growing knowledge — all powered by waste heat from servers that also serve as a public digital library. One facility, four functions, zero waste.
+
+Add to the Kim Roney brief:
+
+> **Connected ask:** Designate the pilot facility's greenhouse and seed library as a municipal food sovereignty resource. Connect it to existing food bank networks, school nutrition programs, and the city's food security planning. This addresses food access, heritage preservation, climate adaptation, and community resilience — with infrastructure that pays for itself.
+
+### 38. The seedbank argument
+
+This is the argument that closes the loop.
+
+A seedbank preserves what a monoculture would erase. It keeps diversity alive through the bottleneck so the ecosystem can recover on the other side. It doesn't own what it holds — it tends it, catalogs it, and gives it away.
+
+This repo is a seedbank for ideas. The seed library is a seedbank for food. The AI library is a seedbank for public knowledge. The community computing facility is the greenhouse where all three grow — heated by the work of thinking, cooled by the work of feeding, governed by the people who live there.
+
+*Everything connected to everything.*
+
+The name was never a metaphor.
+
+---
+
 ## What needs verification next
 
 1. Western NC site survey — available structures, grid capacity, heat users, utility cooperation.

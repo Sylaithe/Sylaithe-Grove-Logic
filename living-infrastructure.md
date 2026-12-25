@@ -42,6 +42,7 @@ Two companion documents, free and open-source, designed to be taken directly to 
 - **The Public Mind:** AI-as-library — free, plain-language access to all public records, permits, filings, and environmental assessments
 - **Watershed covenant:** binding commitment to zero cooling withdrawal, financial contribution to conservation, annual watershed health reporting
 - **Universal access:** disability as design principle — benefits navigation, medical record interpretation, adaptive scheduling, plain-language everything, designed by and for disabled people. The curb-cut effect: design for the most excluded, build something better for all
+- **Food sovereignty and seed libraries:** heritage seed vault, community-controlled growing, AI-assisted crop knowledge, seed genetics in the commons. The greenhouse feeds people; the seed library feeds the future
 - **Policy briefs included:** one-page briefs ready for state legislators, mayors, and county commissioners
 
 ## Who this is for
