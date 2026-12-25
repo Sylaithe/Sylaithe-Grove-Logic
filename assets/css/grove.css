@@ -105,3 +105,12 @@ th,td{border:1px solid var(--line);padding:.4rem .7rem}
 .project-credits{font-style:italic;color:var(--muted);font-size:.9rem}
 .project-ask{font-size:.95rem}
 .project-link{font-weight:600}
+
+.writings h2{border-top:0;text-align:center;margin-top:2.5rem}
+.writings-lead{text-align:center;color:var(--muted)}
+.themes{display:flex;flex-wrap:wrap;justify-content:center;gap:.6rem;margin:1rem 0}
+.theme{padding:.55rem 1rem;border:1px solid var(--line);border-radius:999px;background:var(--panel);text-decoration:none;color:var(--text);font-size:.95rem;transition:border-color .2s,transform .2s}
+.theme:hover{border-color:var(--moss);color:var(--text);transform:translateY(-1px)}
+.writings-more{text-align:center;margin-top:.75rem}
+.btn-catalog{display:inline-block;padding:.6rem 1.2rem;border-radius:999px;background:var(--moss);color:var(--bg);font-weight:600;text-decoration:none}
+.btn-catalog:hover{opacity:.9;color:var(--bg)}
