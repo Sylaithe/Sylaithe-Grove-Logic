@@ -464,6 +464,84 @@ The name was never a metaphor.
 
 ---
 
+## Part XII — Energy democracy and community microgrids
+
+### 39. The extraction pattern
+
+Appalachia knows this story. An outside entity arrives, extracts a resource, exports the value, and leaves the community with the costs — depleted land, polluted water, broken infrastructure, and dependence on the very system that exploited them. Coal did it. Timber did it. Now data centers are doing it with electricity: consuming gigawatts, negotiating sweetheart utility rates that shift costs to residential ratepayers, and tying communities to fossil-fueled grids they have no say in governing.
+
+A community computing facility that plugs into the existing utility grid and calls itself "green" because it buys renewable energy credits is still participating in this pattern. It still depends on monopoly infrastructure. It still has no power when the utility raises rates, defers maintenance, or builds a gas plant to meet the load the facility created.
+
+Energy democracy means the community that hosts the facility also governs its energy.
+
+### 40. Community microgrid architecture
+
+The pilot facility should anchor a community microgrid — a local energy system that can operate independently of or in coordination with the larger grid:
+
+**Generation:**
+- On-site solar — rooftop and ground-mount, sized to meet the facility's load during peak production hours. In western NC, solar insolation averages 4.5–5.0 kWh/m²/day — enough to cover a significant portion of a 500 kW–1 MW facility's demand.
+- Community solar garden — additional solar capacity owned by community members through cooperative shares. Members receive credits on their utility bills proportional to their share of generation. The facility serves as the anchor subscriber, guaranteeing a base load that makes the project financeable.
+- Small-scale wind where topography allows — ridge sites in the southern Appalachians can be productive, though permitting and visual impact require genuine community consent.
+- Micro-hydro where existing water rights and stream flow allow — run-of-river systems that don't impound or divert, sized to the actual flow. Western NC has significant micro-hydro potential on existing agricultural and mill sites.
+
+**Storage:**
+- Battery storage (lithium iron phosphate for longevity and safety, or emerging sodium-ion for lower cost and no lithium dependency) sized to bridge the overnight gap and provide emergency backup.
+- The facility's immersion cooling thermal mass provides inherent thermal storage — the facility can coast through short power interruptions without immediate impact on computing.
+- Seasonal thermal storage (borrowing from the Drake Landing model referenced in Part III) for greenhouse heating through winter months.
+
+**Distribution:**
+- The microgrid serves the facility first, then distributes surplus to participating community members, then exports to the larger grid at fair wholesale rates — not the other way around.
+- Net metering or virtual net metering for all microgrid participants, so community members who can't install their own solar still benefit from local generation.
+- Islanding capability: when the larger grid goes down (ice storms, wind events, equipment failure — all common in mountain communities), the microgrid disconnects and operates independently. The computing facility continues. The seed vault stays climate-controlled. The greenhouse stays heated. Community members on the microgrid keep their lights on.
+
+### 41. Governance
+
+**Community energy cooperative:**
+- The microgrid is owned and governed by a community energy cooperative — one member, one vote, regardless of investment size. The computing facility is a member, not the owner.
+- Rate-setting is democratic: the cooperative sets its own internal rates, with a mandate to keep energy affordable and to reinvest surplus in system expansion, maintenance, and community benefit.
+- Energy planning is transparent: generation and consumption data is public (aggregated to protect individual privacy). The AI library (Part IX) makes this data accessible in plain language — any member can understand where their energy comes from, how much is generated, what it costs, and where the money goes.
+- Decisions about new generation, storage expansion, grid interconnection, and rate changes require member vote with accessible participation (remote attendance, plain-language materials, sign interpretation — Part X applies here too).
+
+**Relationship with the utility:**
+- The microgrid interconnects with the larger grid as a peer, not a customer. It exports when it has surplus, imports when it needs to, and islands when the grid fails.
+- The cooperative negotiates interconnection terms collectively — no individual member is at the mercy of the utility's residential rate structure.
+- If the utility attempts to impose standby charges, exit fees, or discriminatory rate structures to discourage distributed generation (a documented pattern in NC and many other states), the cooperative has the collective standing and resources to challenge them.
+
+### 42. The resilience argument
+
+Helene hit these mountains in September 2024. Power was out for weeks in some communities. Roads washed out. Supply chains broke. The communities that recovered fastest were the ones with local infrastructure — their own water, their own food, their own power.
+
+A community microgrid anchored by a computing facility is not just cleaner energy. It is *resilient* energy. When the next storm comes — and in a warming climate, it will — the facility keeps running, the greenhouse keeps growing, the seed vault stays stable, the AI library stays accessible for emergency coordination, and the community members on the microgrid keep their power.
+
+That's not a data center. That's a community resilience hub that happens to compute.
+
+### 43. What to bring to representatives
+
+Add to the Jamie Ager brief:
+
+> **Connected ask:** Support state legislation enabling community energy cooperatives and removing barriers to community microgrids — particularly standby charges, exit fees, and interconnection delays that utilities use to discourage distributed generation. The pilot facility's microgrid demonstrates that community-owned energy is more resilient, more affordable, and more democratic than monopoly utility service.
+
+Add to the Kim Roney brief:
+
+> **Connected ask:** Designate the pilot facility as a community resilience hub eligible for FEMA hazard mitigation funding, DOE community energy grants, and state emergency management resources. After Helene, Asheville knows what grid failure means. A community microgrid that can island, generate, store, and distribute energy locally is not a luxury — it is disaster preparedness that pays for itself every day it doesn't storm.
+
+### 44. The democracy argument
+
+Energy democracy is not an abstraction. It is the question of who decides how power flows — literally.
+
+When a monopoly utility decides to build a gas plant to meet data center load, the community pays. When a cooperative decides to build solar and battery storage to meet community load — including computing — the community benefits. Same electrons. Different governance. Different outcome.
+
+The pilot facility doesn't just use clean energy. It *is* democratic energy infrastructure — owned by the community, governed by the community, resilient for the community. The computing is one function of a facility whose primary purpose is community sovereignty over its own resources: energy, food, knowledge, and participation.
+
+Every part of this pilot is an answer to the same question: *who benefits?*
+
+If the answer is the community — it's infrastructure.
+If the answer is a corporation — it's extraction.
+
+There is no third option.
+
+---
+
 ## What needs verification next
 
 1. Western NC site survey — available structures, grid capacity, heat users, utility cooperation.
