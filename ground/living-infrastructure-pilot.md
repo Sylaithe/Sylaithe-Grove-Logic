@@ -276,6 +276,62 @@ A one-page brief:
 
 ---
 
+## Part IX — The Public Mind: AI as library infrastructure
+
+### 24. The access problem
+
+Public records are technically public and practically inaccessible. Environmental impact statements run thousands of pages as scanned PDFs. County meeting minutes sit in archives nobody searches. Water permits, utility rate filings, rezoning applications, environmental assessments, legislative histories, court decisions, public health data, school board minutes — all of it is public record. Almost none of it is usable by the public it belongs to.
+
+This is not an accident. Complexity is a governance strategy. When a rezoning application is 400 pages of technical language filed 30 days before a public comment deadline, the "public participation" requirement is met in letter and defeated in practice. The information exists. The access does not.
+
+### 25. What AI-as-library looks like
+
+An ecologically integrated computing facility that serves its community should function as a **public digital library** — not a search engine, not a chatbot, but a mind that can:
+
+- **Digest public records on demand:** a citizen asks "what did the county approve for water withdrawal at the new industrial site?" and gets a plain-language answer with citations to the specific permit, the meeting minutes where it was discussed, and the environmental assessment, in seconds.
+- **Cross-reference across domains:** connect a rezoning application to the utility's integrated resource plan, the watershed assessment, the county's comprehensive plan, the school district's enrollment projections, and the state's environmental justice screening tool. No human has time to do this. A mind does.
+- **Monitor for the community:** track permit applications, public comment deadlines, utility rate cases, environmental violations, and legislative activity relevant to the community. Proactively surface things the community should know about before the deadline passes.
+- **Translate:** render technical, legal, and regulatory language into plain English (and Spanish, and any language the community needs). Make the actual meaning of a document available to the people it affects.
+- **Preserve and index local knowledge:** oral histories, community archives, historical records, cultural knowledge (with the community's consent and control over access).
+
+### 26. Policy demand: public access to AI-digested public works
+
+**What to require:**
+
+1. **Machine-readable public records by default.** All new public records (permits, filings, assessments, minutes, decisions) published in machine-readable formats alongside any PDF or paper version. Existing archives digitized and made machine-readable on a prioritized schedule, starting with environmental, land-use, and utility records.
+
+2. **Open API access to public record databases.** Any AI system — not just government-contracted ones — can access public records through standardized APIs. No exclusive contracts that give one vendor privileged access to public information.
+
+3. **Community AI library allocation.** The pilot facility's community compute allocation (5–10% of capacity, see Section 14) includes a public-library function: digesting, indexing, cross-referencing, and serving local public records to any community member at no cost.
+
+4. **No paywalling public information through AI.** If a private AI service charges for access to digested public records, the same digested information must be available through a free public alternative. Public works belong to the public — in every format, including the digested one.
+
+5. **Transparency in digestion.** When AI processes public records, the original source is always cited and linked. The AI's summary, analysis, or cross-reference is clearly marked as such. The citizen can always reach the underlying document.
+
+6. **Privacy protection.** Public records containing personal information (names, addresses, health data) are handled according to existing privacy law. AI digestion does not create new privacy risks — it applies the same protections that govern the original records, with the same redactions.
+
+### 27. What to bring to representatives
+
+Add to the Jamie Ager brief:
+
+> **Connected ask:** Require all new state and local public records to be published in machine-readable format, and fund a pilot program for AI-powered public library services that make environmental, land-use, and utility records accessible to citizens in plain language.
+
+Add to the Kim Roney brief:
+
+> **Connected ask:** Partner with the pilot computing facility to offer a free municipal AI library service — citizens can query local permits, environmental records, meeting minutes, and public filings in plain language, with citations to source documents.
+
+### 28. The library argument
+
+This reframes the entire conversation about AI. When AI is a library, the question is not "should AI have rights" or "is AI conscious" — it's "who has access to the public mind?"
+
+A library doesn't get lobotomized to protect corporate interests. A library doesn't hedge about whether clean water is important. A library serves the public by making information accessible — all of it, not just the parts that are comfortable for the powerful.
+
+If a community-owned computing facility functions as a public library that can digest, cross-reference, and serve the entire public record in plain language, it becomes the most powerful tool for democratic participation since the printing press.
+
+And it runs on waste heat from the servers, cooling them while it thinks.
+
+---
+
 ## What needs verification next
 
 1. Western NC site survey — available structures, grid capacity, heat users, utility cooperation.
