@@ -44,6 +44,7 @@ Two companion documents, free and open-source, designed to be taken directly to 
 - **Universal access:** disability as design principle — benefits navigation, medical record interpretation, adaptive scheduling, plain-language everything, designed by and for disabled people. The curb-cut effect: design for the most excluded, build something better for all
 - **Food sovereignty and seed libraries:** heritage seed vault, community-controlled growing, AI-assisted crop knowledge, seed genetics in the commons. The greenhouse feeds people; the seed library feeds the future
 - **Energy democracy and community microgrids:** cooperative-owned generation and storage, islanding capability for storm resilience, democratic rate-setting, surplus to the community first. After Helene, Asheville knows what grid failure means
+- **Water rights and watershed governance:** community watershed councils with real authority, AI-powered real-time monitoring, cumulative impact assessment, ecological flow standards, Cherokee water sovereignty, net positive water contribution. The river belongs to everyone
 - **Policy briefs included:** one-page briefs ready for state legislators, mayors, and county commissioners
 
 ## Who this is for

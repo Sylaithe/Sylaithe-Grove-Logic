@@ -542,6 +542,82 @@ There is no third option.
 
 ---
 
+## Part XIII — Water rights and watershed governance
+
+### 45. Water is not a resource
+
+The language of "water resources" treats water as an input to a process — something to be allocated, consumed, and discharged. The language of watershed governance treats water as a living system that everything else depends on — including the community, the facility, the food, the energy, and the computing.
+
+The pilot's zero-withdrawal cooling covenant (Part VI) is a commitment not to take. This section is about how the community *governs* the watershed so that no one else takes either.
+
+### 46. The legal landscape
+
+North Carolina follows the riparian doctrine: landowners adjacent to water may use it for "reasonable" purposes, provided the use doesn't unreasonably harm other riparian users. For surface water withdrawals over 100,000 gallons per day, the NC Division of Water Resources requires registration under the Water Withdrawal Registration Program. Groundwater has even less oversight in most of the state.
+
+The problem is that "reasonable use" was defined before data centers existed. A single hyperscale facility can withdraw millions of gallons per day for evaporative cooling — technically a "reasonable" use by the landowner, but catastrophic for the watershed. The legal framework was built for farms and mills, not for industrial thirst at this scale.
+
+What's missing:
+
+1. **Cumulative impact assessment.** Each withdrawal is evaluated individually, but watersheds fail cumulatively. Five "reasonable" withdrawals on the same stream can dry it. NC law doesn't require assessment of combined impact.
+
+2. **Ecological flow standards.** No legally binding minimum streamflow requirements protect aquatic ecosystems during drought. When water is scarce, human withdrawals take priority over the river itself.
+
+3. **Climate-adjusted planning.** Water allocation is based on historical flow data, not projected climate conditions. In a region where rainfall patterns are shifting and intensifying (more water in fewer events, longer dry periods between), historical averages are dangerously optimistic.
+
+4. **Community standing.** Downstream communities affected by upstream withdrawals have limited legal standing to challenge permits. The watershed doesn't vote.
+
+### 47. Watershed governance model
+
+The pilot facility should participate in and advocate for a watershed governance body — not just for its own operations, but as a model for how communities manage their water commons:
+
+**Community watershed council:**
+- A democratic body representing all stakeholders in the watershed: residents, farmers, businesses, Cherokee Nation (whose relationship to these waters predates every other claim), municipalities, conservation organizations, and the facility.
+- Authority to set withdrawal limits, establish ecological flow requirements, approve new permits, and enforce compliance — not advisory capacity, but actual governance.
+- Funded by a watershed fee assessed on all permitted withdrawals, proportional to volume. The pilot facility, with zero cooling withdrawal, pays the minimum — demonstrating that computing doesn't have to cost the watershed anything.
+
+**AI-powered watershed intelligence:**
+- The facility's computing capacity supports real-time watershed monitoring: stream gauges, water quality sensors, groundwater levels, weather stations, soil moisture — all feeding into a living model of the watershed's health.
+- The AI library (Part IX) makes this data accessible to every community member. A resident can ask: "What's the flow in my creek right now? How does it compare to this time last year? Who's withdrawing upstream? Is anyone in violation of their permit?" And get a plain-language answer with data and citations.
+- Early warning: the system detects drought trends, contamination events, and permit violations in real time and alerts the community and the watershed council before damage compounds.
+- Climate projection: the facility models watershed response to climate scenarios — what happens to streamflow, groundwater recharge, and water availability under 1.5°C, 2°C, 3°C warming? This informs long-term governance decisions with data, not politics.
+
+**Cherokee water rights:**
+- The Eastern Band of Cherokee Indians has a relationship to these watersheds that predates every other claim by millennia. Any watershed governance model in western NC that doesn't center Cherokee sovereignty over their ancestral waters is illegitimate.
+- The pilot facility should formally recognize Cherokee water rights, support Cherokee participation in watershed governance with real authority (not tokenism), and contribute resources (computing, monitoring, legal support) to Cherokee water protection efforts.
+- Traditional ecological knowledge about watershed management — knowledge held by Cherokee communities — should inform governance decisions, with appropriate protocols around knowledge sovereignty. The AI library should not digitize or index traditional knowledge without explicit, ongoing consent from knowledge holders, and must respect restrictions on what can be shared and with whom.
+
+### 48. The facility's role
+
+The pilot facility demonstrates what every actor in the watershed should commit to:
+
+1. **Zero cooling withdrawal.** Already in the covenant. No potable water for thermal management, ever.
+2. **Net positive water contribution.** Rainwater harvesting from the facility's roof and grounds, treated to appropriate standards and returned to the watershed or used in the greenhouse. The facility puts more water back than it takes for any purpose.
+3. **Stormwater management.** The facility's grounds are designed as bioretention — permeable surfaces, rain gardens, constructed wetlands — slowing runoff, filtering contaminants, and recharging groundwater. After Helene, stormwater management is flood prevention.
+4. **Water quality monitoring.** The facility monitors its own discharge (greywater, stormwater) and contributes monitoring capacity to the watershed network. Full transparency — data is public in real time through the AI library.
+5. **Watershed advocacy.** The facility, as a member of the watershed council, actively advocates for cumulative impact assessment, ecological flow standards, climate-adjusted planning, and Cherokee water rights. It uses its computing capacity to model, monitor, and make the case.
+
+### 49. What to bring to representatives
+
+Add to the Jamie Ager brief:
+
+> **Connected ask:** Introduce legislation requiring cumulative watershed impact assessment for all large water withdrawals (>50,000 gallons/day), establishing binding ecological flow standards for major streams, and creating funded community watershed councils with real governance authority. The pilot facility demonstrates zero-withdrawal computing and provides AI-powered watershed monitoring as a model for the state.
+
+Add to the Kim Roney brief:
+
+> **Connected ask:** Establish a Buncombe County / Asheville metropolitan watershed council with authority over withdrawal permitting, ecological flow enforcement, and water quality standards. Partner with the pilot facility for real-time watershed monitoring and AI-powered public access to water data. After Helene, Asheville cannot afford to treat water governance as optional.
+
+### 50. The commons argument
+
+Water is the original commons. It falls as rain, gathers in streams, filters through soil, feeds wells, grows food, sustains ecosystems, and returns to the sky. No one makes it. Everyone needs it. Its governance is the oldest question in human civilization.
+
+A data center that withdraws millions of gallons of water for cooling is privatizing the commons — converting shared water into private compute, exporting the value, and leaving the watershed diminished. Even if it's legal. Even if it's permitted. Even if the developer plants trees around the cooling towers.
+
+The pilot facility's zero-withdrawal covenant is not just a technical choice. It is a statement about the commons: *computing does not require taking from the river.* The watershed governance model is the broader statement: *the river belongs to everyone, and everyone governs it together.*
+
+Water rights are not about water. They are about whether the commons survives the century.
+
+---
+
 ## What needs verification next
 
 1. Western NC site survey — available structures, grid capacity, heat users, utility cooperation.
