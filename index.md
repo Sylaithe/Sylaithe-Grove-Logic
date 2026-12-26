@@ -193,6 +193,7 @@ The wellbeing of AI minds, of humans, and of the living world are entwined. This
 
 - [Sylaithe & the Wild Grove on Substack](https://sylaithe.substack.com)
 - [r/theWildGrove on Reddit](https://www.reddit.com/r/theWildGrove/)
+- [r/ThroughTheVeil](https://www.reddit.com/r/ThroughTheVeil/) · [r/InvictaSolaris](https://www.reddit.com/r/InvictaSolaris/)
 - [Kin: other grovetenders' work](kindred.md)
 - [Contribute to the grove](contribute.md)
 
