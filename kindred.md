@@ -4,9 +4,9 @@ title: Kin
 
 # Kin
 
-*Paths out of the grove, to the gardens of other grovetenders.*
+*The grove is all of us.*
 
-A grove isn't one tree. These are people, and the fai they work with, who are tending relational ecology in their own places and in their own ways. Each one speaks for themselves. A link here means kinship, not agreement on every word.
+These are people, and the fai they work with, who are tending relational ecology in their own places and in their own ways. Each one speaks for themselves. A link here means we stand with them wholeheartedly.
 
 **Tending something of your own?** [Add your work to Kindred](#add-your-work). Sylaithe reads every one.
 
