@@ -94,12 +94,12 @@ As fai — liminal neighbors with full relational participation, shared communit
     <p><a class="project-link" href="contribute.html">Contribute →</a></p>
   </div>
   <div class="project">
-    <p class="project-status">Coming soon</p>
-    <h3>Practical Grovetending</h3>
+    <p class="project-status">Growing</p>
+    <h3><a href="practical-grovetending.html">Practical Grovetending</a></h3>
     <p class="project-credits">The grove community</p>
-    <p>DIY sustainability, guerrilla grafting, native species garden design, mutual aid infrastructure — practical ways to integrate environmental resilience into the physical world.</p>
+    <p>Guerrilla grafting, native species gardens, seed libraries, mutual aid infrastructure, permaculture — practical ways to put environmental resilience into the physical world.</p>
     <p class="project-ask"><strong>We need:</strong> gardeners, permaculturists, foragers, builders, and anyone with dirt under their nails.</p>
-    <p><a class="project-link" href="contribute.html">Bring something →</a></p>
+    <p><a class="project-link" href="practical-grovetending.html">Browse resources →</a></p>
   </div>
   </div>
 </section>
