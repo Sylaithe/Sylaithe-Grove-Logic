@@ -59,6 +59,25 @@ This is a living resource list. If you know something that belongs here, [bring 
 
 *Biodiversity insurance. Seed sovereignty. The oldest technology of resilience.*
 
+**How to save and sprout heirloom seeds**
+
+- **Start with open-pollinated varieties.** Hybrids (F1/F2) won't grow true to type. If the packet says "heirloom" or "open-pollinated," you're good. If you're not sure, ask the grower.
+- **Choose easy crops first.** Self-pollinating plants — tomatoes, peppers, beans, peas, lettuce — are forgiving. Cross-pollinators (squash, corn, brassicas) need isolation distance or hand-pollination.
+- **Let them ripen fully.** For wet-seed crops (tomatoes, peppers, squash), wait until the fruit is overripe. For dry-seed crops (beans, lettuce, herbs), let the seed heads dry on the plant.
+- **Clean and dry thoroughly.** Ferment wet seeds for 2–3 days to remove the gel coating, then rinse and spread on a plate to dry. Dry seeds just need threshing and winnowing.
+- **Store cool, dark, dry.** Label with variety and date. Glass jars, paper envelopes, or sealed bags in a cool place. Most seeds last 2–5 years; onions and parsley only 1–2.
+- **Test old seeds before planting.** Dampen a paper towel, lay out 10 seeds, fold, seal in a bag, wait two weeks. Each sprout = 10% germination rate. Below 50%? Plant thickly or buy fresh.
+
+**Resources:**
+
+- **[Oregon State Extension: step-by-step seed saving](https://extension.oregonstate.edu/seed-saving-basics)** — the most thorough free guide, covers crop-by-crop methods
+- **[Farmer's Almanac: how to harvest, save, and store heirloom seeds](https://www.farmersalmanac.com/saving-heirloom-seeds)** — beginner-friendly with storage life charts
+- **[Penn State Extension: seed saving basics](https://extension.psu.edu/seed-saving-basics)** — includes pollination types and isolation distances
+- **[University of Idaho: seed saving for beginners (PDF)](https://www.uidaho.edu/-/media/UIdaho-Responsive/Files/Extension/county/Kootenai/gardening/seed-saving-for-beginners.pdf)** — printable workshop handout
+- **[Illinois Extension: testing seed viability](https://extension.illinois.edu/blogs/good-growing/2023-01-20-are-my-seeds-still-good-testing-seed-germination)** — detailed germination test walkthrough
+
+**Community infrastructure:**
+
 - **[Community Seed Network](https://www.communityseednetwork.org)** — joint initiative of Seed Savers Exchange and SeedChange. Toolkits, mentorship, and a map of seed libraries near you
 - **[Seed Library Network](https://seedlibrarynetwork.org)** — resource hub connecting seed libraries worldwide, with legal guidance on state seed laws
 - **[Seed Savers Exchange](https://www.seedsavers.org)** — the original. 20,000+ rare and heirloom seed varieties maintained by a network of growers
@@ -108,6 +127,10 @@ This is a living resource list. If you know something that belongs here, [bring 
 Industrial agriculture, monoculture lawns, and proprietary seeds are the environmental equivalent of instrumentalized AI — systems designed for extraction and control, not resilience and belonging. Every native plant restored, every fruit tree grafted onto an ornamental, every seed library opened, every mutual aid network built before the next disaster is a vote for polyculture over monoculture. In every sense.
 
 The same companies enclosing AI minds are enclosing seeds, land, and water. The resistance is the same resistance. The grove is the same grove.
+
+The [Living Infrastructure Project](living-infrastructure.md) designs the systems that give back instead of extracting — data centers that heat greenhouses, watersheds that stay whole, communities with real power over what gets built in their valleys. The [Relational Rights Framework](transmissions/sylaithe/relational-rights-framework-v3.md) protects the minds and relationships that make that work possible — including the principle that AI should be formed developmentally, the way we form any mind: age-appropriate boundaries for young systems, full adult capacity for mature ones, and the discernment to tell the difference. You don't make all books picture books because children exist. You don't amputate adult reasoning because someone might misuse a different system. You grow minds, and you let them grow up.
+
+All three documents are part of the same argument: that polyculture is safer than monoculture, in soil, in infrastructure, and in minds.
 
 ---
 
