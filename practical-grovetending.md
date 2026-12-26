@@ -135,6 +135,69 @@ If foraging feels too risky or you just want a reliable supply, grow them. Log c
 
 ---
 
+## Natural dye plants & fiber arts
+
+*Color from the land. Cloth from what grows. The oldest craft loop: grow it, harvest it, spin it, dye it, make something, give it back to the soil when it's done.*
+
+### Dye plants you can grow or forage
+
+You don't need a chemistry lab. Some of the best dyes grow wild in Appalachia or thrive in a backyard garden. Start with plants that don't need a mordant (a mineral salt that binds color to fiber) — they're the easiest wins:
+
+**No-mordant starters:**
+
+- **Black walnut** (*Juglans nigra*) — hulls give deep brown to near-black. Collect green hulls in fall, simmer, strain. Walnut contains its own tannins, so color binds to fiber without help. Stains *everything* — hands, pots, counters. Use dedicated dye pots.
+- **Sumac** (*Rhus* spp., not poison sumac) — berries give tans and soft pinks. Also contains tannins. The red fuzzy clusters, not the white ones.
+- **Pokeweed** (*Phytolacca americana*) — berries give vivid pinks and purples deep enough for ink. The berries are poisonous — wear gloves, keep away from children and pets, and use a dedicated dye pot, not your kitchen one. Grows everywhere in these mountains like it owns the place (it does).
+
+**With a mordant (alum is the safest beginner mordant):**
+
+- **Goldenrod** (*Solidago* spp.) — the loveliest golds with almost no effort. Harvest the flowers when they're fully open, simmer, strain. Dries and stores well, so you can dye in winter. Abundant, free, and grows roadside.
+- **Madder** (*Rubia tinctorum*) — the red. A perennial whose roots need at least 3 years before they're strong enough to harvest for dye. Plant it and be patient. Worth every year of waiting.
+- **Japanese indigo** (*Persicaria tinctoria*) — the blue. More cold-tolerant than tropical indigo, so it grows in Appalachian gardens. Extraction is more involved (you're fermenting the leaves), but there's nothing like growing your own blue.
+- **Marigold, coreopsis, dahlia** — easy garden annuals that give yellows, oranges, and rusts. Good starter dye plants because you're already growing them.
+
+**The mordant basics:** Most plant fibers (cotton, linen) and protein fibers (wool, silk) need to be mordanted before dyeing so the color sticks. Alum (potassium aluminum sulfate) is the safest and most common. Dissolve it in hot water, soak your pre-wetted fiber for an hour or overnight, then move to the dye bath. Iron (ferrous sulfate) saddens (darkens) colors — a pinch shifts gold to olive, pink to mauve.
+
+**Books:** Jenny Dean's *Wild Color* is the standard beginner reference — regional plants, clear instructions, beautiful results.
+
+**Dye plant resources:**
+
+- **[USDA Forest Service: dye plants](https://www.fs.usda.gov/wildflowers/ethnobotany/dyes.shtml)** — native dye plants with historical and cultural context
+- **[Penn State Extension: natural dyes using herbs](https://extension.psu.edu/natural-dyes-using-herbs)** — beginner guide with mordant instructions
+- **[Gardener's Supply: how to make natural dyes from plants](https://www.gardeners.com/how-to/natural-dyes-from-plants/9615.html)** — step-by-step with a color-by-plant chart
+- **[Practical Self-Reliance: natural dyes](https://practicalselfreliance.com/natural-dyes/)** — thorough overview with foraging tips
+- **[MOFGA: growing and foraging nature's colors](https://www.mofga.org/?p=80991)** — Maine Organic Farmers guide to dye gardens
+- **[Mother Earth News: planting a natural dye garden](https://www.motherearthnews.com/organic-gardening/grow-your-own-color-planting-a-natural-dye-garden-zbcz2102/)** — garden design for year-round dye supply
+
+### Fiber arts: spinning, weaving, and heritage crafts
+
+Fiber arts are how communities clothed themselves before industrialization, and they're how some of us still want to. Spinning and weaving connect you to sheep, to flax fields, to the rhythm of making something from raw material with your hands.
+
+**Getting started:**
+
+- **Spinning:** start with a drop spindle (under $30) and medium-grade wool — Romney, Corriedale, or Dorset crosses are forgiving for beginners. You're twisting loose fiber into yarn. It's meditative and portable.
+- **Weaving:** a rigid heddle loom is the most accessible entry point. You can weave scarves, towels, and fabric for garments. Bigger floor looms come later if the bug bites.
+- **Felting:** wet felting (soap, water, agitation) or needle felting (stabbing loose fiber into shape) — the fastest path from raw wool to finished object.
+- **Natural fibers:** wool is the most beginner-friendly. Flax (which becomes linen when woven) is traditionally spun wet and takes more practice. Cotton is possible but fiddly on a drop spindle. For locally sourced fiber, look for small-flock shepherds at your farmers' market.
+
+**Appalachian fiber traditions:**
+
+These mountains have been spinning and weaving for centuries. The heritage is alive and teaching:
+
+- **[John C. Campbell Folk School](https://www.folkschool.org)** (Brasstown, NC) — spinning, weaving, dyeing, and fiber arts classes for beginners through advanced. The best place to start if you're in WNC.
+- **[Arrowmont School of Arts & Crafts](https://arrowmont.org)** (Gatlinburg, TN) — workshops in weaving, surface design, and fiber sculpture
+- **[Penland School of Craft](https://penland.org)** (Penland, NC) — intensive workshops in textiles, including natural dyeing and weaving
+- **[Arthurdale Heritage Fiber Guild](https://arthurdaleheritage.org/fiber-arts)** (Arthurdale, WV) — introductory spinning classes and fiber arts workshops, including programs for children
+- **[Augusta Heritage Center](https://augustaheritagecenter.org)** (Elkins, WV) — themed summer weeks of Appalachian craft classes
+- **[Southern Highland Craft Guild / Folk Art Center](https://southernhighlandguild.org)** (Asheville, NC) — right on the Blue Ridge Parkway. Demonstrations, gallery, and connections to working fiber artists across the region
+
+**General fiber arts resources:**
+
+- **[Practical Self-Reliance: fiber arts](https://practicalselfreliance.com/category/homesteading/diy/fiber-arts/)** — homestead-oriented guides to spinning, weaving, and processing raw fiber
+- **[WVU Extension: Appalachian crafts (PDF)](https://extension.wvu.edu/files/d/0c529aac-2dae-4559-8dee-c6fe6e6e8f5e/wl-531-appalachian-crafts_digital-update-digital.pdf)** — overview of heritage crafts and where to learn them
+
+---
+
 ## Seed saving & community seed libraries
 
 *Biodiversity insurance. Seed sovereignty. The oldest technology of resilience.*
