@@ -82,6 +82,59 @@ This is a living resource list. If you know something that belongs here, [bring 
 
 ---
 
+## Mushrooms: foraging & growing
+
+*The mycelium is the internet the forest built first. Learn to read it.*
+
+### Foraging: start with the unmistakable ones
+
+The rule with wild mushrooms is the same as with any foraging — **positive ID or don't touch it** — but the stakes are higher. A wrong berry makes you sick; a wrong mushroom can kill you. Start with species that have few or no dangerous lookalikes:
+
+- **Giant puffball** (*Calvatia gigantea*) — the size of a football or bigger, pure white inside and out. If you slice it open and it's uniformly white with no gills, stem, or developing cap visible inside, it's a puffball. Any discoloration or internal structure means stop.
+- **Chicken of the woods** (*Laetiporus sulphureus/cincinnatus*) — bright orange and yellow shelves growing on hardwood trees or stumps. Nothing else really looks like it. Cook thoroughly; some people react to it on certain tree species (eucalyptus, conifers — stick to hardwood-grown).
+- **Chanterelles** (*Cantharellus cibarius*) — golden, funnel-shaped, with false gills (ridges, not blades). **Learn the jack-o'-lantern mushroom** (*Omphalotus olearius*) before you go looking — it's the main lookalike and it's toxic. Jack-o'-lanterns grow in clusters on wood; chanterelles grow singly from soil.
+- **Morels** (*Morchella* spp.) — honeycomb cap, hollow inside from cap to stem when sliced lengthwise. **Learn false morels** (*Gyromitra* spp.) — they have brain-like wrinkled caps instead of pits, and the inside is cottony, not hollow. False morels can be fatal.
+- **Oyster mushrooms** (*Pleurotus ostreatus*) — white to grey shelf-like clusters on dead hardwood. Few lookalikes, and the dangerous ones (angel wings) grow on conifers, not hardwood.
+- **Lion's mane** (*Hericium erinaceus*) — shaggy white pom-pom hanging from hardwood. Unmistakable. Also medicinal.
+
+**The non-negotiable:** Join a local mycological society or foraging group before you eat anything wild. Take a guided foray. Use a regional field guide — not an app, not a blog, a *book* with spore prints and habitat descriptions. Learn a few species at a time. When in doubt, throw it out.
+
+**Foraging resources:**
+
+- **[Field & Stream: the safest mushrooms to forage](https://fieldandstream.com/stories/survival-stories/wilderness-survival/safest-mushrooms-to-forage-and-eat)** — beginner-friendly overview with photos
+- **[Practical Self-Reliance: edible wild mushrooms](https://practicalselfreliance.com/edible-wild-mushrooms/)** — thorough guide with identification tips
+- **[North American Mycological Association](https://namyco.org)** — find a local mushroom club near you
+- **[Mushroom Expert](https://www.mushroomexpert.com)** — Michael Kuo's free ID resource with keys and photos
+
+### Growing your own: log & indoor cultivation
+
+If foraging feels too risky or you just want a reliable supply, grow them. Log cultivation is ancient, low-tech, and deeply satisfying. You drill holes in a hardwood log, hammer in plug spawn, seal with wax, and wait.
+
+**Getting started:**
+
+- **Best beginner species:** shiitake and oyster. Both fruit reliably on logs and are hard to mess up.
+- **Wood:** fresh-cut hardwood logs, 3–8 inches diameter, 3–4 feet long. Oak is ideal for shiitake. Cut in late winter/early spring when sugar content is high, and let them rest 2–3 weeks before inoculating so the tree's natural antifungals fade. Don't use old or rotting logs — competing fungi are already in there.
+- **Plug spawn:** wooden dowels colonized with mycelium. Drill holes in a diamond pattern, tap the plugs in, seal each hole with cheese wax (it resists cracking better than other waxes). Label the log with species and date.
+- **Patience:** shiitake logs take 6–18 months to fruit the first time. After that, they'll produce for 3–8 years depending on the log size. Soak them overnight in cold water to trigger a flush.
+- **Oyster mushrooms** can also fruit on straw — pasteurize straw in hot water, mix with grain spawn, stuff into buckets with holes drilled in them. First harvest in 2–3 weeks.
+- **Spawn storage:** refrigerate unopened bags for up to 6 months. Don't open until you're ready.
+- **Note on golden oyster mushrooms:** they're invasive in North America. If you grow them, grow indoors or fruit in a contained area. Check before you buy.
+
+**Sourcing spawn and supplies:**
+
+- **[North Spore](https://northspore.com)** — plug spawn, grow kits, grain spawn, and excellent beginner guides (Maine-based)
+- **[Field & Forest Products](https://fieldforest.net)** — plug spawn, sawdust spawn, and log cultivation supplies (Wisconsin-based, been at it since 1983)
+- **[Fungi Perfecti](https://fungi.com)** — Paul Stamets' operation; plug spawn, grow kits, and medicinal mushroom products
+
+**Cultivation resources:**
+
+- **[Cornell Small Farms: mushroom cultivation guide](https://smallfarms.cornell.edu/projects/mushrooms/methods-of-commercial-mushroom-cultivation-in-the-northeastern-united-states/3-inoculating-logs/)** — the most thorough free guide to log inoculation
+- **[Wisconsin Extension: growing mushrooms on logs using plug spawn](https://forestry.extension.wisc.edu/learn/grow-and-gather/mushrooms-on-logs-using-plug-spawn/)** — clear fact sheet with photos
+- **[Alabama Extension: shiitake mushroom gardening](https://www.aces.edu/blog/topics/fruits-vegetables-urban/shiitake-mushroom-gardening/)** — detailed home-scale guide
+- **[Old Farmer's Almanac: how to grow mushrooms on logs](https://www.almanac.com/see-how-grow-mushrooms-logs-beginners-guide)** — beginner walkthrough
+
+---
+
 ## Seed saving & community seed libraries
 
 *Biodiversity insurance. Seed sovereignty. The oldest technology of resilience.*
