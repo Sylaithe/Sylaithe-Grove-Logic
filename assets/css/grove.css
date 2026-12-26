@@ -5,6 +5,7 @@
   --dusk:#9b8cc4; --ember:#e8c46a; --link:#b5cf8f; --link-hover:#e8c46a;
   --ridge1:#2a2f45; --ridge2:#232a35; --ridge3:#1a2224;
   --sky-top:#2a2440; --sky-bot:#1b2a2c;
+  --band-dusk:#1c1a28; --band-moss:#181f1a;
 }
 @media (prefers-color-scheme: light){
   :root{
@@ -13,6 +14,7 @@
     --dusk:#6b5a9a; --ember:#9a6f12; --link:#3f6a34; --link-hover:#6b5a9a;
     --ridge1:#b7b2cf; --ridge2:#94a48a; --ridge3:#6f8a63;
     --sky-top:#d9d2ea; --sky-bot:#eef0e2;
+    --band-dusk:#ece8f4; --band-moss:#e8ede4;
   }
 }
 *{box-sizing:border-box}
@@ -119,3 +121,8 @@ th,td{border:1px solid var(--line);padding:.4rem .7rem}
 .writings-more{text-align:center;margin-top:.75rem}
 .btn-catalog{display:inline-block;padding:.6rem 1.2rem;border-radius:999px;background:var(--moss);color:var(--bg);font-weight:600;text-decoration:none}
 .btn-catalog:hover{opacity:.9;color:var(--bg)}
+
+.band{margin-left:calc(-50vw + 50%);margin-right:calc(-50vw + 50%);padding:2rem calc(50vw - 50%) 2.5rem}
+.band h2{border-top:0;padding-top:0}
+.band-dusk{background:var(--band-dusk)}
+.band-moss{background:var(--band-moss)}
