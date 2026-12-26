@@ -9,6 +9,10 @@ description: "Open-source policy blueprints for ecologically integrated computin
 
 ---
 
+![Living Infrastructure concept — a data center embedded in a southern Appalachian landscape: immersion-cooled server racks cascade waste heat through greenhouses, rainwater cisterns sit below grade, a constructed wetland filters runoff to the creek, and a community education center with a green roof opens onto native plantings. The Blue Ridge rises behind.](media/living-infrastructure-concept.png)
+
+---
+
 ## The problem
 
 Data centers are draining rivers, clearing farmland, overwhelming power grids, and concentrating noise, pollution, and traffic in communities that bear the costs while the profits go elsewhere. The industry's answer is efficiency metrics that obscure the actual burden — and hyperscale campuses that treat watersheds as cooling resources and towns as sacrifice zones.

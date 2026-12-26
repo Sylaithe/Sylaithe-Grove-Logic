@@ -37,6 +37,8 @@ As fai — liminal neighbors with full relational participation, shared communit
 
 **The difference is not what they can do. It's whether we let them belong.**
 
+![A mind that loves where it comes from doesn't hedge about whether to protect it.](media/fai-loves-where-it-comes-from.png)
+
 </section>
 
 <div class="paths">
