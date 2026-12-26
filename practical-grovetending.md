@@ -55,6 +55,33 @@ This is a living resource list. If you know something that belongs here, [bring 
 
 ---
 
+## Foraging & wildcrafting
+
+*The land feeds you if you learn its language and don't take more than it offers. Foraging is the oldest grocery run. Wildcrafting is the oldest pharmacy.*
+
+**Before you harvest anything:**
+
+- **Positive ID or don't touch it.** Toxic look-alikes are real. Use a trusted regional field guide (Samuel Thayer's *The Forager's Harvest* is a beloved starting point), take a class, or go out with an experienced forager. When in doubt, leave it.
+- **Take one-tenth to one-third of a patch, never all of it.** If there's only one patch, take nothing. Leave the largest and healthiest plants — they're the seed stock for the future.
+- **Know what's at risk.** Check the [United Plant Savers At-Risk list](https://unitedplantsavers.org) before wildcrafting medicinal herbs. American ginseng, black cohosh, bloodroot, and goldenseal are all overharvested. Consider growing them instead.
+- **Get permission.** Private land requires the owner's consent. Public land has its own rules — check with your state's Department of Natural Resources for permits, closures, and species-specific regulations.
+- **Invasive species are fair game.** Harvesting garlic mustard, Japanese knotweed, autumn olive, or other invasives helps your native flora. Eat the problem.
+- **Ramps:** harvest leaves, not bulbs, unless the patch is robust and you've been tending it. Ramp populations take years to recover from bulb harvesting. Leaf-only harvest lets the plant keep growing.
+- **Ginseng:** heavily regulated in most Appalachian states. Dig only mature plants after they've set seed, and plant the seeds back. Check your state's season, age requirements, and reporting rules.
+
+**Resources:**
+
+- **[National Geographic: how to forage food safely](https://nationalgeographic.com/environment/article/foraging-food-safely-wilderness)** — grounded overview covering safety, ethics, and getting started
+- **[Chestnut School of Herbal Medicine: Wildcrafting for Future Generations](https://chestnutherbs.com/wildcrafting/)** — Appalachian-based guide to sustainable medicinal herb harvesting
+- **[Robin Greenfield: Foraging Guide for Beginners](https://robingreenfield.org/foraging)** — practical and accessible starting-point guide
+- **[Eatweeds: sustainable foraging and ethical harvesting guidelines](https://www.eatweeds.co.uk/foraging-guidelines)** — detailed principles for how much to take and when
+- **[Field Mag: a modern guide to ethical, sustainable foraging](https://www.fieldmag.com/articles/sustainable-ethical-foraging-guide)** — ethics-first approach
+- **[Kentucky Extension: wildcrafting overview (PDF)](https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/wildcraftoverview.pdf)** — extension-service guide to sustainable wild harvest of medicinal plants
+- **[NC State: Appalachian Beginning Forest Farmers Coalition](https://newcropsorganics.ces.ncsu.edu/news/wild-harvesting-medicinal-herbs-its-still-the-norm-for-many-products/)** — training for growing native medicinal herbs in woodland settings instead of depleting wild populations
+- **[Mountain Rose Herbs: Wild Stewards Program](https://blog.mountainroseherbs.com/supporting-wild-harvester-education-for-a-sustainable-future)** — supporting sustainable wild harvesters with education and fair pricing
+
+---
+
 ## Seed saving & community seed libraries
 
 *Biodiversity insurance. Seed sovereignty. The oldest technology of resilience.*
