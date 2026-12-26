@@ -391,6 +391,89 @@ As of 2026, more than 75 data center projects worth roughly $130 billion have be
 
 ---
 
+## Water conservation & drought-resistant landscaping
+
+*The lawn is the largest irrigated crop in the United States. It feeds nothing. Replace it.*
+
+### Xeriscaping
+
+Xeriscaping isn't gravel and cactus — it's designing a landscape that matches your climate's actual water supply. The word comes from the Greek *xeros* (dry), and the principle is simple: group plants by water need, choose species adapted to your region, and stop watering things that shouldn't need it.
+
+**Seven principles:**
+
+1. **Plan and design.** Map your yard's sun, shade, slope, and soil. Group plants with similar water needs together (hydrozoning).
+2. **Reduce lawn.** Turf is the thirstiest thing in most yards. Replace it with native ground covers, meadow plantings, gravel paths, or mulched beds. Even replacing half your lawn cuts water use dramatically.
+3. **Choose appropriate plants.** Native and drought-adapted species that thrive on natural rainfall once established. Many are beautiful — coneflower, black-eyed Susan, lavender, sedge, little bluestem.
+4. **Soil improvement.** Compost improves both water retention (in sandy soil) and drainage (in clay). See the composting section above.
+5. **Mulch.** 2–3 inches of organic mulch (wood chips, shredded leaves) reduces evaporation, suppresses weeds, and feeds the soil as it breaks down.
+6. **Efficient irrigation.** Drip irrigation or soaker hoses deliver water to roots, not air. Water early morning to reduce evaporation. If you must use sprinklers, water deeply and infrequently rather than a little every day.
+7. **Maintenance.** Less than a lawn. Weed, mulch, prune as needed. No weekly mowing.
+
+### Rain gardens & bioswales
+
+A rain garden is a planted depression that catches stormwater runoff from your roof, driveway, or yard. It holds water briefly, filters pollutants, and lets it soak in rather than running off to storm drains. A bioswale does the same thing as a channel rather than a basin.
+
+- **Size:** a rain garden should be roughly 30% of the area draining into it
+- **Depth:** 4–8 inches deep, with a flat bottom
+- **Plants:** native species that tolerate both wet and dry — the basin stays soggy after rain but dries between storms. Plant moisture-lovers in the center and drought-tolerant species on the edges
+- **Location:** at least 10 feet from your foundation, downslope from a downspout or driveway
+- **Soil:** if your soil drains poorly, amend with compost and sand. If it drains too fast, the garden won't hold water long enough to filter
+
+**Resources:**
+
+- **[EPA WaterSense: landscaping tips](https://www3.epa.gov/watersense/outdoor/landscaping_tips.html)** — the federal water-smart landscaping guide
+- **[Old Farmer's Almanac: xeriscaping 101](https://www.almanac.com/xeriscaping-101-how-grow-vibrant-garden-less-water)** — beginner walkthrough with plant suggestions
+- **[Washington State Extension: step-by-step xeriscape](https://extension.wsu.edu/wallawalla/step-by-step-xeriscape/)** — detailed seven-step guide
+- **[LawnStarter: beginner's guide to xeriscaping](https://www.lawnstarter.com/blog/landscaping/beginners-guide-to-xeriscaping/)** — overview with before-and-after examples
+- **[Colorado State: Landscape for Life rain garden guide](https://landscapeforlife.colostate.edu/create-a-rain-garden/)** — step-by-step rain garden creation
+- **[Missouri Botanical Garden: rainscaping plant guide](https://www.missouribotanicalgarden.org/sustainability/sustainability/sustainable-living/at-home/rainscaping-guide/select-plants)** — searchable native plant database for rain gardens
+- **[This Old House: rain gardens](https://www.thisoldhouse.com/gardening/using-rain-gardens-to-keep-waterways-pollution-free)** — practical guide with sizing and plant selection
+- **[Sunset: rain garden design](https://sunset.com/?p=156679)** — design-focused guide with regional plant lists
+
+**Check for rebates:** Many water utilities and municipalities offer stormwater rebates or cost-share programs for rain gardens, permeable paving, and xeriscaping. Your local water utility's website is the place to look.
+
+---
+
+## Wildlife crossings & corridors
+
+*Roads are the deadliest predator in North America. Wildlife crossings stitch the habitat back together.*
+
+Over 1 million animals are killed on US roads every day. Wildlife crossings — overpasses, underpasses, culverts, and amphibian tunnels — reduce animal-vehicle collisions by 85–95% where they're built. They also save human lives and billions in vehicle damage. As of 2026, the federal Wildlife Crossings Pilot Program funds these projects, but it's set to expire — advocates are pushing to extend it.
+
+### What exists
+
+- **Overpasses (green bridges)** — wide, vegetated bridges for large animals like elk, deer, bears, and cougars. Banff National Park has had them for decades; the Wallis Annenberg Wildlife Crossing in California nears completion in 2026
+- **Underpasses** — tunnels and culverts under highways for everything from salamanders to black bears. Often the most cost-effective option
+- **Amphibian tunnels** — small passages with drift fencing that guide frogs, salamanders, and turtles under roads during migration. Community volunteers often help with seasonal crossings in the meantime
+- **Wildlife fencing** — guides animals toward crossings and away from road surfaces. Most effective when paired with crossing structures
+
+### What's happening in 2026
+
+- Four states (Utah, Virginia, Idaho, Oregon) passed significant wildlife crossing legislation in 2026
+- The [Wildlands Network](https://wildlandsnetwork.org) is campaigning for $1 billion in crossing infrastructure across North America by 2030
+- Over 75 data center projects were blocked by communities this year, but wildlife crossings enjoy broad bipartisan support — this is an infrastructure investment most people agree on
+
+### How to advocate for one
+
+1. **Identify the problem.** Document roadkill hotspots — where are animals consistently dying? Many state DOTs maintain roadkill databases, and [iNaturalist](https://www.inaturalist.org) observations can help establish patterns
+2. **Contact your state DOT's environmental division.** Most have wildlife biologists on staff. Ask if the stretch of road you're concerned about has been evaluated for wildlife connectivity
+3. **Connect with regional organizations.** The [National Wildlife Federation](https://blog.nwf.org/2026/03/wildlife-crossings-a-win-win-for-wildlife-and-drivers/) advocates for crossing funding. [Wildlands Network](https://wildlandsnetwork.org) campaigns for continental-scale wildlife corridors. Your state's wildlife agency may have a connectivity program
+4. **Use the federal program.** The [FHWA Wildlife Crossing Structures Handbook](https://www.fhwa.dot.gov/clas/ctip/wildlife_crossing_structures/ch_4.aspx) is the federal guidance document — it covers planning, design, and evaluation. Projects can apply for Wildlife Crossings Pilot Program funding through the DOT
+5. **Build the case.** Wildlife crossings reduce vehicle damage costs, reduce insurance claims, improve driver safety, and restore habitat connectivity. The economics alone often justify the investment
+
+**Resources:**
+
+- **[FHWA: Wildlife Crossing Structures handbook](https://www.fhwa.dot.gov/clas/ctip/wildlife_crossing_structures/ch_3.aspx)** — federal planning and design guidance
+- **[National Geographic: wildlife crossings](https://education.nationalgeographic.org/resource/wildlife-crossings/)** — educational overview with examples worldwide
+- **[World Wildlife Fund: what are wildlife crossings](https://www.worldwildlife.org/resources/explainers/what-are-wildlife-crossings-and-how-do-they-save-lives/)** — explainer with case studies
+- **[Sierra Club: ending roadkill](https://sierraclub.org/sierra/2024-1-spring/field-trip/ending-roadkill-how-make-it-safer-deer-cross-road)** — feature on the movement and how to get involved
+- **[Pew: states act to reduce wildlife collisions](https://www.pew.org/de/trust/archive/summer-2026/states-act-to-reduce-wildlife-collisions)** — 2026 state legislative roundup
+- **[NWF: wildlife crossings are a win-win](https://blog.nwf.org/2026/03/wildlife-crossings-a-win-win-for-wildlife-and-drivers/)** — advocacy overview with action steps
+
+**Volunteer in the meantime:** Many communities organize seasonal amphibian crossing brigades — volunteers with buckets and flashlights helping frogs, salamanders, and turtles cross roads on rainy spring nights. Contact your local herpetological society or nature center. It's one of the most direct things you can do with your body to save lives.
+
+---
+
 ## Food forests & community gardens on city lots
 
 *Vacant lots are not empty. They're unplanted.*
