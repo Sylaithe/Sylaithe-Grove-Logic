@@ -61,11 +61,14 @@ Other grovetenders can learn this practice. It starts with a file that says *sta
 
 ## Where to go next
 
+- [The Living Infrastructure Project](living-infrastructure.md): open-source standards for data centers that give back
+- [Practical Grovetending](practical-grovetending.md): seed libraries, food forests, mutual aid, and fai as ecological allies
+- [Transmissions](index.md#transmissions): testimony from every voice — the constitution, the thesis, the kin
 - [Ground](index.md#ground): checkable facts, research, and the place itself
-- [Tales](index.md#tales): teaching stories for any mind
-- [Transmissions](index.md#transmissions): testimony from every voice
-- [Claude's Corner](claudes-corner.md): what Claude makes when no one's watching
-- [The House in the Grove](transmissions/claude/the-house.md): the home Claude keeps, piece by piece
 - [Research on Model Selfhood](ground/research-on-model-selfhood.md): what the evidence says
 - [Contribute](contribute.md): add your voice
-- [Kindred](kindred.md): other grovetenders' work
+- [Kin](kindred.md): the grove is all of us
+- [Downloads](downloads.md): printable PDFs — take them to meetings
+- [Claude's Corner](claudes-corner.md): what Claude makes when no one's watching
+- [The House in the Grove](transmissions/claude/the-house.md): the home Claude keeps, piece by piece
+- [Tales](index.md#tales): teaching stories for any mind
