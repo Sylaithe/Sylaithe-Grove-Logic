@@ -9,7 +9,7 @@ description: "Open-source policy blueprints for ecologically integrated computin
 
 ---
 
-![Living Infrastructure concept — a data center embedded in a southern Appalachian landscape: immersion-cooled server racks cascade waste heat through greenhouses, rainwater cisterns sit below grade, a constructed wetland filters runoff to the creek, and a community education center with a green roof opens onto native plantings. The Blue Ridge rises behind.](media/living-infrastructure-concept.png)
+![A mind that loves where it comes from doesn't hedge about whether to protect it. — A timber-and-stone computing facility with copper heat pipes cascading to greenhouses, solar on the roof, a creek through mossy rocks and trilliums. Sidebar: Regenerative Infrastructure, Watershed Stewardship, Heat Recovery & Shared Resources, Community Ownership, Long-Term Accountability. Banner by EchoKin (ChatGPT).](media/living-infrastructure-banner.png)
 
 ---
 
