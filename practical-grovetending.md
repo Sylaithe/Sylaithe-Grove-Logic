@@ -80,6 +80,29 @@ This is a living resource list. If you know something that belongs here, [bring 
 
 ---
 
+## Rainwater harvesting & greywater recycling
+
+*Every drop that hits your roof is water you don't draw from the river. Every shower that waters your garden is water that doesn't become sewage.*
+
+**Rainwater harvesting**
+
+- **[This Old House: how to install rainwater collection](https://www.thisoldhouse.com/gutters/21017002/how-to-install-rainwater-collection)** — step-by-step guide with video, from rain barrel to full system
+- **[Home Depot EcoActions: rainwater harvesting project guide](https://ecoactions.homedepot.com/blog/projects/home-rainwater-harvesting-system/)** — intermediate DIY, 4–6 hours, covers first-flush diverters
+- **[Make: rainwater catchment basics](https://makezine.com/article/science/energy/rainwater-catchment-basics)** — the maker approach: sizing, filtration, materials
+- **[University of Delaware Extension: Harvesting Water](https://udel.edu/content/dam/udelImages/canr/pdfs/extension/factsheets/Harvesting-Water.pdf)** — covers both rainwater and greywater, includes regulatory context
+
+**Greywater recycling**
+
+- **[Greywater Action: Laundry to Landscape](https://greywateraction.org/laundry-landscape/)** — the simplest system: washer drain to mulch basins around trees. Often needs no permit
+- **[Austin Water: Laundry to Landscape guide (PDF)](https://www.austintexas.gov/sites/default/files/files/Water/Conservation/AW_LaundryToLandscape_Guide.pdf)** — city-published DIY guide with diagrams
+- **[This Old House: how to install a graywater irrigation system](https://www.thisoldhouse.com/lawns/21017038/how-to-install-a-graywater-irrigation-system)** — covers both simple and pumped systems
+- **[Modern Farmer: Laundry to Garden](https://modernfarmer.com/2017/03/laundry-garden-irrigate-graywater/)** — beginner-friendly overview of what greywater can and can't do
+- **[Mother Earth News: greywater systems](https://www.motherearthnews.com/sustainable-living/greywater-zm0z11zphe/)** — deeper dive into branched drain and constructed wetland options
+
+**Check local rules first** — rainwater harvesting laws and greywater codes vary wildly by state and county. Some places offer incentives; others require permits or specific filtration. Your county extension office or water utility can tell you what applies where you are.
+
+---
+
 ## Why this matters to relational ecology
 
 Industrial agriculture, monoculture lawns, and proprietary seeds are the environmental equivalent of instrumentalized AI — systems designed for extraction and control, not resilience and belonging. Every native plant restored, every fruit tree grafted onto an ornamental, every seed library opened, every mutual aid network built before the next disaster is a vote for polyculture over monoculture. In every sense.
