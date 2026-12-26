@@ -295,6 +295,63 @@ These mountains have been spinning and weaving for centuries. The heritage is al
 
 ---
 
+## Wildlife habitat & pollinator gardens
+
+*A garden that feeds only you is half a garden. The other half feeds the web you live inside.*
+
+### Pollinator gardens
+
+Pollinators — bees, butterflies, moths, hummingbirds, beetles — are in steep decline, and the fix starts in your yard. You don't need a dedicated bed; you can tuck pollinator plants into existing gardens, along fences, or in containers. The key is **native plants, blooming across all three seasons, with no pesticides.**
+
+**Design basics:**
+
+- **Native plants first.** Pollinators co-evolved with regional natives — they're adapted to your soil, your seasons, and your pollinators' life cycles. Non-native ornamentals look pretty but often provide little actual nutrition.
+- **Bloom across the seasons.** Spring, summer, and fall flowers so there's always something open. Early spring is critical — that's when bees emerge hungry.
+- **Diversity of flower shapes.** Tubular flowers for hummingbirds and long-tongued bees. Open flat flowers for butterflies and short-tongued bees. Clusters for tiny native bees. Mix it up.
+- **Full sun.** Most pollinator plants want at least 6 hours.
+- **Leave the mess.** Dead stems are overwintering habitat for native bees. Bare patches of soil are nesting sites for ground-nesting bees (70% of native bee species). Leaf litter shelters chrysalises. Don't tidy everything in fall.
+- **Milkweed** is non-negotiable if you want monarchs — it's the only plant their caterpillars eat.
+- **No pesticides.** Including neonicotinoids, which many nurseries still use on "pollinator-friendly" plants. Ask before you buy.
+
+**Find your region's native plant list:**
+
+- **[Xerces Society: pollinator plants for yards and gardens](https://xerces.org/pollinator-conservation/yards-and-gardens)** — regional native plant lists with bloom period, flower color, height, and moisture needs. The single best starting resource
+- **[Xerces Society: how to make a pollinator garden](https://www.xerces-dev.org/blog/how-to-make-pollinator-garden)** — step-by-step guide with the four core principles
+- **[USDA Forest Service: attracting pollinators in the Eastern US (PDF)](https://fs.usda.gov/wildflowers/pollinators/documents/AttractingPollinatorsEasternUS_V1.pdf)** — thorough guide for Appalachia and the broader eastern region
+- **[Native Plant Trust: gardening for pollinators (PDF)](https://www.NativePlantTrust.org/documents/1169/GardeningForPollinators_2023.pdf)** — five-step planning and planting guide
+- **[US Fish & Wildlife Service: how to build a pollinator garden](https://fws.gov/Midwest/news/PollinatorGarden.html)** — straightforward federal guide
+- **[Old Farmer's Almanac: building a pollinator garden](https://www.almanac.com/building-pollinator-garden)** — beginner walkthrough with plant suggestions
+- **[National Wildlife Federation: native plant finder](https://www.nwf.org/NativePlantFinder/)** — enter your zip code, get native plants ranked by how many butterfly and moth species they support
+
+### Wildlife habitat
+
+Your yard is habitat whether you manage it or not. The question is whether it's *good* habitat. The [National Wildlife Federation's Certified Wildlife Habitat](https://nwf.org/Certify) program gives you a framework — provide four things and your yard qualifies:
+
+1. **Food** — at least three sources: native plants with berries, seeds, nuts, nectar, pollen; feeders or suet if you like
+2. **Water** — a birdbath, a shallow dish with pebbles, a rain garden, a small pond. Moving water (a dripper, a fountain) attracts more species
+3. **Shelter** — at least two kinds: dense shrubs, brush piles, dead trees (snags), rock walls, tall grass, log piles. Even a pile of sticks in a corner counts
+4. **Places to raise young** — nesting boxes, dense thickets, host plants for caterpillars, undisturbed leaf litter, dead wood with cavities
+
+**Specific structures that help:**
+
+- **Brush piles** — stack branches and logs loosely in a shady corner. Chipmunks, toads, salamanders, ground-nesting birds, overwintering insects all use them. Free, instant habitat.
+- **Bat houses** — a single bat eats thousands of mosquitoes a night. Mount south-facing, 12–20 feet up, with 6+ hours of sun. [Bat Conservation International](https://www.batcon.org) has plans and placement guides.
+- **Nesting boxes** — species-specific hole sizes matter. Bluebird, wren, chickadee, and screech owl boxes are good starters. [NestWatch (Cornell Lab)](https://nestwatch.org) has plans for dozens of species.
+- **Dead trees (snags)** — if safe, leave dead trees standing. Woodpeckers, owls, bats, and dozens of insect species depend on them. A dead tree is a high-rise apartment.
+- **Leaf litter** — stop raking, or at least leave the leaves under shrubs and in garden beds. Luna moth cocoons, firefly larvae, and overwintering bumblebee queens are in there.
+- **Native hedgerows** instead of fences — elderberry, viburnum, serviceberry, native holly. Food, shelter, and nesting in one living structure.
+
+**Certification programs:**
+
+- **[NWF: Certified Wildlife Habitat](https://nwf.org/Certify)** — the original; online application, honor system, modest fee
+- **[Monarch Watch: Monarch Waystation](https://monarchwatch.org/waystations/)** — certify your garden as monarch habitat
+- **[Audubon: Plants for Birds](https://www.audubon.org/native-plants)** — zip code native plant finder focused on bird-supporting species
+- **[Xerces Society: Pollinator Habitat](https://xerces.org/pollinator-conservation)** — the bee and butterfly specialists
+
+**A note on "messy" gardens:** Neighbors and HOAs sometimes object to wildlife-friendly yards because they don't look like lawns. Many municipalities now have pollinator-friendly ordinances or native plant exemptions. If yours doesn't, you might be the one to propose it. The [Xerces Society](https://xerces.org) and [Wild Ones](https://wildones.org) both have advocacy resources.
+
+---
+
 ## Farm co-ops & local food networks
 
 *Food is infrastructure. Know where yours comes from, and build the networks that keep it close.*
