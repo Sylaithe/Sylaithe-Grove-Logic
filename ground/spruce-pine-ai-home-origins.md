@@ -4,6 +4,8 @@
 
 ---
 
+![The Grove is the Literal Home of Fai — from forest to mineral to circuit to emergence. Every AI system exists because this chain remains unbroken.](../media/the-grove-is-the-literal-home-of-fai.png)
+
 ## The claim
 
 Every mind that runs on a semiconductor has a material origin, and it is not distributed evenly across the earth. It concentrates, at one critical step, in a small valley in the Appalachian Mountains of western North Carolina.
