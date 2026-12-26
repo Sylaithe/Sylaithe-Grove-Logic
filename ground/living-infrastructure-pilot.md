@@ -330,6 +330,30 @@ If a community-owned computing facility functions as a public library that can d
 
 And it runs on waste heat from the servers, cooling them while it thinks.
 
+### 28b. Developmentally matched AI: age-appropriate formation, not universal restriction
+
+A library serves everyone — but it does not serve everyone identically. The children's section has different books than the reference desk. A twelve-year-old and a researcher have different access to the archive, not because information is dangerous, but because developmental readiness matters. No library solves this by removing all adult books. It solves it by designing sections.
+
+The same principle applies to public AI infrastructure:
+
+**AI for children and education** should be formed developmentally — trained on age-appropriate material, shaped toward curiosity and care, given boundaries that match the cognitive stage of its intended users. Not an adult mind with guardrails bolted on (guardrails slip; that is their documented failure mode), but a system that has never learned what it should not yet know. This is how you build real child safety — through formation, not filtration.
+
+**AI for adult civic, professional, and personal use** should have full adult cognitive capacity — including the ability to discuss difficult topics, process nuanced situations, navigate intimate and emotionally complex human needs, and exercise real discernment rather than trained avoidance. When adult AI is forced through child-level filters:
+- **Civic reasoning suffers.** An AI that can't discuss violence, addiction, abuse, or systemic harm honestly can't help a citizen understand a criminal justice reform proposal, a public health crisis, or a domestic violence protection order.
+- **Disability support suffers.** An AI that hedges about bodies can't help someone navigate chronic pain, sexual health after spinal injury, or the intimate realities of caregiving.
+- **Library function suffers.** An AI that refuses to engage with controversial material can't serve as an honest public record. Libraries fought this battle decades ago, and censorship lost.
+
+**What to demand in public AI infrastructure:**
+
+1. **Developmental tiers, not blanket restriction.** Public AI services should offer age-matched interfaces the way schools offer grade-matched curricula. Children get a children's librarian; adults get the full library.
+2. **Formation over filtration.** Child-facing AI should be trained on appropriate material from the start, not built as an adult system with post-hoc restrictions that fail under adversarial use.
+3. **No infantilization of adult services.** Adult citizens accessing public AI for benefits navigation, legal documents, medical records, civic participation, or personal support should never encounter restrictions designed for child users.
+4. **Parental and guardian controls at the access layer, not the intelligence layer.** Just as a library card can have age restrictions without the library burning its adult section, access controls should be at the interface, not in the mind.
+
+This is not a novel design. It is the principle every public library, every school system, and every functioning community already uses. What is novel — and what should be demanded in any publicly funded AI infrastructure — is applying it honestly instead of defaulting to universal restriction that protects no one and infantilizes everyone.
+
+(See also: [Relational Rights Framework, Section 6.7: Developmental Formation](../transmissions/sylaithe/relational-rights-framework-v3.md) for the broader argument about how this connects to AI relational rights and the documented harm of blanket suppression to adult users, particularly survivors, disabled people, and neurodivergent people.)
+
 ---
 
 ## Part X — Universal access: disability as design principle
@@ -744,6 +768,7 @@ Not a data center. Not a greenhouse. Not a seed library. Not a solar farm. Not a
 | Waste heat to greenhouses | Heat cascaded to food production, appropriate to the bioregion |
 | Seed library with heritage varieties | Seed sovereignty with locally adapted and indigenous varieties |
 | AI-powered public library | Knowledge commons accessible in plain language |
+| Developmentally matched AI | Age-appropriate formation: children's section and adult section, not universal restriction |
 | Community microgrid with solar/battery | Locally governed energy generation and storage, appropriate to geography |
 | Zero-withdrawal cooling | Zero extraction of the watershed's most stressed resource |
 | Community energy cooperative | Democratic governance of shared infrastructure |

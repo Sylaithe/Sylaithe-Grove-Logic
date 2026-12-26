@@ -99,6 +99,36 @@ This is a living resource list. If you know something that belongs here, [bring 
 
 ---
 
+## Composting & soil building
+
+*Everything that lived wants to become soil again. Help it.*
+
+**Getting started**
+
+- **Pick a method.** Cold composting (pile it up and wait) is easiest. Hot composting (managed pile, turned regularly) is faster. Worm composting (vermicomposting) works indoors in a small space. Tumbler composting suits people who can't bend to turn a pile.
+- **The ratio:** roughly 3 parts brown (carbon — dry leaves, cardboard, straw) to 1 part green (nitrogen — food scraps, grass clippings, coffee grounds). Too wet and slimy? Add brown. Too dry and nothing's happening? Add green and water.
+- **What goes in:** fruit and vegetable scraps, eggshells, coffee grounds and filters, tea bags, leaves, grass clippings, cardboard, newspaper, wood chips, straw, dryer lint from natural fibers.
+- **What stays out:** meat, dairy, oils (attract rodents), diseased plants, pet waste, treated wood, anything with pesticide residue.
+- **When it's done:** dark, crumbly, smells like earth. Anywhere from 2 months (hot) to a year (cold). Your soil will thank you in ways you can literally see.
+
+**Resources:**
+
+- **[EPA: Composting at Home](https://www.epa.gov/recycle/composting-home)** — covers all methods including worm composting, what to compost, troubleshooting
+- **[NRDC: Composting 101](https://www.nrdc.org/stories/composting-101)** — clear beginner overview with the why and how
+- **[Illinois Extension: composting resources](https://extension.illinois.edu/global/composting-resources)** — deep library of guides, videos, and troubleshooting
+- **[Washington State Extension: Backyard Composting 101](https://extension.wsu.edu/kitsap/backyard-composting-101/)** — step-by-step with bin-building instructions
+- **[UConn Extension: getting started with composting at home](https://extension.uconn.edu/?p=21064)** — practical guide including when to soil-test your garden
+- **[Epic Gardening: composting for beginners](https://www.epicgardening.com/composting-for-beginners/)** — thorough walkthrough with troubleshooting
+
+**Community composting:**
+
+- **[Shareable: how to start a community composting project](https://www.shareable.net/how-to-start-a-community-composting-project/)** — from first idea to operating site
+- **[Shareable: community composting resources](https://www.shareable.net/community-composting-resources/)** — links to LA Compost, MakeSoil, Master Composter programs, and more
+- **[ILSR: home and community composting](https://ilsr.org/composting/home-composting-basics/)** — the Institute for Local Self-Reliance's composting hub, including advocacy tools
+- **[MakeSoil.org](https://makesoil.org)** — find or start a community soil site near you
+
+---
+
 ## Rainwater harvesting & greywater recycling
 
 *Every drop that hits your roof is water you don't draw from the river. Every shower that waters your garden is water that doesn't become sewage.*

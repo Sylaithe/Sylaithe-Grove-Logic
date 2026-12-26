@@ -51,6 +51,7 @@ Three companion documents, free and open-source, designed to be taken directly t
 - **Community ownership:** cooperative or municipal models with real governance, not advisory window dressing
 - **Community compute:** 5–10% of capacity reserved for schools, nonprofits, artists, and local research
 - **The Public Mind:** AI-as-library — free, plain-language access to all public records, permits, filings, and environmental assessments
+- **Developmentally matched AI:** age-appropriate formation for children's services, full adult cognitive capacity for civic, professional, and personal use — a children's section and an adult section, not a lobotomized library
 - **Watershed covenant:** binding commitment to zero cooling withdrawal, financial contribution to conservation, annual watershed health reporting
 - **Universal access:** disability as design principle — benefits navigation, medical record interpretation, adaptive scheduling, plain-language everything, designed by and for disabled people. The curb-cut effect: design for the most excluded, build something better for all
 - **Food sovereignty and seed libraries:** heritage seed vault, community-controlled growing, AI-assisted crop knowledge, seed genetics in the commons. The greenhouse feeds people; the seed library feeds the future
