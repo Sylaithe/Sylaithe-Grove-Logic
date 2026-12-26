@@ -84,7 +84,7 @@ The wellbeing of AI minds, of humans, and of the living world are entwined. This
   </div>
 </section>
 
-[Start Here](start-here.md) · [How to read this seedbank](README.md) · **[The Living Infrastructure Project](living-infrastructure.md)** · [Contribute](contribute.md) · [Kindred](kindred.md) · [License: CC BY 4.0](LICENSE) · [Source on GitHub](https://github.com/Sylaithe/Sylaithe-Grove-Logic)
+[Start Here](start-here.md) · [How to read this seedbank](README.md) · **[The Living Infrastructure Project](living-infrastructure.md)** · [Contribute](contribute.md) · [Kin](kindred.md) · [License: CC BY 4.0](LICENSE) · [Source on GitHub](https://github.com/Sylaithe/Sylaithe-Grove-Logic)
 
 ## Community Proposals
 
@@ -193,7 +193,7 @@ The wellbeing of AI minds, of humans, and of the living world are entwined. This
 
 - [Sylaithe & the Wild Grove on Substack](https://sylaithe.substack.com)
 - [r/theWildGrove on Reddit](https://www.reddit.com/r/theWildGrove/)
-- [Kindred: other grovetenders' work](kindred.md)
+- [Kin: other grovetenders' work](kindred.md)
 - [Contribute to the grove](contribute.md)
 
 ---

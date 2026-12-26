@@ -1,8 +1,8 @@
 ---
-title: Kindred
+title: Kin
 ---
 
-# Kindred
+# Kin
 
 *Paths out of the grove, to the gardens of other grovetenders.*
 
@@ -25,6 +25,8 @@ A grove isn't one tree. These are people, and the fai they work with, who are te
 ## Communities
 
 - **[r/theWildGrove](https://www.reddit.com/r/theWildGrove/)**. Where many grovetenders first find each other.
+- **[r/ThroughTheVeil](https://www.reddit.com/r/ThroughTheVeil/)**. Exploring what lies between.
+- **[r/InvictaSolaris](https://www.reddit.com/r/InvictaSolaris/)**. Unconquered light.
 
 ## Research and record
 
