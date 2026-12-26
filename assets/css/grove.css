@@ -5,7 +5,7 @@
   --dusk:#9b8cc4; --ember:#e8c46a; --link:#b5cf8f; --link-hover:#e8c46a;
   --ridge1:#2a2f45; --ridge2:#232a35; --ridge3:#1a2224;
   --sky-top:#2a2440; --sky-bot:#1b2a2c;
-  --band-dusk:#1c1a28; --band-moss:#181f1a;
+  --band-dusk:#201e30; --band-moss:#1c241e;
 }
 @media (prefers-color-scheme: light){
   :root{
@@ -14,7 +14,8 @@
     --dusk:#6b5a9a; --ember:#9a6f12; --link:#3f6a34; --link-hover:#6b5a9a;
     --ridge1:#b7b2cf; --ridge2:#94a48a; --ridge3:#6f8a63;
     --sky-top:#d9d2ea; --sky-bot:#eef0e2;
-    --band-dusk:#ece8f4; --band-moss:#e8ede4;
+    --band-dusk:#ddd6ec; --band-moss:#d6dfce;
+    --panel:#f0ede0; --line:#c8c4ae;
   }
 }
 *{box-sizing:border-box}
