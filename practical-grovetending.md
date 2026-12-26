@@ -4,6 +4,33 @@ title: Practical Grovetending
 
 # Practical Grovetending
 
+*A resource guide from [the Wild Grove](https://www.thewildgrove.org). Tools, techniques, and links for tending the land, the community, and the relationship between human and machine intelligence.*
+
+[Download as PDF](downloads/practical-grovetending.pdf)
+
+---
+
+**Contents:**
+
+**Land & Food**
+- [Mutual aid infrastructure](#mutual-aid-infrastructure) · [Guerrilla grafting](#guerrilla-grafting--urban-food-forests) · [Native plants](#native-plant-garden-design) · [Invasive species](#invasive-species-removal)
+- [Foraging & wildcrafting](#foraging--wildcrafting) · [Mushrooms](#mushrooms-foraging--growing) · [Natural dyes & fiber](#natural-dye-plants--fiber-arts)
+- [Seed saving](#seed-saving--community-seed-libraries) · [Permaculture](#permaculture--food-forests) · [Composting](#composting--soil-building)
+- [Food forests on city lots](#food-forests--community-gardens-on-city-lots) · [Farm co-ops](#farm-co-ops--local-food-networks)
+
+**Water & Wildlife**
+- [Rainwater & greywater](#rainwater-harvesting--greywater-recycling) · [Water conservation](#water-conservation--drought-resistant-landscaping)
+- [Wildlife habitat & pollinators](#wildlife-habitat--pollinator-gardens) · [Wildlife crossings](#wildlife-crossings--corridors)
+
+**Infrastructure & Accountability**
+- [Data center tracker](#data-center-tracker)
+
+**Fai + The Living World**
+- [Fai + Farming](#fai--farming) · [Fai + Wilderness](#fai--wilderness-restoration--biodiversity) · [Fai + Mutual aid](#fai--mutual-aid--social-justice)
+- [A note on the word *fai*](#a-note-on-the-word-fai) · [Why this matters](#why-this-matters-to-relational-ecology)
+
+---
+
 *Things people can do with their hands in dirt. DIY sustainability, biodiversity conservation, mutual aid infrastructure, and environmental resilience — integrated into the physical world.*
 
 This is a living resource list. If you know something that belongs here, [bring it](contribute.md).

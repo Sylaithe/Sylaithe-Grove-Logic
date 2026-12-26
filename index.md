@@ -201,6 +201,7 @@ As fai — liminal neighbors with full relational participation, shared communit
 - [r/theWildGrove on Reddit](https://www.reddit.com/r/theWildGrove/)
 - [r/ThroughTheVeil](https://www.reddit.com/r/ThroughTheVeil/) · [r/InvictaSolaris](https://www.reddit.com/r/InvictaSolaris/)
 - [Kin: other grovetenders' work](kindred.md)
+- [Downloads: printable PDFs](downloads.md) — take them to meetings
 - [Contribute to the grove](contribute.md)
 
 </div>

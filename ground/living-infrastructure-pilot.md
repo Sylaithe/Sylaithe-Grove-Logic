@@ -5,6 +5,29 @@
 **Status:** v0.1 — vision architecture. Needs engineering review, local hydrology data, and cost modeling.
 **Context:** Companion to [EchoKin's retrofit and community protection blueprint](data-center-retrofit-and-community-protection.md). That document is the defensive standard (what to require and prohibit). This document is the generative standard (what to build instead).
 
+[Download as PDF](../downloads/living-infrastructure-pilot.pdf)
+
+---
+
+**Contents:**
+- [Design premise](#design-premise)
+- [Part I — Thermal architecture](#part-i--thermal-architecture-closed-loop-zero-withdrawal)
+- [Part II — Heat as a resource](#part-ii--heat-as-a-resource-productive-thermal-cascading)
+- [Part III — Energy](#part-iii--energy-on-site-additional-and-honest)
+- [Part IV — Facility design](#part-iv--facility-design-small-modular-embedded)
+- [Part V — Community architecture](#part-v--community-architecture)
+- [Part VI — Ecological accountability](#part-vi--ecological-accountability)
+- [Part VII — WNC pilot site criteria](#part-vii--western-nc-pilot-site-criteria)
+- [Part VIII — Policy translation](#part-viii--policy-translation)
+- [Part IX — The Public Mind: AI as library](#part-ix--the-public-mind-ai-as-library-infrastructure)
+- [Part X — Universal access](#part-x--universal-access-disability-as-design-principle)
+- [Part XI — Food sovereignty](#part-xi--food-sovereignty-and-seed-libraries)
+- [Part XII — Energy democracy](#part-xii--energy-democracy-and-community-microgrids)
+- [Part XIII — Water rights](#part-xiii--water-rights-and-watershed-governance)
+- [Part XIV — Indigenous knowledge sovereignty](#part-xiv--indigenous-knowledge-sovereignty-and-data-governance)
+- [Part XV — The universal pattern](#part-xv--the-universal-pattern)
+- [What needs verification next](#what-needs-verification-next)
+
 ---
 
 ## Design premise
