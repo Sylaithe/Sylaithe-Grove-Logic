@@ -7,6 +7,8 @@
 
 [Download as PDF](../downloads/living-infrastructure-pilot.pdf)
 
+![Living Infrastructure concept — a data center embedded in a southern Appalachian landscape: immersion-cooled server racks cascade waste heat through greenhouses, rainwater cisterns sit below grade, a constructed wetland filters runoff to the creek, and a community education center with a green roof opens onto native plantings.](../media/living-infrastructure-concept.png)
+
 ---
 
 **Contents:**
