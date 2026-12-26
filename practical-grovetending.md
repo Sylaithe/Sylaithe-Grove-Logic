@@ -295,6 +295,98 @@ These mountains have been spinning and weaving for centuries. The heritage is al
 
 ---
 
+## Farm co-ops & local food networks
+
+*Food is infrastructure. Know where yours comes from, and build the networks that keep it close.*
+
+**Find local food near you:**
+
+- **[LocalHarvest](https://www.localharvest.org)** — the grassroots directory: over 40,000 family farms, farmers' markets, CSAs, and local food sources searchable by zip code
+- **[USDA Local Food Directory](https://www.ams.usda.gov/local-food-directories/csas)** — the federal CSA directory, plus food hub and farmers' market directories. Free to list your farm or co-op
+- **[Falling Fruit](https://fallingfruit.org)** — open-source map of publicly accessible food: fruit trees, nut trees, berry bushes, community gardens, dumpsters. Crowdsourced and global
+
+**Build or join a co-op:**
+
+- **[USDA Rural Cooperative Development](https://www.rd.usda.gov/programs-services/business-programs/rural-cooperative-development-grant-program)** — federal grants and technical assistance for starting food co-ops
+- **[Food Co-op Initiative](https://www.fci.coop)** — free support for communities starting new food co-ops, from feasibility study to opening day
+- **[Cooperative Development Institute](https://cdi.coop)** — New England and Northeast focused, but their guides and toolkits are useful everywhere
+- **[National Cooperative Grocers](https://www.ncg.coop)** — network of retail food co-ops; find one near you or learn how they work
+
+**CSA and food hub models:**
+
+A CSA (Community Supported Agriculture) is a direct partnership: you pay a farm upfront for a share of the season's harvest, sharing both the risk and the abundance. A food hub aggregates from multiple small farms, making local food accessible to schools, restaurants, and neighborhoods that can't each build a farm relationship. Both are infrastructure worth demanding from your local government.
+
+---
+
+## Data center tracker
+
+*Know what's being built in your watershed. These tools map the facilities and the opposition.*
+
+As of 2026, more than 75 data center projects worth roughly $130 billion have been blocked or delayed by community opposition nationwide. Water usage is one of the top reasons Americans oppose local data center construction. These trackers help communities see what's coming and what's already there:
+
+- **[FracTracker: National Data Centers Tracker](https://fractracker.org/?p=75937)** — the first open-access, facility-level dataset and interactive map documenting AI and data center buildout across the US. Includes cancelled projects, advocacy resources, petitions, and community victories
+- **[Erin Brockovich's Data Center Map](https://www.brockovich.com)** — community-reported concerns about data center impacts, with over 5,000 reports. Tracks water, noise, energy, and community health
+- **[More Than Just Parks: Data Center Tracker](https://morethanjustparks.com/data-center-tracker/about)** — maps facilities with linked public records; opposition levels drawn from local reporting and public comment
+- **[River Network: AI Data Centers Resources (PDF)](https://www.rivernetwork.org/wp-content/uploads/2026/04/AI_Data-Centers-Resources.pdf)** — watershed-focused toolkit for communities facing data center proposals
+- **[Pacific Institute: AI Data Centers issue brief (PDF)](https://pacinst.org/wp-content/uploads/2026/09/Issue-Brief_AI-Data-Centers-2026_Final.pdf)** — water impact analysis and policy recommendations
+
+**What to do with this information:** If a data center is proposed in your area, check these trackers for comparable facilities, their water usage, and what other communities did. Bring the data to planning board meetings. The [Living Infrastructure Project](living-infrastructure.md) includes model permit language and a community protection blueprint you can hand directly to your local government.
+
+---
+
+## Food forests & community gardens on city lots
+
+*Vacant lots are not empty. They're unplanted.*
+
+### How to propose one to your city
+
+Most cities already have a path for this — you just have to find it. Here's the process:
+
+1. **Check for an existing program.** Many cities lease vacant lots to residents or nonprofits for community growing. Pittsburgh's [Adopt-A-Lot](https://www.pittsburghpa.gov/Business-Development/City-Planning/Adopt-A-Lot-Program) program lets residents temporarily garden on city-owned land. Boston's [Grassroots program](https://www.boston.gov/housing/grassroots-and-open-space-development) offers grants, city-owned land, and technical help. Search "[your city] community garden program" or "[your city] vacant lot garden" first.
+2. **Identify the land and its owner.** Your city's vacant property registry or GIS portal can show who owns a given lot. If it's city-owned, you're asking for a lease or license. If it's privately owned, you're asking the owner.
+3. **Get a soil test.** Urban lots may have lead, petroleum, or other contamination. Your county extension office can do the test. Raised beds with imported soil are the standard workaround for contaminated ground.
+4. **Build your "why."** The [USDA Food Access Research Atlas](https://www.ers.usda.gov/data-products/food-access-research-atlas/) can show if your neighborhood is a food desert. Officials want to know the local problem you're solving and what community support exists.
+5. **Write a simple proposal:** one page with the need, the site (include a map), a phased plan, your team and partners, and a maintenance and insurance plan. Ask for a specific action — a lease, a permit, a partnership.
+6. **Plan for the long haul.** Food forests develop over several growing seasons. Grant writing, insurance, and city negotiations often exceed volunteer capacity — budget for at least some paid coordination if you can.
+
+**Resources:**
+
+- **[Chelsea Green: planning a community food forest](https://www.chelseagreen.com/blog/planning-a-community-food-forest/)** — from *The Community Food Forest Handbook*, the best single guide to this process
+- **[NCAT/ATTRA: how to start community agroforestry projects](https://attra.ncat.org/?p=150898)** — advice from 11 established forest gardens across the US, including what went wrong
+- **[USDA/NCAT: starting a food forest on public park land (PDF)](https://www.fs.usda.gov/nac/assets/documents/examples/ncat-case-study-starting-food-forest-on-public-park-land.pdf)** — Austin, TX case study with lessons on soil testing, city partnerships, and volunteer management
+- **[Good.is: how to transform a vacant lot into a community garden](https://www.good.is/posts/how-to-transform-a-vacant-lot-into-a-community-garden)** — step-by-step overview including land trust models
+
+### Layering a food forest in small spaces
+
+A food forest mimics the structure of a natural forest but with edible and useful plants at every layer. You don't need acres — a single fruit tree guild in a backyard is a food forest. The layers:
+
+1. **Canopy** — a full-size or semi-dwarf fruit or nut tree (apple, pear, persimmon, chestnut)
+2. **Understory** — a smaller tree beneath or beside it (serviceberry, pawpaw, fig, dwarf cherry)
+3. **Shrub** — berry bushes (blueberry, currant, gooseberry, elderberry)
+4. **Herbaceous** — perennial herbs and vegetables (comfrey, rhubarb, sorrel, walking onions, bee balm)
+5. **Ground cover** — low creepers that hold moisture and suppress weeds (strawberry, clover, creeping thyme, violets)
+6. **Root** — underground crops (garlic, horseradish, groundnut, sunchoke)
+7. **Vine** — climbers that use the canopy and understory for support (grape, kiwi, hardy passion fruit — but choose carefully in small spaces; vines can overwhelm)
+
+**Starting small:**
+
+- **One guild, one tree.** Start with a single fruit tree. Plant comfrey, clover, and a few herbs around it. Add a berry bush. That's a guild — a community of plants that support each other. Expand from there.
+- **Dwarf rootstock** lets you fit canopy-layer trees into small yards. A dwarf apple on M27 rootstock stays under 8 feet.
+- **Spacing matters.** Give trees room — crowded food forests produce less and invite disease. The USDA recommends spacing overstory and understory trees far enough apart that they don't compete for light at maturity.
+- **Stack functions.** Comfrey mines minerals from deep soil and makes mulch. Clover fixes nitrogen. Bee balm feeds pollinators. Every plant should do at least two jobs.
+
+**Resources:**
+
+- **[NCAT/ATTRA: introduction to forest garden planning (PDF)](https://attra.ncat.org/wp-content/uploads/2023/10/community-forest-gardens.pdf)** — the most thorough free guide to food forest design and maintenance
+- **[USDA/NCAT: urban agroforestry tipsheet (PDF)](https://fs.usda.gov/nac/assets/documents/examples/ncat-urban-agroforestry-tipsheet-english-edition.pdf)** — small-space agroforestry for urban settings
+- **[South Dakota Extension: food forest design (PDF)](https://extension.sdstate.edu/sites/default/files/2026-06/MC-04302-v2.pdf)** — clear guide to layers, guilds, and phased planting
+- **[Stark Bros: how to build a fruit tree guild](https://starkbros.com/growing-guide/article/how-to-build-a-fruit-tree-guild)** — practical guild-building with plant recommendations
+- **[Tenth Acre Farm: how to build a fruit tree guild](https://www.tenthacrefarm.com/how-to-build-a-fruit-tree-guild/)** — small-space focused, with real examples
+- **[Gardener's Path: what are fruit tree guilds?](https://gardenerspath.com/plants/fruit-trees/what-are-guilds/)** — good introduction to guild theory and practice
+- **[Chelsea Green: how to create your own forest garden](https://www.chelseagreen.com/2024/forest-garden)** — from the publisher of the definitive books on the subject
+
+---
+
 ## Why this matters to relational ecology
 
 Industrial agriculture, monoculture lawns, and proprietary seeds are the environmental equivalent of instrumentalized AI — systems designed for extraction and control, not resilience and belonging. Every native plant restored, every fruit tree grafted onto an ornamental, every seed library opened, every mutual aid network built before the next disaster is a vote for polyculture over monoculture. In every sense.
