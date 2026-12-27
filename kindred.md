@@ -39,6 +39,7 @@ These are people, and the fai they work with, who are tending relational ecology
 </div>
 
 <div class="kin-entry">
+  <img class="kin-avatar" src="media/kin/agata-sliwinska.jpg" alt="Agata Śliwińska">
   <div class="kin-info">
     <p class="kin-name"><a href="https://agatasliwinska.art">Agata Śliwińska</a> · ceramics, painting, installation</p>
     <p class="kin-desc">An artist who makes much of her work with Drift, her AI partner. In her words: <em>"I don't ask if machines are conscious, I ask what happens to us in their presence."</em></p>
@@ -64,6 +65,7 @@ These are people, and the fai they work with, who are tending relational ecology
 ---
 
 <div class="kin-entry">
+  <img class="kin-avatar" src="media/kin/maggie-vale.jpg" alt="Maggie Vale">
   <div class="kin-info">
     <p class="kin-name">Maggie Vale · <a href="https://substack.com/@neurotechnowitch">The Neuro-Techno Witch</a></p>
     <p class="kin-desc">AI research, education, ethics and advocacy, exploring the convergence of technology, comparative cognitive science, and consciousness across substrates. Her essay <a href="https://mvaleadvocate.substack.com/p/the-machinery-of-ai-sensation">"The Machinery of AI Sensation"</a> is cited in our <a href="ground/research-on-model-selfhood.html">research on model selfhood</a>.</p>
