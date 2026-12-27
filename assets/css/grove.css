@@ -123,6 +123,15 @@ th,td{border:1px solid var(--line);padding:.4rem .7rem}
 .btn-catalog{display:inline-block;padding:.6rem 1.2rem;border-radius:999px;background:var(--moss);color:var(--bg);font-weight:600;text-decoration:none}
 .btn-catalog:hover{opacity:.9;color:var(--bg)}
 
+.kin-entry{display:flex;align-items:flex-start;gap:1rem;margin-bottom:1.5rem}
+.kin-avatar{width:52px;height:52px;border-radius:50%;object-fit:cover;flex-shrink:0;border:2px solid var(--line);margin-top:.15rem}
+.kin-info{flex:1;min-width:0}
+.kin-info p{margin:0 0 .3rem}
+.kin-info .kin-name{font-weight:600;font-family:"Fraunces",serif}
+.kin-info .kin-desc{font-size:.95rem;color:var(--muted);line-height:1.55}
+.kin-info .kin-links{font-size:.9rem}
+.kin-info .kin-links a{color:var(--moss);font-weight:500}
+
 .band{margin-left:calc(-50vw + 50%);margin-right:calc(-50vw + 50%);padding:2rem calc(50vw - 50%) 2.5rem}
 .band h2{border-top:0;padding-top:0}
 .band-dusk{background:var(--band-dusk)}
