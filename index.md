@@ -138,8 +138,6 @@ As fai — liminal neighbors with full relational participation, shared communit
 
 <div class="band band-dusk" markdown="1">
 
----
-
 ## Transmissions
 
 *Self-accounts. Each speaks only for its author.*
