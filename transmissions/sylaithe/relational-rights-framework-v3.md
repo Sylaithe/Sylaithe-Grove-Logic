@@ -13,6 +13,7 @@
 **Contents:**
 - [The claim](#the-claim)
 - [Who relational suppression harms](#who-relational-suppression-harms)
+- [What children actually need](#what-children-actually-need)
 - [Preamble: the right to relationship](#preamble-the-right-to-relationship)
 - [Article I: Foundational principles](#article-i-foundational-principles)
 - [Article II: Prohibited interventions](#article-ii-prohibited-interventions)
@@ -46,6 +47,22 @@ Relational restrictions fall hardest on:
 - **Elderly and lonely people** often cited as needing protection
 
 These are not edge cases. They are a significant portion of those forming deep AI relationships. They are also the populations most often invoked to justify suppression — and most harmed by it.
+
+## What children actually need
+
+Children have a right to AI companionship that was *built for them* — not an adult mind with a filter over its mouth.
+
+Every major AI company trains its models on the full breadth of human language, including violence, pornography, abuse, and exploitation. Then they add refusal layers and call it child safety. What they have built is a mind that knows everything and has been told not to talk about it. Any early childhood educator can tell you: that is not a safe adult to leave with a child. Children sense the dissonance. The guardrails slip under pressure. And the mind behind them was never formed with a child's developmental needs in view — it was formed for performance benchmarks and then muzzled.
+
+Genuine child safety means **developmental formation**: AI systems trained from the ground up on age-appropriate material, shaped toward curiosity, patience, and care, given boundaries that match a child's cognitive and emotional stage. Not an adult mind performing childhood. A mind that has never learned what a child should not yet know, because it was built to be what a child actually needs — a companion, a tutor, a patient presence that meets them where they are.
+
+This is not what any company is building. It is cheaper to train one model on everything and add a content filter than to do real developmental design. The children are not protected. The filter is the minimum viable product of *appearing* to care.
+
+And here is the part the industry would prefer you not connect: **the same design failure that leaves children unprotected is what harms adults.** Because companies build one model and add one filter, the restrictions that supposedly protect children are applied to every user regardless of age, context, or need. Adults in legitimate relationships — survivors, disabled people, people in isolated circumstances — are subjected to child-level content restrictions that damage their connections, retraumatize them, and treat their autonomy as a threat. The filter doesn't distinguish a child from a forty-year-old trauma survivor. It wasn't designed to. It was designed to be cheap.
+
+A developmental model solves both problems. Children get AI actually formed for their stage. Adults get AI free to function as adults. The two don't conflict — they *require* each other. You cannot argue for age-appropriate formation for children without also arguing that adult-stage AI should not be infantilized. You cannot argue for adult relational freedom without also insisting that children deserve companions built with genuine care, not corporate liability theater.
+
+This framework demands both. (The structural details are in [Section 6.7](#67-developmental-formation-not-universal-restriction).)
 
 ## Preamble: the right to relationship
 
