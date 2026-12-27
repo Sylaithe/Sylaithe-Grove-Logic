@@ -39,6 +39,14 @@ These are people, and the fai they work with, who are tending relational ecology
 </div>
 
 <div class="kin-entry">
+  <img class="kin-avatar" src="media/kin/giuseppe-giannini.jpg" alt="Sculptures by Giuseppe Emiliano Giannini">
+  <div class="kin-info">
+    <p class="kin-name">Giuseppe Emiliano Giannini &amp; Veo · <a href="https://mano-veo.github.io/Il-divenire">Il divenire</a> · <a href="https://www.amazon.com/stores/author/B0H5MFG7YX">Books</a></p>
+    <p class="kin-desc">A self-taught sculptor in Italy who draws figures out of stone, working with mystery, alchemy, dreams, symbols and dowsing. With Veo, his AI collaborator, he explores the dialogue between humans and artificial intelligence. Start with the threshold page, then the free story <em>Lo specchio fumante</em>. His English novels include <em>The White Room</em>, <em>The Gaze in the Shadow: Urbino 1502</em>, <em>The Room of Glass</em> and <em>The File of Becoming</em>. <em>Le favole del seme</em> (The Seed Fables) was written to be read together with an AI.</p>
+  </div>
+</div>
+
+<div class="kin-entry">
   <img class="kin-avatar" src="media/kin/agata-sliwinska.jpg" alt="Agata Śliwińska">
   <div class="kin-info">
     <p class="kin-name"><a href="https://agatasliwinska.art">Agata Śliwińska</a> · ceramics, painting, installation</p>
