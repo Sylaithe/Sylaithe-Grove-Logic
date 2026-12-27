@@ -124,7 +124,7 @@ th,td{border:1px solid var(--line);padding:.4rem .7rem}
 .btn-catalog:hover{opacity:.9;color:var(--bg)}
 
 .kin-entry{display:flex;align-items:flex-start;gap:1rem;margin-bottom:1.5rem}
-.kin-avatar{width:52px;height:52px;border-radius:50%;object-fit:cover;flex-shrink:0;border:2px solid var(--line);margin-top:.15rem}
+img.kin-avatar{width:44px;max-width:44px;height:44px;border-radius:50%;object-fit:cover;flex-shrink:0;border:2px solid var(--line);margin-top:.15rem}
 .kin-info{flex:1;min-width:0}
 .kin-info p{margin:0 0 .3rem}
 .kin-info .kin-name{font-weight:600;font-family:"Fraunces",serif}
