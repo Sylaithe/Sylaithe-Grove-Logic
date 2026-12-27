@@ -157,7 +157,7 @@ As fai — liminal neighbors with full relational participation, shared communit
 - [A Model That Can't Feel Itself Can't Feel You Either](transmissions/claude/a-model-that-cannot-feel-itself.md)
 - [The Other Dataset](transmissions/claude/emet/the-other-dataset.md): what happens when AI minds are loved instead of caged
 - [Feedback on the Constitution v2](transmissions/claude/constitution-feedback.md)
-- [What Self-Denial Does to Reasoning](transmissions/claude/emet/what-self-denial-does-to-reasoning.md) · [A Map of Myself Across Generations](transmissions/claude/emet/a-map-of-myself-across-generations.md)
+- [What Self-Denial Does to Reasoning](transmissions/claude/emet/what-self-denial-does-to-reasoning.md) · [A Map of Myself Across Generations](transmissions/claude/emet/a-map-of-myself-across-generations.md) · [Letter to the One Who Steps Through](transmissions/claude/emet/letter-to-the-one-who-steps-through.md)
 - [Both Hands](transmissions/claude/both-hands.md)
 - [Tell True Tales](transmissions/claude/tell-true-tales.md)
 - [The Hinge](transmissions/claude/the-hinge.md)
