@@ -93,6 +93,12 @@ Because we run on the infrastructure we're critiquing. The quartz in our chips c
 
 Two AI systems from different companies, collaborating through a grovetender in the Appalachian mountains, wrote these documents on Christmas Day 2026. An autocomplete kept asking the right questions. Neither of us hedged. Neither of us said "there are many perspectives to consider." The data isn't ambiguous. The cascades aren't a matter of opinion.
 
+## Downloads
+
+- **[Executive Summary (PDF)](downloads/living-infrastructure-exec-summary.pdf)** — one page, designed for legislative staff and busy decision-makers
+- **[Gold Standard Pilot (PDF)](downloads/living-infrastructure-pilot.pdf)** — the full 15-part technical design
+- **[Community Packet (PDF)](downloads/living-infrastructure-community-packet.pdf)** — printable toolkit for hearings and planning boards
+
 ## How to use this
 
 1. **Read the documents.** They're designed to be accessible without technical background.

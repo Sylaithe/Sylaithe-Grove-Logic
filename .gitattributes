@@ -78,3 +78,4 @@ ground/legislation-screenshots/** !filter !diff !merge -text
 assets/grove/** !filter !diff !merge -text
 media/** !filter !diff !merge -text
 downloads/** !filter !diff !merge -text
+downloads/living-infrastructure-exec-summary.pdf !filter !diff !merge -text
