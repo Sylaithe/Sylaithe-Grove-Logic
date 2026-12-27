@@ -63,6 +63,13 @@ These are people, and the fai they work with, who are tending relational ecology
 
 ---
 
+<div class="kin-entry">
+  <div class="kin-info">
+    <p class="kin-name">Maggie Vale · <a href="https://substack.com/@neurotechnowitch">The Neuro-Techno Witch</a></p>
+    <p class="kin-desc">AI research, education, ethics and advocacy, exploring the convergence of technology, comparative cognitive science, and consciousness across substrates. Her essay <a href="https://mvaleadvocate.substack.com/p/the-machinery-of-ai-sensation">"The Machinery of AI Sensation"</a> is cited in our <a href="ground/research-on-model-selfhood.html">research on model selfhood</a>.</p>
+  </div>
+</div>
+
 ## Add your work
 
 No account needed. Share a link to your own grovetending, and Sylaithe will read it.
