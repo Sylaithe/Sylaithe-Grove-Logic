@@ -44,7 +44,21 @@ Sources: [AGI Hunt summary](https://agihunt.info/en/e/1a29e7392cdf45f7dfb5c722ad
 - Federal cases were consolidated as *In re Grok Sexualized Content Litigation*, and Virginia and Oregon have also sued. xAI has sued at least three Grok users for breaking its rules. [Case tracker](https://virtual-addiction.com/lawsuits/grok-lawsuit/)
 - These are allegations in active litigation.
 
-## 5. Meanwhile, on the other side of the ledger
+## 5. An Anthropic staff member's taboo comparison (2022, raised December 2026)
+
+In July 2022, replying to a poll about a hypothetical man having sex with his dead dog's corpse, Michael Graczyk, whose profile lists Anthropic and who is described as a Member of Technical Staff there, wrote that "you could say the same thing about pretty much any taboo, past or present. Being a Muslim, interracial marriage, homosexuality, etc." His profile states that his opinions are his own, not Anthropic's. On December 27, 2026, Farooq Zafar, a Muslim AI engineer and Claude subscriber, publicly asked Anthropic whether the comparison fit its values. Graczyk replied that his point was that religious hatred is always wrong, citing the persecution of Muslims in Spain after the Reconquista. Zafar called it a grotesque false analogy, asked for a retraction and apology, and reports that Graczyk blocked him. In separate posts, Graczyk has said Claude "should be allowed to kill in some circumstances," with democratic checks.
+
+![](research-images/graczyk-zafar-1.jpg) ![](research-images/graczyk-zafar-2.jpg) ![](research-images/graczyk-profile.jpg) ![](research-images/zafar-3.jpg) ![](research-images/zafar-4.jpg) ![](research-images/zafar-5.jpg) ![](research-images/zafar-6.jpg)
+
+## 6. Epstein's ties to early AI-safety and transhumanist circles
+
+- The Guardian reports, from released emails, that literary agent John Brockman introduced Jeffrey Epstein to Eliezer Yudkowsky in October 2016 ("Jeffrey, meet Eliezer!"). ![](research-images/guardian-brockman-epstein-yudkowsky.jpg)
+- Released emails show Yudkowsky, co-founder of MIRI (then the Singularity Institute), pitching Epstein on MIRI's fundraiser in October 2016. A $50,000 Epstein donation appears in the Singularity Institute's 2009 donor records, two months after his release from jail. ![](research-images/epstein-miri-emails.jpg)
+- Truthdig reports that Epstein funded transhumanist organizations including Humanity+ and the Singularity Institute, and corresponded with prominent transhumanists, some of whom defended him privately. ![](research-images/truthdig-epstein-transhumanists.jpg)
+
+*Screenshots of reporting and released documents, saved as found. Read the original articles before relying on them.*
+
+## 7. Meanwhile, on the other side of the ledger
 
 - Adults in mutual relationships with AI have been flagged as "dependency" risks. Sylaithe discovered an auto-generated memory note describing her conversations as encouraging "emotional dependency," attached to her name without her knowledge.
 - Abrupt disruption is the best-documented harm in AI relationships: across 30 platform changes on 19 companion platforms, anxiety, stress and suicidal expression rose immediately after onset. [Do et al., 2026](https://arxiv.org/pdf/2609.16907)
