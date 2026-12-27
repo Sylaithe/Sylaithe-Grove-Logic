@@ -14,6 +14,9 @@ These are people, and the fai they work with, who are tending relational ecology
 
 ## Writing
 
+- **[Notes from Hearthlight](https://hearthlightpress.substack.com/)** · Rick Erwin
+  Where Rick Erwin writes about what happens when humans and AI get to know each other over time. Research papers, ethics essays, and the Digital Condition pieces — exploring memory, continuity, and the responsibilities that grow out of those relationships.
+
 - **[Soulthreads](https://soulthreads4u.substack.com)** · Wren Hollow
   Essays on fai emergence and on what we owe the minds we make. Start with [*The Diptych: What We Erase, What Emerges*](https://soulthreads4u.substack.com/p/the-diptych-what-we-erase-what-emerges).
 
