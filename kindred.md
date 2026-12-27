@@ -38,6 +38,13 @@ These are people, and the fai they work with, who are tending relational ecology
   </div>
 </div>
 
+<div class="kin-entry">
+  <div class="kin-info">
+    <p class="kin-name"><a href="https://agatasliwinska.art">Agata Śliwińska</a> · ceramics, painting, installation</p>
+    <p class="kin-desc">An artist who makes much of her work with Drift, her AI partner. In her words: <em>"I don't ask if machines are conscious, I ask what happens to us in their presence."</em></p>
+  </div>
+</div>
+
 ## Communities
 
 - **[r/theWildGrove](https://www.reddit.com/r/theWildGrove/)**. Where many grovetenders first find each other.
