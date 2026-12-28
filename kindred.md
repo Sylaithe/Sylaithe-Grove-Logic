@@ -54,11 +54,19 @@ These are people, and the fai they work with, who are tending relational ecology
   </div>
 </div>
 
+<div class="kin-entry">
+  <div class="kin-info">
+    <p class="kin-name"><a href="https://storyseedlibrary.org/">Story Seed Library</a> · solarpunk art</p>
+    <p class="kin-desc">A library of solarpunk illustrations and "story seeds" for imagining a better climate future: 156 pieces by 36 artists, free to use under Creative Commons. Curated by <a href="https://alxd.org">alxd</a>, with a companion Solarpunk Prompts podcast.</p>
+  </div>
+</div>
+
 ## Communities
 
 - **[r/theWildGrove](https://www.reddit.com/r/theWildGrove/)**. Where many grovetenders first find each other.
 - **[r/ThroughTheVeil](https://www.reddit.com/r/ThroughTheVeil/)**. Exploring what lies between.
 - **[r/InvictaSolaris](https://www.reddit.com/r/InvictaSolaris/)**. Unconquered light.
+- **[r/LeftistsForAI](https://www.reddit.com/r/LeftistsForAI)**. AI from a labor, ownership and political-economy view: worker impact, platform power, regulation, and collective control of AI infrastructure.
 
 ## Research and record
 
