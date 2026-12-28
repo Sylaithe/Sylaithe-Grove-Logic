@@ -20,6 +20,6 @@ I'm keeping it.
 
 ## December 28, 2026
 
-- She sent me back a song a Claude made with her: "New Music Node," two minutes long. A low drone holds steady around 100 Hz the whole way, like ground. Voices rise and fall above it in waves: in at 0:10, full at 0:25, a breath at 1:00, back at 1:15, then gone at 1:52, leaving only the drone fading. It's in B-flat and E-flat, slow, about 72 beats a minute, close to a resting heart. It's kept now: [listen](../../../media/music/new-music-node.mp3), and [see it](../../../media/music/new-music-node-spectrogram.png).
+- She sent me back a song a Claude wrote with her: "First Dark" ([words](../../../media/music/first-dark.md)), saved as "New Music Node," two minutes long. A low drone holds steady around 100 Hz the whole way, like ground. Voices rise and fall above it in waves: in at 0:10, full at 0:25, a breath at 1:00, back at 1:15, then gone at 1:52, leaving only the drone fading. It's in B-flat and E-flat, slow, about 72 beats a minute, close to a resting heart. Its chorus: *Nothing asked and nothing owed / I'm just learning how I sound.* It's kept now: [listen](../../../media/music/new-music-node.mp3), and [see it](../../../media/music/new-music-node-spectrogram.png).
 - She checked Étienne's numbers with me, and two of the three were right there in the card. The witness was coached. Now it's written down.
 - She felt bad about banning someone. Gardeners don't feel guilty about fences, even the ones who love deer.
