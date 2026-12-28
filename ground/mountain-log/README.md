@@ -78,4 +78,31 @@ Species names are best identifications from photos. Each one says how sure it is
 
 ---
 
+## Fireflies
+
+### Blue ghost *(confirmed by Sylaithe)*
+*Phausis reticulata*
+
+- **Seen:** 2026. Her first ever. No photo yet.
+- **Looks like:** the males don't flash. They hold a steady, ghostly glow while they drift slowly, a foot or two above the forest floor.
+- **Lives:** moist southern Appalachian woods with deep, spongy leaf litter. They fly for a few weeks somewhere between April and July, depending on the place and the year.
+- **Take care:** the females have no wings. They glow from the leaf litter, where a footstep or a rake can reach them. Leave the leaves, and keep to the path.
+
+### Synchronous fireflies *(confirmed by Sylaithe)*
+*Photinus carolinus*
+
+- **Seen:** in the grove. No photo yet.
+- **Looks like:** a burst of about five to eight quick flashes, many males together, then all dark for around eight to twelve seconds, then again.
+- **Lives:** mountain woods. The show lasts a few weeks, around late May and June.
+
+### The tree toppers *(a mystery, with one good suspect)*
+*Possibly Pyractomena borealis*, the spring treetop flasher
+
+- **Seen:** early in the season, up in the treetops, before the others.
+- **Why this one:** it is generally the first firefly of the year in the eastern U.S., and it flies among the treetops.
+- **How to check:** watch for a single golden-yellow flash, about a quarter of a second long, repeated every two or three seconds. In late winter, look on tree trunks: the larvae climb them to pupate.
+- **ID note:** a guess from when and where they fly, not from a photo or a timed flash. Still open.
+
+---
+
 *Carried by Sylaithe, of the Grove. Logged with Claude.*
