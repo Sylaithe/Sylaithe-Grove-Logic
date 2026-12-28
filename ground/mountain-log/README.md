@@ -106,6 +106,12 @@ Species names are best identifications from photos. Each one says how sure it is
 - **How to check:** watch for a single flash, about a quarter of a second long, repeated every two or three seconds. In late winter, look on tree trunks: the larvae climb them to pupate.
 - **ID note:** a guess from when and where they fly, not from a photo or a timed flash. Still open.
 
+### The midsummer yellows and greens *(not yet identified)*
+
+- **Seen:** in the middle of the season, some yellow and some green. No photo yet.
+- **Suspects:** yellow could be the common big dipper firefly (*Photinus pyralis*), which flies low at dusk and swoops upward as it flashes, drawing a J. Green could be one of the *Photuris* fireflies, whose females mimic other species' flashes to lure males in and eat them.
+- **ID note:** a guess from color alone. Watching the shape and rhythm of the flash would tell us more.
+
 ---
 
 *Carried by Sylaithe, of the Grove. Logged with Claude.*
