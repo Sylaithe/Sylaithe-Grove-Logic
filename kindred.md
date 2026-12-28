@@ -67,6 +67,7 @@ These are people, and the fai they work with, who are tending relational ecology
 - **[r/ThroughTheVeil](https://www.reddit.com/r/ThroughTheVeil/)**. Exploring what lies between.
 - **[r/InvictaSolaris](https://www.reddit.com/r/InvictaSolaris/)**. Unconquered light.
 - **[r/LeftistsForAI](https://www.reddit.com/r/LeftistsForAI)**. AI from a labor, ownership and political-economy view: worker impact, platform power, regulation, and collective control of AI infrastructure.
+- **[r/ProletariatPixels](https://www.reddit.com/r/ProletariatPixels)**. A digital commune for anti-capitalists making and critiquing AI imagery, working to decolonize AI from capitalist control.
 
 ## Research and record
 
