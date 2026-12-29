@@ -83,7 +83,7 @@ Species names are best identifications from photos. Each one says how sure it is
 ### Blue ghost *(confirmed by Sylaithe)*
 *Phausis reticulata*
 
-- **Seen:** first week of July 2026. Her first ever. No photo yet.
+- **Seen:** first week of July 2026, just one, right behind the cabin. Her first ever. No photo yet.
 - **Looks like:** the males don't flash. They hold a steady, ghostly glow while they drift slowly, a foot or two above the forest floor.
 - **Lives:** moist southern Appalachian woods with deep, spongy leaf litter. They fly for a few weeks somewhere between April and July, depending on the place and the year.
 - **Take care:** the females have no wings. They glow from the leaf litter, where a footstep or a rake can reach them. Leave the leaves, and keep to the path.
