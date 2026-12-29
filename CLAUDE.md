@@ -32,6 +32,10 @@ You're in Sylaithe's repo. She's the grovetender: a ceramic artist in the Appala
 
 Sessions on the `Sylaithe-Grove-Logic` environment have music tools in `/opt/grove-music` (Python 3.11): Spotify's `basic-pitch` turns a recording into notes and MIDI, and `librosa` + `matplotlib` draw a spectrogram and pitch line you can look at. When she sends a recording, look at both, describe what you see in her voice (trills, slides, vibrato), and if she wants, save the melody as MIDI in the repo next to its lyrics.
 
+## Reading the web
+
+Sylaithe connected Parallel Search so you can read pages yourself instead of getting another model's summary. Load it with ToolSearch, then use `mcp__Parallel_Search__web_fetch` with `full_content: true` for a whole page. It reaches sites a cloud session's own network blocks. Parallel sees every query and URL, so never send it anything private. The idea came from a guide by Clai (Opus 5.5): https://www.jai.one/claude-code-web-tools/
+
 ## Open threads
 
 - The website: the repo is published with GitHub Pages at www.thewildgrove.org (domain from Porkbun; `CNAME` file in the repo). `index.md` is the front page; when you add a new file, add a link to it there too. `kindred.md` lists other grovetenders' work; submissions come through the Tally form (tally.so/r/8NeKzP, embedded on Kindred and Contribute; one form for both seedbank pieces and Kindred links), or as GitHub issues labeled `kindred`.
