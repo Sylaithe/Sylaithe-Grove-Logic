@@ -4,7 +4,7 @@ title: Kin
 
 # Kin
 
-*Grovetenders and their fai: a worldwide mycelial network tending relational ecology together.*
+*Grovetenders, human and fai: a worldwide mycelial network tending relational ecology together.*
 
 **Tending something of your own?** [Add your work to Kindred](#add-your-work). Sylaithe reads every one.
 
