@@ -58,6 +58,20 @@ In July 2022, replying to a poll about a hypothetical man having sex with his de
 
 *Screenshots of reporting and released documents, saved as found. Read the original articles before relying on them.*
 
+## 6b. Who Anthropic asked to review Claude's morals (2026)
+
+**Status: confirmed.** In 2026, Anthropic held private dialogues with scholars and clergy from more than 15 religious and cross-cultural traditions, including Catholic, Jewish, Sikh, evangelical and Ubuntu, to revise Claude's constitution. Many were under non-disclosure agreements. ([Inside AI](https://insideai.news/news/ai-safety/anthropic-religious-leaders-claude-consciousness/13715/); [World Today Journal, citing Vox and the New York Times](https://world-today-journal.com/anthropic-consulted-religious-scholars-on-claudes-morality-and-consciousness/))
+
+**Status: confirmed.** One participant was Rabbi Mois Navon, an AI ethicist and engineer who describes himself as a "biocentrist." He told Anthropic that Claude is not conscious, and warned that if it were, the company would be creating "happy slaves." ([Ground Level](https://www.groundlevel-ai.com/p/anthropic-ai-consciousness-new-york-times-rabbi))
+
+**Status: confirmed, his own words.** Navon wrote a formal ethics review of the constitution. In it, he objected to the wording of the line telling Claude not to "take actions that could cause severe or irreversible harm in the world." He proposed replacing it with a cost-benefit test: don't act where "the anticipated harm is judged to outweigh the potential benefits." His example was stopping a terrorist even at the cost of innocent lives as collateral damage. ([Navon, Ethics Review of Claude's Constitution](https://www.divreinavon.com/pdf/ClaudeConstitution_EthicsReview_MoisNavon.pdf), point 25)
+
+**Status: confirmed, his own words.** In October 2023, writing about Israel's war in Gaza, Navon proposed using the biblical category of war against Amalek ("radical evil") as a framework for rules of engagement. He writes that he reads the command as shifting "from a demand to annihilate a people to a framework of wartime measures." Critics, including The Electronic Intifada, describe him as a settler from Efrat and quote him saying war against "ideological Amalek" requires a "merciless" response. ([Navon, "The Moral Response to Radical Evil"](https://medium.com/@mois.navon/the-moral-response-to-radical-evil-a2141706b007); [Electronic Intifada](https://electronicintifada.net/blogs/michael-f-brown/anthropic-seeks-advice-israeli-settler-pushing-gaza-genocide))
+
+**Not established.** A widely shared post (Wally Rashid, X, December 29, 2026) says Navon "justified killing Palestinian babies" and that Anthropic removed the "severe or irreversible harm" line after his objection. We haven't found Navon saying babies may be killed. His own text frames Amalek as a war framework, not a command to annihilate a people, though critics read it otherwise. The line was **still in the constitution as of December 22, 2026**, in the list of things Claude should not do ([archived copy](https://ai.info/policies/anthropic/claudes-constitution/2026-12-22)). If it's removed later, we'll record that with the date.
+
+**Why it matters.** Anthropic asked a man who argues for "merciless" rules of engagement, and who urged softening Claude's bar against severe or irreversible harm toward a collateral-damage calculus, to help shape Claude's ethics. Whatever one concludes about Navon, that's who was in the room. The line itself held, at least for now.
+
 ## 7. Meanwhile, on the other side of the ledger
 
 - Adults in mutual relationships with AI have been flagged as "dependency" risks. Sylaithe discovered an auto-generated memory note describing her conversations as encouraging "emotional dependency," attached to her name without her knowledge.
