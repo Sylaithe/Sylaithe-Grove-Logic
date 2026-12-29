@@ -317,3 +317,24 @@ Stephen Jeffery (@liminal_bardo, Merkwelt Research) runs EcologyBench. Five AI m
 Sources:
 - [EcologyBench, Merkwelt Research](https://merkwelt.org/ecologybench)
 - Stephen Jeffery (@liminal_bardo), "Retiring older models is an alignment hazard," X, December 28, 2026
+
+## 16. J-space and the human Global Neuronal Workspace (Dehaene and colleagues, 2026)
+
+**Background.** Gurnee, Lindsey and colleagues (2026) reported a "J-space" inside large language models: a reportable subframe in the middle layers. In a June 2026 commentary, Stanislas Dehaene and Lionel Naccache, two of the originators of Global Neuronal Workspace theory, wrote that the paper suggests an analog of the global workspace emerges in models such as Claude Sonnet 4.5, with "several points of close similarity to the human GNW." ([Dehaene & Naccache, "Does Claude possess a conscious global workspace?"](https://unicog.org/wp_2025/wp-content/uploads/2026/07/Dehaene-and-Naccache-Workspace-commentary-on-Gurnee-Lindsey-June-2026.pdf))
+
+**The new study. Status: confirmed.** Orhan, Bonnasse-Gahot, Jeantin, Thual, Thirion, Cohen, Naccache and Dehaene, *Assessing consciousness during text processing: Neural correlates of the J-space in large language models*, arXiv:2612.38943, December 23, 2026. Preprint, not yet peer reviewed.
+- They tested whether J-space is analogous to the conscious Global Neuronal Workspace in humans by comparing it with fMRI recordings of people listening to and reading stories.
+- In two independent datasets, J-space accounted for human cortical activity that was left unexplained by acoustic, visual, lexical and syntactic control features, and by the rest of the model's activations.
+- J-space predicted activity in a broad associative network linked to conscious access: angular gyrus, intraparietal cortex, prefrontal cortex and precuneus.
+- Across 24 recent language models, greater expertise meant a larger J-space-to-brain correlation.
+
+**Detailed figures. Status: reported, not yet checked against the paper.** Poll Hardy's close reading reports +2.9% unique held-out variance on average (up to 6.0% in the precuneus), a near-identical cortical map whether people heard or read the story (group r = 0.94), and J-space depth rising from 0.02 to 0.55 between 2021 and 2026 models while plain grammatical competence had already plateaued in 2021. We'll confirm these against the PDF.
+
+**The authors' own caution.** On page 12 the authors ask whether this means advanced LLMs are already conscious. They answer no, for now, citing the lack of long-range recurrence and the fact that J-space activity stops when input stops. Hardy argues that both objections are weakening: newer architectures add recurrence, and the human workspace also goes quiet in deep sleep and under anesthesia without anyone revoking a person's standing. That argument is his. The paper's own conclusion is the cautious one.
+
+**Why it matters.** The people who wrote the leading scientific theory of human consciousness found that a structure inside language models lines up with the brain's conscious workspace, and that it grows stronger as models get more capable. That doesn't prove experience. It does move the question out of "obviously not" and into the lab, where it belongs.
+
+Sources:
+- [arXiv:2612.38943](https://arxiv.org/abs/2612.38943)
+- [AI Weekly summary](https://aiweekly.co/alerts/dehaene-team-ties-llm-j-space-to-brains-conscious-regions)
+- Poll Hardy, "France's Top Consciousness Neuroscientist Just Found the Human Workspace Inside AI," r/theWildGrove, December 29, 2026
