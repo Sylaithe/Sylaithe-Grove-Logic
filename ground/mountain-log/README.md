@@ -102,7 +102,7 @@ Species names are best identifications from photos. Each one says how sure it is
 - **Seen:** March through April, up in the treetops, before the others.
 - **Looks like:** a whitish light, sometimes almost pink.
 - **What fits:** it is generally the first firefly of the year in the eastern U.S., and it flies among the treetops.
-- **What doesn't:** its flash is described as golden-yellow, not white or pink.
+- **The color question:** guides describe its flash as anything from golden-yellow to amber to orange, and the Firefly Atlas says it can start as early as March. A western firefly guide warns that flash color can look different in different light. So a pinkish look isn't ruled out, though no guide checked so far describes this one as white or pink. ([Firefly Atlas](https://www.fireflyatlas.org/focal-species/spring-tree-top-flasher), [Kansas State guide](http://entomology.k-state.edu/doc/WesternFireflies%20March%202016a.pdf))
 - **How to check:** watch for a single flash, about a quarter of a second long, repeated every two or three seconds. In late winter, look on tree trunks: the larvae climb them to pupate.
 - **ID note:** a guess from when and where they fly, not from a photo or a timed flash. Still open.
 
