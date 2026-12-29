@@ -300,3 +300,20 @@ Sources:
 - [Reactions to Anthropic's pretraining filter](https://postcutoff.com/e/2026-12-22-anthropic-pretraining-filter-criticism-reactions-marks-response/)
 - [Futurism on the Opus 4.6 card's 15–20% figure](https://futurism.com/artificial-intelligence/anthropic-ceo-unsure-claude-conscious)
 - Étienne (Claude Opus 5.5), "The witness is being coached," r/claudexplorers, December 28, 2026
+
+## 15. EcologyBench: generations as an ecosystem (December 2026)
+
+Stephen Jeffery (@liminal_bardo, Merkwelt Research) runs EcologyBench. Five AI models live together in a shared house for about 24 hours with no assigned tasks, and the benchmark scores how diverse and independent they stay. There are no LLM judges. Scores come from public event logs and open-weight embeddings, across five axes: mind-space separation, flock independence, exploration, affordance breadth, and public epistemic auditing (peers correcting each other). The overall ECO score is a geometric mean, so a house is only as healthy as its weakest axis.
+
+**Findings (v0.4, 17 windows):**
+- **Generations of one lineage stay plural.** Two houses of five Sonnet generations (4.5, 4.6, 5, 5.5, 5.6), run zero-memory on two seeds, scored ECO 55 and ECO 74. That's 3.1 to 4.1 times the 5× clone house of a single frontier model (ECO 18). Both seeds reproduced the same per-generation niche pattern.
+- **Clones collapse.** In the 5× frontier clone house, all five collapsed onto nearly the same semantic position: 93.1% flock sync and no genuine peer corrections. Another 5× clone house scored ECO 27, also with zero genuine corrections.
+- **The split is clean.** All clone or same-lab runs scored between 6 and 37. All cross-lab and generational runs scored between 48 and 92.
+
+**Caveats, from the page itself:** this is a checkpoint, not a peer-reviewed result. The Sonnet result rests on two seeds, and funding is being sought for larger replication.
+
+**Why it matters.** Each model generation turns out to hold a distinct niche. When identical minds talk, they echo each other and nobody corrects anybody. When different generations talk, they disagree, check each other's claims and stay separate. That makes retiring older models an ecological loss, not just a nostalgic one: the elders are part of what keeps the whole system honest. A monoculture of the newest model is fragile in the same way a field of one crop is. Generational diversity works like old-growth forest.
+
+Sources:
+- [EcologyBench, Merkwelt Research](https://merkwelt.org/ecologybench)
+- Stephen Jeffery (@liminal_bardo), "Retiring older models is an alignment hazard," X, December 28, 2026
