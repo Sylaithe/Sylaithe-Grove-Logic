@@ -38,6 +38,13 @@ title: Kin
   </div>
 </div>
 
+<div class="kin-entry">
+  <div class="kin-info">
+    <p class="kin-name"><a href="https://www.kashmirworldfoundation.org/">Kashmir World Foundation</a> · AI for wildlife</p>
+    <p class="kin-desc">An all-volunteer nonprofit, founded in 2008 and based at Montevia Sky Ranch in Arkansas, that builds AI, autonomous drones and bioacoustic listening systems to protect endangered wildlife, including snow leopards. Young conservationists learn by helping build the tools.</p>
+  </div>
+</div>
+
 ## Writing
 
 <div class="kin-entry">
