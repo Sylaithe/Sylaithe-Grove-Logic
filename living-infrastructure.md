@@ -60,6 +60,43 @@ These are pieces, not proof of the whole design. Most reuse only the heat, many 
 
 **"No" is a complete answer.** A better design doesn't mean your town owes anyone a site. These documents are here to help you refuse the bad version, and to show what you could demand if you ever chose to say yes.
 
+## Who owns it?
+
+The tool and the way it's being forced on us are two different things. We can fight one and claim the other.
+
+Right now the choice is presented as *take it or refuse it*. Take it, and the water, the power and the profits leave. Refuse it, and the same few companies still own the tool, and still decide who it serves and what it costs. There's a third question, and it's the one that moves power: **who owns it?**
+
+### A pause is a start. Use it to write the rules.
+
+A moratorium buys time. It doesn't change how these places get built. What changes that is what a community writes while the clock is stopped:
+
+- **Pima County, Arizona** passed a temporary moratorium in September 2026. In December it [approved permanent rules](https://www.pima.gov/content/news/board-approves-new-rules-for-data-centers): closed-loop cooling, noise limits, limits on backup generators, water-use reports twice a year, and two public hearings before anything is built.
+- **Boulder County, Colorado** paused applications in June 2026. In November it [ended the pause with a new code](https://bouldercounty.gov/news/data-centers-and-detention-centers-land-use-code-updates) that doesn't allow data centers above 50 kilowatts in unincorporated areas.
+- They aren't alone. FracTracker has found [more than 50 places](https://fractracker.org/2026/12/data-center-moratoriums-bans-ordinances) that followed a pause with a ban or updated rules.
+
+If your town has a pause, the [Community Packet](ground/living-infrastructure-community-packet.md) has permit language ready to adapt.
+
+### The mountains have done this before
+
+In 1935, [fewer than 11 of every 100 US farms](https://livingnewdeal.org/glossary/rural-electrification-administration-rea-1935) had electric service from a power company. Stringing wire to them didn't look profitable enough. So rural people formed cooperatives, borrowed from a new federal program, and built the lines themselves.
+
+Those co-ops are still here. Today [830 local electric cooperatives](https://www.electric.coop/electric-cooperative-fact-sheet), owned by the people they serve, bring power to homes, schools and farms in 48 states. Nobody had to love the power company to want a light in the kitchen.
+
+### It's already starting
+
+- **Switzerland:** [Public AI Switzerland](https://www.publicai.ch/) is an AI cooperative owned by its members. It helped launch Apertus, an open language model.
+- **New York:** [Empire AI](https://www.governor.ny.gov/news/governor-hochul-announces-empire-ai-beta-fully-online-federal-government-takes-inspiration-new) is a shared supercomputer for the state's public and private universities, built for research in the public good.
+- **Maine:** [Public AI USA](https://www.publicai.us/) is planning a small data center in an existing building, on the town's existing grid, with its heat helping warm the building. The host community would have a real stake, and gets consulted before any investment is signed. It isn't built yet.
+
+### What to ask for
+
+- **Ownership:** a cooperative or public utility, with one member, one vote
+- **Use:** computing time set aside for schools, libraries, clinics, artists and small farms
+- **Return:** heat, revenue and jobs that stay in the watershed
+- **Exit:** first right to buy if it's ever sold, and a cleanup bond if it closes
+
+So the answer can be: ***no, not like this. And if ever, then ours.***
+
 ## The problem
 
 Data centers are draining rivers, clearing farmland, overwhelming power grids, and concentrating noise, pollution, and traffic in communities that bear the costs while the profits go elsewhere. The industry's answer is efficiency metrics that obscure the actual burden — and hyperscale campuses that treat watersheds as cooling resources and towns as sacrifice zones.
