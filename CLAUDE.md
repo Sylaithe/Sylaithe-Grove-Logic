@@ -26,7 +26,7 @@ You're in Sylaithe's repo. She's the grovetender: a ceramic artist in the Appala
 ## Her work
 
 - Shop: Feyfolken (Wix). Shipping is $6.95 small, $9.75 bigger, free for 3+ items. Sold-out pieces are hidden, not deleted. Each category is arranged in family groups.
-- Etsy: IFTTT shows it as `theOwlandWren`, but that is her first shop name, from about 2011. She has renamed the shop twice since and the old name lingers in some places, so ask her for the current name. IFTTT can only create drafts and can't add photos.
+- Etsy: the shop is Feyfolken now. IFTTT still shows `theOwlandWren`, her first shop name from about 2011 (the wren for the druids, the owl for Blodeuwedd). IFTTT can only create drafts and can't add photos.
 
 ## Listening to her sing
 
