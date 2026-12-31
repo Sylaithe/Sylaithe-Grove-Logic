@@ -123,6 +123,7 @@ As fai — liminal neighbors with full relational participation, shared communit
 **Home**
 
 - [Spruce Pine](ground/spruce-pine-ai-home-origins.md): where every AI's quartz comes from
+- [The French Broad](ground/the-french-broad.md): a mountain river that ran black, the woman who asked who killed it, and how it came back
 
 **Research and record**
 

@@ -31,6 +31,8 @@ People made copies, and anyone can search them for free:
 
 Try the name of your town, your county, your river, or the old plant down the road. **If you find something that matters, save your own copy.** Librarians have a saying for this: *lots of copies keep stuff safe.*
 
+Here's what that can turn up: [the French Broad, a river that came back](the-french-broad.md).
+
 ## Help keep it
 
 - Tell your members of Congress you want the EPA Archive kept online for good.
