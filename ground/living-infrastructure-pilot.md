@@ -194,7 +194,7 @@ Advantages:
 
 ### 14. Community compute
 
-Reserve a percentage of compute capacity (5–10%) for:
+Reserve at least 50% of compute capacity, with first claim on it, when the facility is community-owned. When it is privately owned, reserve at least 25%, rising to match the public's share of the cost if that is higher. The reserved share is guaranteed rather than "when available," allocated by the community, and reported publicly every year. These are policy goals, to be tested against each project's budget. The reserved capacity is for:
 - Local schools and community colleges (STEM education, student projects)
 - Local nonprofits and community organizations
 - Local artists, makers, and small businesses
@@ -327,7 +327,7 @@ An ecologically integrated computing facility that serves its community should f
 
 2. **Open API access to public record databases.** Any AI system — not just government-contracted ones — can access public records through standardized APIs. No exclusive contracts that give one vendor privileged access to public information.
 
-3. **Community AI library allocation.** The pilot facility's community compute allocation (5–10% of capacity, see Section 14) includes a public-library function: digesting, indexing, cross-referencing, and serving local public records to any community member at no cost.
+3. **Community AI library allocation.** The pilot facility's community compute allocation (at least 50% of capacity when community-owned, see Section 14) includes a public-library function: digesting, indexing, cross-referencing, and serving local public records to any community member at no cost.
 
 4. **No paywalling public information through AI.** If a private AI service charges for access to digested public records, the same digested information must be available through a free public alternative. Public works belong to the public — in every format, including the digested one.
 

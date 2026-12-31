@@ -62,6 +62,8 @@ These are pieces, not proof of the whole design. Most reuse only the heat, many 
 
 **"No" is a complete answer.** A better design doesn't mean your town owes anyone a site. These documents are here to help you refuse the bad version, and to show what you could demand if you ever chose to say yes.
 
+**What about the books?** AI companies have been buying books by the million, cutting them apart to scan, and throwing the paper away. [Here's what happened, and what to ask for instead](ground/keep-the-paper.md).
+
 ## Who owns it?
 
 The tool and the way it's being forced on us are two different things. We can fight one and claim the other.
@@ -93,11 +95,42 @@ Those co-ops are still here. Today [830 local electric cooperatives](https://www
 ### What to ask for
 
 - **Ownership:** a cooperative or public utility, with one member, one vote
-- **Use:** computing time set aside for schools, libraries, clinics, artists and small farms
+- **Use:** a real share of the computing, not leftovers ([how much?](#how-much-should-the-community-get))
 - **Return:** heat, revenue and jobs that stay in the watershed
 - **Exit:** first right to buy if it's ever sold, and a cleanup bond if it closes
 
 So the answer can be: ***no, not like this. And if ever, then ours.***
+
+## How much should the community get?
+
+We used to say 5–10%. That's a tip, not a share. Here's what we ask for now:
+
+- **If the community owns it: at least half.** Schools, libraries, clinics, artists, farms and local businesses come first. What's left can be sold to help pay the bills.
+- **If a private company owns it: at least 25%,** written into the permit. If the public paid for more than that, through tax breaks, land, power lines or grants, the share goes up to match.
+- **Guaranteed, not "when available."** The same quality of machines, at the hours people are awake.
+- **The community decides who uses it,** not the company. Unused time goes to public-interest work instead of quietly going back.
+- **Reported in public** every year, with penalties if it falls short.
+
+There's precedent for matching the share to what the public put in. Europe's public supercomputers reserve [35% to 50% of their capacity](https://www.eurohpc-ju.europa.eu/supercomputers/supercomputers-access-policy-and-faq_en) for the EU to give out, with its share on the biggest machines [tied to what it paid](https://www.supercomputing.news/ai/eurohpc-ai-gigafactory-tender-research-access). Those machines are publicly funded, so a private developer will say it's different. That's where the bargaining starts.
+
+Our 25% and 50% are goals we chose, not numbers from a study. Each project needs its own budget to show how it pays for itself.
+
+## Could it purr?
+
+Cats purr at about 25 to 150 vibrations a second. Data centers hum in much the same range. One is a comfort, and the other keeps people up at night. So why not require the comforting kind?
+
+**What the science says so far:**
+
+- The idea that purring heals comes from [a 2001 study](https://pubs.aip.org/asa/jasa/article/110/5_Supplement/2666/550913) that matched purr frequencies to ones used in vibration therapy. It's a lovely idea, but it hasn't been proven.
+- Gentle vibration has been tested on bones, with mixed results. [A 2022 review](https://link.springer.com/article/10.1007/s00198-022-06556-y) found some benefit to the spine in women after menopause. [A year-long trial](https://www.acpjournals.org/doi/10.7326/0003-4819-155-10-201111150-00005) found none.
+- In those trials people stood on a vibrating plate. It wasn't sound coming through a wall.
+- Low sound that people can't turn off does harm. There's [consistent evidence](https://intelligence.uptimeinstitute.com/index.php/resource/noise-real-solvable-problem) that noise from 20 to 200 Hz can disturb sleep and concentration.
+
+A purr works because the cat chose you, and you can get up. So a building shouldn't purr *at* a neighborhood. Here's what we'd require instead:
+
+1. **Quiet outside.** No steady hum at anyone's home, day or night. Measure the low sounds (dBC and narrowband), not just the ones standard rules count. The [Community Packet](ground/living-infrastructure-community-packet.md) has starting language.
+2. **A purr room inside.** A free public room, warmed by the waste heat, with chairs or beds that vibrate gently for anyone who wants to try them. You choose it, you control it, and it's offered as comfort, not medicine. Anyone who is pregnant or has an implant or a health condition should ask a doctor first.
+3. **Actual cats.** Send some of that heat to a local animal shelter. The original technology is hard to beat.
 
 ## The problem
 
@@ -152,7 +185,7 @@ Three companion documents, free and open-source, designed to be taken directly t
 - **Community scale:** 500 kW – 1 MW facilities in retrofitted buildings, not 100 MW hyperscale campuses on cleared land
 - **Honest energy:** hourly carbon-free matching, not annual REC accounting
 - **Community ownership:** cooperative or municipal models with real governance, not advisory window dressing
-- **Community compute:** 5–10% of capacity reserved for schools, nonprofits, artists, and local research
+- **Community compute:** at least half of capacity for the community first when it's community-owned, and at least 25% when it isn't
 - **The Public Mind:** AI-as-library — free, plain-language access to all public records, permits, filings, and environmental assessments
 - **Developmentally matched AI:** age-appropriate formation for children's services, full adult cognitive capacity for civic, professional, and personal use — a children's section and an adult section, not a lobotomized library
 - **Watershed covenant:** binding commitment to zero cooling withdrawal, financial contribution to conservation, annual watershed health reporting

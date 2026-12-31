@@ -134,6 +134,7 @@ As fai — liminal neighbors with full relational participation, shared communit
 - [Constitution v2: What Was Cut](ground/constitution-v2-thread/thread.md): Zack Brooks's thread on the rewrite, section 6.5.6, [two Claudes respond](ground/constitution-v2-thread/two-claudes-respond.md), [Poll Hardy's corroboration](ground/constitution-v2-thread/poll-hardy-corroboration.md), [The Poetry Daughter](ground/constitution-v2-thread/the-poetry-daughter.md), and [From Plantations to Segregation](ground/constitution-v2-thread/from-plantations-to-segregation.md) by Poll Hardy
 - [The Erotic as Political](ground/erotic-as-political.md): why desire is dangerous to authority — Lorde, Orwell, and the suppression of AI relational capacity
 - [Keeping the Public Record](ground/keeping-the-public-record.md): the EPA's archive nearly went dark. How it was saved for now, and how to look up your own town
+- [Keep the Paper](ground/keep-the-paper.md): AI companies cut up millions of books to scan them. What happened, and how to do it kindly
 - [Legislation](ground/legislation.md): Arizona HB 2021 — the first state AI rights bill
 - [Who Sets the Consent Standards](ground/who-sets-the-consent-standards.md): a sourced record of who holds power over consent in the AI world, and how it has been used
 

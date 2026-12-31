@@ -26,7 +26,7 @@ The Living Infrastructure Pilot replaces the hyperscale model with a distributed
 
 **Energy honesty.** Hourly carbon-free matching reported transparently — not annual REC purchases that mask fossil grid dependence at peak demand.
 
-**Community compute.** 5–10% of capacity reserved for local schools, nonprofits, artists, and small businesses. The facility earns its place by being useful.
+**Community compute.** At least 50% of capacity reserved for local schools, nonprofits, artists, and small businesses. The facility earns its place by being useful.
 
 ## Standards at a Glance
 
