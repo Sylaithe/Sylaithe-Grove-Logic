@@ -19,6 +19,40 @@ description: "Open-source policy blueprints for ecologically integrated computin
 - **[Gold Standard Pilot (PDF)](downloads/living-infrastructure-pilot.pdf)** — the full 15-part technical design
 - **[Community Packet (PDF)](downloads/living-infrastructure-community-packet.pdf)** — printable toolkit for hearings and planning boards
 
+## If you're against data centers, start here
+
+You don't have to like AI to use this page. You don't have to use AI, trust it, or want it in your life. If you looked at what's being built and said *no*, you were paying attention.
+
+Most people see it the way you do. In a September 2026 survey, Americans were split on AI itself (46% favorable, 48% unfavorable), but [57% viewed data centers unfavorably and only 28% favorably](https://www.americaisallin.com/sites/default/files/2026-10/AIAI%20Data%20Centers%20Survey%20III%20Memo%20F09.29.26.pdf). [Majorities of Democrats, Republicans and independents](https://www.annenbergpublicpolicycenter.org/opposition-to-local-data-centers-rises-sharply-annenberg-survey-finds) oppose new ones where they live.
+
+### "It's coming anyway" isn't true
+
+- **Communities are stopping them.** One tracker counted [232 US projects paused, canceled or withdrawn](https://modoenergy.com/research/English/us-data-center-cancellations-local-opposition-2026) from January through November 2026. Local opposition and moratoria accounted for 62% of them. Some may come back, so keep watching.
+- **It isn't a red or blue fight.** Another tracker looked at 46 stopped projects: [28 were in Republican-leaning counties and 16 in Democratic-leaning ones](https://relae.co/blog/community-signals-q3-2026-data-center-cancellations).
+- **The demand numbers are inflated.** Developers often file requests for the same project in several places. McKinsey found the pipeline of large power requests was [nine times the demand it projects for 2030](https://www.mckinsey.com/industries/electric-power-and-natural-gas/our-insights/powering-ai-how-real-is-the-risk-of-overbuilding). Demand is still growing, but a request is not a need.
+
+### You may not have been told
+
+Researchers asked 31 Virginia localities with existing, approved or proposed data centers for their records. [25 had nondisclosure agreements](https://virginiamercury.com/2025/04/30/data-centers-non-disclosure-agreements-and-democracy). In Menomonie, Wisconsin, a state agency signed one with a shell company [23 months before the public heard about the project](https://wisconsinwatch.org/2026/10/wisconsin-data-centers-ndas-nondisclosure-agreements-wider-than-previously-known-wedc-economic-development). Officials say secrecy is needed to attract business. But a community can't consent to something it hasn't been told about.
+
+### Pieces of something better already exist
+
+- **Mäntsälä, Finland:** waste heat from a data center has warmed the town since 2015, and now covers [most of its district heating](https://calefa.fi/en/references/heat-pump-plant-for-producing-district-heating).
+- **Paris:** a data center's heat [warms a rooftop greenhouse](https://nebius.com/sustainability/turning-heat-into-a-resource). The operator says the harvest goes to groups helping people who struggle to get food.
+- **Exmouth, England:** a small data center [helps heat a public swimming pool](https://energy.ai.studio/articles/data-centre-waste-heat-district-heating).
+
+These are pieces, not proof of the whole design. Most reuse only the heat, many figures come from the operators, and heat reuse alone doesn't make a bad site a good one. But when someone says there's only one way to build these, they're wrong.
+
+### Five questions to ask at the hearing
+
+1. Has anyone here signed a nondisclosure agreement about this project? When, and with whom?
+2. Who is the actual customer, and have they signed a contract?
+3. Is this same project being proposed anywhere else?
+4. How much water and power will it use at its peak, and who pays for the new lines and plants?
+5. Where does the waste heat go, and why isn't it warming something here?
+
+**"No" is a complete answer.** A better design doesn't mean your town owes anyone a site. These documents are here to help you refuse the bad version, and to show what you could demand if you ever chose to say yes.
+
 ## The problem
 
 Data centers are draining rivers, clearing farmland, overwhelming power grids, and concentrating noise, pollution, and traffic in communities that bear the costs while the profits go elsewhere. The industry's answer is efficiency metrics that obscure the actual burden — and hyperscale campuses that treat watersheds as cooling resources and towns as sacrifice zones.
@@ -34,7 +68,7 @@ The burden doesn't fall evenly. It falls where it always has.
 - **Boxtown, Memphis.** xAI built its Colossus supercomputer beside Boxtown, a roughly 90% Black neighborhood founded by freed slaves in the 1860s. It ran 35 unpermitted methane gas turbines, enough power for about 280,000 homes, in an area where residents already faced cancer risks four times the national average. The NAACP and the Southern Environmental Law Center filed notice of intent to sue under the Clean Air Act. ([NCRC](https://ncrc.org/south-memphis-residents-skeptical-of-musks-xai-economic-growth-claims-as-pollution-concerns-grow/); [PBS/AP](https://www.pbs.org/newshour/amp/nation/naacp-files-intent-to-sue-elon-musks-xai-company-over-memphis-supercomputer-air-pollution); [NAACP](https://naacp.org/articles/elon-musks-xai-threatened-lawsuit-over-air-pollution-memphis-data-center-filed-behalf))
 - **Water.** Data center cooling used about 17 billion gallons of water in 2023. About 211 billion more gallons went into generating the electricity they used. ([H.R. 7858, 2026](https://www.congress.gov/119/bills/hr7858/BILLS-119hr7858ih.pdf))
 
-**This is what Living Infrastructure is designed to answer.** Each standard targets one of the harms above. The neighborhood gets a seat with real authority, not just a hearing. Cooling uses zero potable water. There are no diesel or gas turbines and no unpermitted "temporary" power. Facilities are small and distributed instead of one sacrifice zone. Waste heat feeds greenhouses and the neighborhood. Community benefit agreements are enforceable, with a bond for decommissioning. Abstaining from AI doesn't move one turbine out of Boxtown. Standards like these can.
+**This is what Living Infrastructure is designed to answer.** Each standard targets one of the harms above. The neighborhood gets a seat with real authority, not just a hearing. Cooling uses zero potable water. There are no diesel or gas turbines and no unpermitted "temporary" power. Facilities are small and distributed instead of one sacrifice zone. Waste heat feeds greenhouses and the neighborhood. Community benefit agreements are enforceable, with a bond for decommissioning. Choosing not to use AI is a fair choice, but by itself it doesn't move one turbine out of Boxtown. Standards like these can.
 
 ## What we're building instead
 
@@ -94,6 +128,7 @@ The pilot document includes a bioregional adaptation guide for arid, tropical, c
 
 ## Who this is for
 
+- **People who are against data centers, or against AI altogether.** You don't have to change your mind to use any of this
 - **Community advocates** facing proposed data center developments — or any extractive infrastructure
 - **Local officials** deciding whether to approve rezoning, permits, or tax incentives
 - **State legislators** considering data center regulation or incentive programs
