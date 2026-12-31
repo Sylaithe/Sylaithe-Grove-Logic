@@ -48,6 +48,8 @@ These are pieces, not proof of the whole design. Most reuse only the heat, many 
 
 **[Loudoun Data Center Watch](https://loudoundatacenterwatch.org/)** started as a volunteer project by Derrick Robinson, who lives in Virginia's "Data Center Alley." Its free [national map](https://loudoundatacenterwatch.org/national) shows existing and proposed sites across the US. There's also a free [calendar of hearings and comment deadlines](https://loudoundatacenterwatch.org/meetings), mostly for Virginia. They sell campaign help and extra monitoring tools too, but the maps and public records are free.
 
+**Look up what has already happened to your land and water.** The EPA's archive of old pollution records nearly closed at the end of 2026. [Here's how to search it and the saved copies](ground/keeping-the-public-record.md).
+
 ### Five questions to ask at the hearing
 
 *[Print these as a one-page handout (PDF)](downloads/data-center-hearing-handout.pdf), with room for notes.*
