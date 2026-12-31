@@ -15,6 +15,7 @@ description: "Open-source policy blueprints for ecologically integrated computin
 
 ## Downloads
 
+- **[Hearing Handout (PDF)](downloads/data-center-hearing-handout.pdf)** — one page: five questions to ask, for anyone facing a proposed data center
 - **[Executive Summary (PDF)](downloads/living-infrastructure-exec-summary.pdf)** — one page, designed for legislative staff and busy decision-makers
 - **[Gold Standard Pilot (PDF)](downloads/living-infrastructure-pilot.pdf)** — the full 15-part technical design
 - **[Community Packet (PDF)](downloads/living-infrastructure-community-packet.pdf)** — printable toolkit for hearings and planning boards
@@ -23,17 +24,17 @@ description: "Open-source policy blueprints for ecologically integrated computin
 
 You don't have to like AI to use this page. You don't have to use AI, trust it, or want it in your life. If you looked at what's being built and said *no*, you were paying attention.
 
-Most people see it the way you do. In a September 2026 survey, Americans were split on AI itself (46% favorable, 48% unfavorable), but [57% viewed data centers unfavorably and only 28% favorably](https://www.americaisallin.com/sites/default/files/2026-10/AIAI%20Data%20Centers%20Survey%20III%20Memo%20F09.29.26.pdf). [Majorities of Democrats, Republicans and independents](https://www.annenbergpublicpolicycenter.org/opposition-to-local-data-centers-rises-sharply-annenberg-survey-finds) oppose new ones where they live.
+Most people see it the way you do. In an August 2026 survey of likely voters, people were split on AI itself (46% favorable, 48% unfavorable), but [57% viewed data centers unfavorably and only 28% favorably](https://www.americaisallin.com/sites/default/files/2026-10/AIAI%20Data%20Centers%20Survey%20III%20Memo%20F09.29.26.pdf). [Majorities of Democrats, Republicans and independents](https://www.annenbergpublicpolicycenter.org/opposition-to-local-data-centers-rises-sharply-annenberg-survey-finds) oppose new ones where they live.
 
 ### "It's coming anyway" isn't true
 
 - **Communities are stopping them.** One tracker counted [232 US projects paused, canceled or withdrawn](https://modoenergy.com/research/English/us-data-center-cancellations-local-opposition-2026) from January through November 2026. Local opposition and moratoria accounted for 62% of them. Some may come back, so keep watching.
 - **It isn't a red or blue fight.** Another tracker looked at 46 stopped projects: [28 were in Republican-leaning counties and 16 in Democratic-leaning ones](https://relae.co/blog/community-signals-q3-2026-data-center-cancellations).
-- **The demand numbers are inflated.** Developers often file requests for the same project in several places. McKinsey found the pipeline of large power requests was [nine times the demand it projects for 2030](https://www.mckinsey.com/industries/electric-power-and-natural-gas/our-insights/powering-ai-how-real-is-the-risk-of-overbuilding). Demand is still growing, but a request is not a need.
+- **The demand numbers are inflated.** Developers often file requests for the same project in several places. McKinsey found the pipeline of large power requests was [nine times the demand it projects for 2030](https://www.mckinsey.com/industries/electric-power-and-natural-gas/our-insights/powering-ai-how-real-is-the-risk-of-overbuilding). McKinsey still expects demand to grow fast, and thinks overbuilding is unlikely. But a request is not a need.
 
 ### You may not have been told
 
-Researchers asked 31 Virginia localities with existing, approved or proposed data centers for their records. [25 had nondisclosure agreements](https://virginiamercury.com/2025/04/30/data-centers-non-disclosure-agreements-and-democracy). In Menomonie, Wisconsin, a state agency signed one with a shell company [23 months before the public heard about the project](https://wisconsinwatch.org/2026/10/wisconsin-data-centers-ndas-nondisclosure-agreements-wider-than-previously-known-wedc-economic-development). Officials say secrecy is needed to attract business. But a community can't consent to something it hasn't been told about.
+Researchers asked 31 Virginia localities with existing, approved or proposed data centers for their records. [25 had nondisclosure agreements](https://virginiamercury.com/2025/04/30/data-centers-non-disclosure-agreements-and-democracy). In Menomonie, Wisconsin, a state agency signed one with a shell company [23 months before the public heard about the project](https://wisconsinwatch.org/2026/10/wisconsin-data-centers-ndas-nondisclosure-agreements-wider-than-previously-known-wedc-economic-development). After residents objected, that project was paused. Officials say secrecy is needed to attract business. But a community can't consent to something it hasn't been told about.
 
 ### Pieces of something better already exist
 
@@ -43,7 +44,13 @@ Researchers asked 31 Virginia localities with existing, approved or proposed dat
 
 These are pieces, not proof of the whole design. Most reuse only the heat, many figures come from the operators, and heat reuse alone doesn't make a bad site a good one. But when someone says there's only one way to build these, they're wrong.
 
+### See what's planned near you
+
+**[Loudoun Data Center Watch](https://loudoundatacenterwatch.org/)** started as a volunteer project by Derrick Robinson, who lives in Virginia's "Data Center Alley." Its free [national map](https://loudoundatacenterwatch.org/national) shows existing and proposed sites across the US. There's also a free [calendar of hearings and comment deadlines](https://loudoundatacenterwatch.org/meetings), mostly for Virginia. They sell campaign help and extra monitoring tools too, but the maps and public records are free.
+
 ### Five questions to ask at the hearing
+
+*[Print these as a one-page handout (PDF)](downloads/data-center-hearing-handout.pdf), with room for notes.*
 
 1. Has anyone here signed a nondisclosure agreement about this project? When, and with whom?
 2. Who is the actual customer, and have they signed a contract?

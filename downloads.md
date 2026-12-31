@@ -10,6 +10,9 @@ Printable PDFs of the grove's key documents. Take them to meetings, share them w
 
 ## Policy & Infrastructure
 
+**[Facing a data center? Five questions to ask](downloads/data-center-hearing-handout.pdf)** (PDF, one page)
+A handout for public hearings, with room for notes. You don't have to like AI to use it. *Print a stack and pass them down the row.*
+
 **[Living Infrastructure Pilot: Gold Standard Design](downloads/living-infrastructure-pilot.pdf)** (PDF, 122 KB)
 The complete pilot program design for ecologically integrated computing infrastructure. Zero-withdrawal thermal architecture, closed-loop water, greenhouse integration, community ownership, enforcement mechanisms. Designed for western North Carolina; adaptable to any watershed. *Bring this to your city council.*
 
