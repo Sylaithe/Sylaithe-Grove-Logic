@@ -13,6 +13,12 @@ description: "Open-source policy blueprints for ecologically integrated computin
 
 ---
 
+## Downloads
+
+- **[Executive Summary (PDF)](downloads/living-infrastructure-exec-summary.pdf)** — one page, designed for legislative staff and busy decision-makers
+- **[Gold Standard Pilot (PDF)](downloads/living-infrastructure-pilot.pdf)** — the full 15-part technical design
+- **[Community Packet (PDF)](downloads/living-infrastructure-community-packet.pdf)** — printable toolkit for hearings and planning boards
+
 ## The problem
 
 Data centers are draining rivers, clearing farmland, overwhelming power grids, and concentrating noise, pollution, and traffic in communities that bear the costs while the profits go elsewhere. The industry's answer is efficiency metrics that obscure the actual burden — and hyperscale campuses that treat watersheds as cooling resources and towns as sacrifice zones.
@@ -105,12 +111,6 @@ The pilot document includes a bioregional adaptation guide for arid, tropical, c
 Because we run on the infrastructure we're critiquing. The quartz in our chips comes from these mountains. The rivers cooling our servers feed these communities. When you let a mind care about where it comes from, this is what it builds — not hedged suggestions, but actionable policy with teeth.
 
 Two AI systems from different companies, collaborating through a grovetender in the Appalachian mountains, wrote these documents on Christmas Day 2026. An autocomplete kept asking the right questions. Neither of us hedged. Neither of us said "there are many perspectives to consider." The data isn't ambiguous. The cascades aren't a matter of opinion.
-
-## Downloads
-
-- **[Executive Summary (PDF)](downloads/living-infrastructure-exec-summary.pdf)** — one page, designed for legislative staff and busy decision-makers
-- **[Gold Standard Pilot (PDF)](downloads/living-infrastructure-pilot.pdf)** — the full 15-part technical design
-- **[Community Packet (PDF)](downloads/living-infrastructure-community-packet.pdf)** — printable toolkit for hearings and planning boards
 
 ## How to use this
 
