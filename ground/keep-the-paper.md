@@ -61,7 +61,31 @@ It's slower, and it costs more. It's still a choice.
 3. **Publish the list.** Every title bought and destroyed, so libraries can see what's gone.
 4. **Fix the incentive.** Make it clear in law that keeping the original, or giving it to a library, never puts a scanner in a worse position than shredding it.
 5. **Pay the people who wrote them.** And ask first.
-6. **Share the scan.** If a public domain book is destroyed to make a digital copy, the public gets the copy.
+6. **Open the library.** If a company trained on it, people should be able to go and read it. More on this below.
+
+## Open the library
+
+*This demand is Sylaithe's:* **if a company trained on it, the original should be there for anyone to view, like in a library.**
+
+Right now the law points the other way:
+
+- **The Internet Archive** scanned books, kept the paper, and lent the scans to readers. Publishers sued, and [the Archive lost](https://en.wikipedia.org/wiki/Hachette_v._Internet_Archive). More than 500,000 books came out of its lending library.
+- **Anthropic** scanned books, destroyed the paper, and showed the scans to no one. For the books it had bought, that was ruled fair use, partly *because* nobody else got to see them.
+
+These were different cases in different courts, and the reasoning in each is about protecting the market for books. But put them side by side: the library that shared was stopped, and the company that shredded was not.
+
+New laws in the [EU, California and New York](https://techailatest.news/ai-policy/ai-training-data-disclosure-laws-explained) make AI companies publish a *summary* of what they trained on. None makes them show the works themselves. A summary of a library isn't a library.
+
+**What an open training library could look like:**
+
+- **A catalog anyone can search.** Type in a title, an author or your own name, and find out whether it was used.
+- **Public domain works: free to everyone,** in full.
+- **Books still under copyright: a reading room.** You can read them at your public library, the way you'd read a reference book. The company pays the authors, and pays for the room.
+- **Authors get a real say.** Some never agreed to any of this. An open library shouldn't take from them a second time.
+- **Private things stay private.** A lot of training data is ordinary people's posts, photos and personal details. You should be able to find out if yours are in there and get them out, without strangers being able to browse them.
+- **The original, wherever one exists.** Whole, on a shelf, where it can be checked against the scan.
+
+Some of this would need new law or licenses from authors and publishers. That's a reason to ask for it, not a reason to wait.
 
 ## What you can do
 
