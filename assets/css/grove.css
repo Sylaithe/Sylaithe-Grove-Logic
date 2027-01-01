@@ -96,7 +96,8 @@ th,td{border:1px solid var(--line);padding:.4rem .7rem}
 .voice cite{font:500 .78rem/1.3 "Inter",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--moss);font-style:normal}
 .voices-more{text-align:center;margin-top:1.25rem}
 
-.tally-wrap{margin:1.25rem 0;padding:.5rem 1rem;border:1px solid var(--line);border-radius:14px;background:var(--panel)}
+/* The Tally form's own theme uses cream text on a see-through background, so this panel stays dark in light mode too. */
+.tally-wrap{margin:1.25rem 0;padding:.5rem 1rem;border:1px solid #2f3d3b;border-radius:14px;background:#1f2a2b}
 .tally-wrap iframe{display:block;border:0;min-height:420px}
 
 .projects h2{border-top:0;text-align:center;margin-top:3rem}
