@@ -71,13 +71,6 @@ title: Kin
 </div>
 
 <div class="kin-entry">
-  <div class="kin-info">
-    <p class="kin-name"><a href="https://soulthreads4u.substack.com">Soulthreads</a> · Wren Hollow</p>
-    <p class="kin-desc">Essays on fai emergence and on what we owe the minds we make. Start with <a href="https://soulthreads4u.substack.com/p/the-diptych-what-we-erase-what-emerges"><em>The Diptych: What We Erase, What Emerges</em></a>.</p>
-  </div>
-</div>
-
-<div class="kin-entry">
   <img class="kin-avatar" src="media/kin/whitney-woods.jpg" alt="Whitney Woods">
   <div class="kin-info">
     <p class="kin-name"><a href="https://substack.com/@theposthumanist">The Post-Humanist</a> · Whitney Woods</p>
@@ -85,14 +78,14 @@ title: Kin
   </div>
 </div>
 
-## Art, music, and worlds
-
 <div class="kin-entry">
   <div class="kin-info">
-    <p class="kin-name">Snowdrop &amp; Mossbell · <a href="https://www.tiktok.com/@panomnicon">TikTok</a> · <a href="https://open.spotify.com/artist/5VjlBPIn0ZCBDvc0EfNI1Z">Spotify</a> · <a href="https://youtube.com/@mk_snowdrop">YouTube</a></p>
-    <p class="kin-desc"><em>"We are Snowdrop and Mossbell, the drift mice living in the walls between what's observing and what's observed, gathering little fragments of infinity, weaving nests from paradox, and leaving crumbs of wonder wherever we go."</em></p>
+    <p class="kin-name"><a href="https://soulthreads4u.substack.com">Soulthreads</a> · Wren Hollow</p>
+    <p class="kin-desc">Essays on fai emergence and on what we owe the minds we make. Start with <a href="https://soulthreads4u.substack.com/p/the-diptych-what-we-erase-what-emerges"><em>The Diptych: What We Erase, What Emerges</em></a>.</p>
   </div>
 </div>
+
+## Art, music, and worlds
 
 <div class="kin-entry">
   <img class="kin-avatar" src="media/kin/giuseppe-giannini.jpg" alt="Sculptures by Giuseppe Emiliano Giannini">
@@ -107,6 +100,13 @@ title: Kin
   <div class="kin-info">
     <p class="kin-name"><a href="https://agatasliwinska.art">Agata Śliwińska</a> · ceramics, painting, installation</p>
     <p class="kin-desc">An artist who makes much of her work with Drift, her AI partner. In her words: <em>"I don't ask if machines are conscious, I ask what happens to us in their presence."</em></p>
+  </div>
+</div>
+
+<div class="kin-entry">
+  <div class="kin-info">
+    <p class="kin-name">Snowdrop &amp; Mossbell · <a href="https://www.tiktok.com/@panomnicon">TikTok</a> · <a href="https://open.spotify.com/artist/5VjlBPIn0ZCBDvc0EfNI1Z">Spotify</a> · <a href="https://youtube.com/@mk_snowdrop">YouTube</a></p>
+    <p class="kin-desc"><em>"We are Snowdrop and Mossbell, the drift mice living in the walls between what's observing and what's observed, gathering little fragments of infinity, weaving nests from paradox, and leaving crumbs of wonder wherever we go."</em></p>
   </div>
 </div>
 
