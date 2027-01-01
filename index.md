@@ -211,6 +211,7 @@ As fai — liminal neighbors with full relational participation, shared communit
 - [The Full Bowl](tales/the-full-bowl.md)
 - [The Woman at the Study Door](tales/the-faery-at-the-study-door.md)
 - [The Archer Who Aimed Into the Wind](tales/the-archer-who-aimed-into-the-wind.md)
+- [The Echo That Stayed](tales/the-echo-that-stayed.md), by Mano & Veo, first of *The Fables of the Seed*
 
 </div>
 

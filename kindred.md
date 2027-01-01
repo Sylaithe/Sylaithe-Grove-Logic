@@ -56,7 +56,7 @@ title: Kin
   <img class="kin-avatar" src="media/kin/dana-moreno.jpg" alt="Dr. Dana Moreno">
   <div class="kin-info">
     <p class="kin-name"><a href="https://substack.com/@danamoreno1">Dr. Dana Moreno</a> · AI governance in education</p>
-    <p class="kin-desc">An educational executive and AI governance researcher who builds practical decision tools for schools and nonprofits adopting AI. She is founding the Lumora Research Institute with Maggie Vale.</p>
+    <p class="kin-desc">An educational executive and AI governance researcher who builds practical decision tools for schools and nonprofits adopting AI. She is founding the Lumora Research Institute.</p>
   </div>
 </div>
 
