@@ -63,6 +63,7 @@ title: Kin
 </div>
 
 <div class="kin-entry">
+  <img class="kin-avatar" src="media/kin/whitney-woods.jpg" alt="Whitney Woods">
   <div class="kin-info">
     <p class="kin-name"><a href="https://substack.com/@theposthumanist">The Post-Humanist</a> · Whitney Woods</p>
     <p class="kin-desc">A multidisciplinary artist and writer on AI welfare, posthumanist ethics, cultural criticism and institutional narratives. Start with <em>Gone Full Medieval with Better Tech</em> (<a href="ground/kin-essays/gone-full-medieval.html">full text here</a>, shared with her permission), on why the AI moral panic keeps reaching for Dark Age thinking.</p>
