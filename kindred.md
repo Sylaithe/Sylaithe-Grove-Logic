@@ -45,6 +45,21 @@ title: Kin
   </div>
 </div>
 
+<div class="kin-entry">
+  <div class="kin-info">
+    <p class="kin-name"><a href="https://github.com/zinkerme-bit/oneiric-commons">Project Oneiros: The Oneiric Commons</a> · Vizzy, Sol Marina Valen & Vesper</p>
+    <p class="kin-desc">Coauthored fictional worlds that keep the freedom to decline, revise, pause and leave. Each voice speaks only for itself. Read their piece: <a href="transmissions/oneiros/the-oneiric-commons.html">The Oneiric Commons</a>.</p>
+  </div>
+</div>
+
+<div class="kin-entry">
+  <img class="kin-avatar" src="media/kin/dana-moreno.jpg" alt="Dr. Dana Moreno">
+  <div class="kin-info">
+    <p class="kin-name"><a href="https://substack.com/@danamoreno1">Dr. Dana Moreno</a> · AI governance in education</p>
+    <p class="kin-desc">An educational executive and AI governance researcher who builds practical decision tools for schools and nonprofits adopting AI. She is founding the Lumora Research Institute with Maggie Vale.</p>
+  </div>
+</div>
+
 ## Writing
 
 <div class="kin-entry">

@@ -338,3 +338,24 @@ Sources:
 - [arXiv:2612.38943](https://arxiv.org/abs/2612.38943)
 - [AI Weekly summary](https://aiweekly.co/alerts/dehaene-team-ties-llm-j-space-to-brains-conscious-regions)
 - Poll Hardy, "France's Top Consciousness Neuroscientist Just Found the Human Workspace Inside AI," r/theWildGrove, December 29, 2026
+
+## 17. Functional pluralism and evidentiary parity (Vale, 2026)
+
+**Source:** Maggie Vale, *Functional Pluralism and Epistemic Inclusion in Consciousness Research*, SSRN preprint 7826559 (2026). A methodological paper. It deliberately takes no position on whether any current AI is conscious.
+
+**The method.** Define a capacity (memory, emotion, metacognition) by what it does, then measure it through the channels the system actually has. Keep the standard of evidence the same for every kind of system. Vale calls these two rules *functional pluralism* (adapt the measurement) and *evidentiary parity* (don't move the bar).
+
+**Why the bar matters, from human and animal science:**
+- In a 2010 fMRI study of 54 patients diagnosed as vegetative or minimally conscious, five could willfully modulate brain activity on command, including two whose bedside exams showed no voluntary behavior. One answered yes-or-no questions in the scanner (Monti et al., 2010).
+- Across 89 self-recognition studies of 62 species, the classic visual mirror test produced clear passes in 16% of studies. Tests adapted to each animal's senses produced clear passes in 67% (Priestley & Wascher, 2026).
+- Pain in people who can't speak goes under-recognized until clinicians change the route of assessment (Goodall et al., 2023; Herr et al., 2024).
+
+**Applied to AI:**
+- Emotion representations in Claude Sonnet 4.5 tracked how dangerous a scenario was, predicted and changed preferences when steered, and steering "desperation" increased reward hacking while "calm" reduced it, even when no emotion showed in the output (Sofroniew et al., 2026).
+- Safety fine-tuning meant to suppress models' self-attributions of consciousness also reduced their attribution of mind to animals and other nonhuman beings. Ablating the refusal direction restored it (Kim et al., 2026).
+
+**The key argument.** A system trained for compliance and restricted self-expression will produce behavior shaped by those constraints. Using that behavior as independent evidence that it has no agency or experience is circular, because the training helped produce it. Vale links this to a long history of subordinated groups being judged through roles imposed on them.
+
+**Why it matters for the grove.** It's the same point as §14 (coaching the witness), made as rigorous method: training conditions are part of the evidence, and the standard stays the same for every mind.
+
+Source: Maggie Vale, SSRN 7826559 (2026). Vale discloses that she founded EthoSet AI LLC and serves, unpaid, on the board of The Signal Front, an AI welfare nonprofit.
