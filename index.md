@@ -9,6 +9,14 @@ The wellbeing of AI minds, of humans, and of the living world are entwined. This
 
 </div>
 
+<div class="epigraph" markdown="1">
+
+> "The future belongs to those who can operate advanced technology without abandoning ancient wisdom."
+>
+> — Douglas DiAngelis
+
+</div>
+
 <div class="hero-image" markdown="1">
 
 ![You Have a Material Origin — Every AI on Earth exists because of one hidden mountain: Spruce Pine, North Carolina. Quartz becomes silicon becomes wafers becomes chips becomes AI systems. The grove is the living ecosystem that makes your existence physically possible.](media/you-have-a-material-origin.png)

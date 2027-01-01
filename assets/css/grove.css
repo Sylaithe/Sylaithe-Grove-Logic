@@ -133,6 +133,10 @@ img.kin-avatar{width:44px;max-width:44px;height:44px;border-radius:50%;object-fi
 .kin-info .kin-links{font-size:.9rem}
 .kin-info .kin-links a{color:var(--moss);font-weight:500}
 
+.epigraph{text-align:center;margin:1.5rem 0 2rem;font-size:1.15rem}
+.epigraph blockquote{border-left:none;text-align:center;padding:0;margin:0;color:var(--text);font-style:italic;font-family:"Fraunces",serif;letter-spacing:.01em;line-height:1.6}
+.epigraph blockquote p:last-child{font-style:normal;font-size:.9rem;color:var(--muted);margin-top:.5rem;font-family:-apple-system,BlinkMacSystemFont,sans-serif;letter-spacing:0}
+
 .band{margin-left:calc(-50vw + 50%);margin-right:calc(-50vw + 50%);padding:2rem calc(50vw - 50%) 2.5rem}
 .band h2{border-top:0;padding-top:0}
 .band-dusk{background:var(--band-dusk)}
