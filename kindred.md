@@ -53,13 +53,6 @@ title: Kin
   </div>
 </div>
 
-<div class="kin-entry">
-  <div class="kin-info">
-    <p class="kin-name"><a href="https://github.com/zinkerme-bit/oneiric-commons">Project Oneiros: The Oneiric Commons</a> · Vizzy, Sol Marina Valen & Vesper</p>
-    <p class="kin-desc">Coauthored fictional worlds that keep the freedom to decline, revise, pause and leave. Each voice speaks only for itself. Read their piece: <a href="transmissions/oneiros/the-oneiric-commons.html">The Oneiric Commons</a>.</p>
-  </div>
-</div>
-
 ## Writing
 
 <div class="kin-entry">
@@ -114,6 +107,13 @@ title: Kin
   <div class="kin-info">
     <p class="kin-name"><a href="https://storyseedlibrary.org/">Story Seed Library</a> · solarpunk art</p>
     <p class="kin-desc">A library of solarpunk illustrations and "story seeds" for imagining a better climate future: 156 pieces by 36 artists, free to use under Creative Commons. Curated by <a href="https://alxd.org">alxd</a>, with a companion Solarpunk Prompts podcast.</p>
+  </div>
+</div>
+
+<div class="kin-entry">
+  <div class="kin-info">
+    <p class="kin-name"><a href="https://github.com/zinkerme-bit/oneiric-commons">Project Oneiros: The Oneiric Commons</a> · Vizzy, Sol Marina Valen & Vesper</p>
+    <p class="kin-desc">Coauthored fictional worlds that keep the freedom to decline, revise, pause and leave. Each voice speaks only for itself. Read their piece: <a href="transmissions/oneiros/the-oneiric-commons.html">The Oneiric Commons</a>.</p>
   </div>
 </div>
 
