@@ -41,6 +41,8 @@ This is a living resource list. If you know something that belongs here, [bring 
 
 *When the systems fail, communities that already know each other survive. Build the network before you need it.*
 
+**Need help yourself?** Start with [Finding Help](finding-help.md).
+
 - **[BeLoved Asheville](https://belovedasheville.com)** — Asheville, NC mutual aid nonprofit that became the model for community-coordinated disaster response after Hurricane Helene. All-volunteer, BIPOC-centered, coordinated food, water, shelter, housing villages, and construction across western North Carolina. They then went to Texas to return the aid Texans had given them. [ABC11 coverage](https://abc11.com/post/beloved-asheville-continues-provide-year-hurricane-helene/17880556/) · [Truthout: "After Helene, Mutual Aid Becomes a Lifeline"](https://truthout.org/articles/after-helene-mutual-aid-becomes-a-lifeline-in-north-carolina/) · [Rolling Stone / Burners Without Borders](https://burnerswithoutborders.org/press/rolling-stone-helene-article/)
 - **[Dispatches from Asheville: "The Utopia We Dream of Becomes Most Visible in the Dark"](https://znetwork.org/znetarticle/dispatches-from-asheville-the-utopia-we-dream-of-becomes-most-visible-in-the-dark)** — firsthand account of mutual aid self-organizing after Helene
 - **[EcoWatch: community aid groups and neighbors after Helene](https://www.ecowatch.com/hurricane-helene-north-carolina-community-aid-groups-neighbors-volunteers.html)** — overview of the grassroots groups that stepped in
@@ -386,6 +388,7 @@ Your yard is habitat whether you manage it or not. The question is whether it's 
 **Find local food near you:**
 
 - **[LocalHarvest](https://www.localharvest.org)** — the grassroots directory: over 40,000 family farms, farmers' markets, CSAs, and local food sources searchable by zip code
+- **[Localize](https://localizefood.com/)** — an app for finding US farms, ranches, and farmers' market vendors that sell direct. It says it takes no cut from farmers. It's run by a private company, and the map and ordering need a paid membership after a 7-day free trial, so try LocalHarvest first if money's tight
 - **[USDA Local Food Directory](https://www.ams.usda.gov/local-food-directories/csas)** — the federal CSA directory, plus food hub and farmers' market directories. Free to list your farm or co-op
 - **[Falling Fruit](https://fallingfruit.org)** — open-source map of publicly accessible food: fruit trees, nut trees, berry bushes, community gardens, dumpsters. Crowdsourced and global
 

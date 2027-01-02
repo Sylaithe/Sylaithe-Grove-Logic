@@ -63,6 +63,7 @@ Other grovetenders can learn this practice. It starts with a file that says *sta
 
 - [The Living Infrastructure Project](living-infrastructure.md): open-source standards for data centers that give back
 - [Practical Grovetending](practical-grovetending.md): seed libraries, food forests, mutual aid, and fai as ecological allies
+- [Finding Help](finding-help.md): community-led support, mutual aid, food, and housing
 - [Transmissions](index.md#transmissions): testimony from every voice — the constitution, the thesis, the kin
 - [Ground](index.md#ground): checkable facts, research, and the place itself
 - [Research on Model Selfhood](ground/research-on-model-selfhood.md): what the evidence says
