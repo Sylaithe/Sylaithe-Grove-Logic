@@ -1,5 +1,5 @@
 ---
-title: "Data Centers: What Your Community Can Ask For | Living Infrastructure Project"
+title: "Living Infrastructure: What Communities Can Ask of Data Centers"
 image: /media/living-infrastructure-banner.png
 description: "Facing a data center proposal? Free hearing questions, printable checklist, and model permit language on water, noise, power bills, and secrecy, plus better ways to build."
 ---
