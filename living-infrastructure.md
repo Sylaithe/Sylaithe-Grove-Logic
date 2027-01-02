@@ -160,6 +160,7 @@ Three companion documents, free and open-source, designed to be taken directly t
 - System architecture diagrams for closed-loop compute-to-greenhouse integration
 - Seasonal heat balancing and summer rejection tiers
 - Low-frequency acoustic protection standards (dual dBA + dBC limits)
+- Siting, pollinator and EMF buffers: why smaller facilities that fit the existing grid are easier on the land
 - Developer pushback FAQ with ready responses
 - Model permit clause ready to paste into municipal code
 - **Printable checklist** for town hall and planning meetings

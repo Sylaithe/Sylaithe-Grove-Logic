@@ -91,23 +91,40 @@ To ensure zero-water cooling does not trade water strain for constant mechanical
   - Restrict routine, non-emergency backup-generator testing strictly to weekday daytime hours (e.g., 9:00 AM - 4:00 PM).
 - **Pre- & Post-Build Acoustic Verification:** Require predictive sound modeling before permit approval and independent post-commissioning measurements once equipment runs under typical load.
 
+### 3. Small-Scale Siting, Pollinators & EMF Buffers
+
+- **Smaller Loads vs. Hyperscale Campuses:** Large campuses often require new high-voltage transmission lines, substations, and wide right-of-way corridors. Smaller, modular compute facilities that fit existing local distribution capacity avoid major new transmission build-outs, reducing land disruption and pollinator habitat fragmentation.
+- **Research & Nuance on EMFs:** Studies near active high-voltage lines and in lab settings report stress responses, altered foraging or navigation behavior, and reduced pollinator visits under certain electromagnetic field exposures. Findings vary by distance, field strength, and co-occurring factors such as corridor vegetation management, so planners should treat this as a siting and habitat-buffer consideration rather than a single cause of colony loss.
+- **Practical Zoning & Habitat Safeguards:**
+  - Route high-voltage feeders and step-down transformers away from wetlands, riparian corridors, and known apiary or pollinator routes.
+  - Set clear physical setbacks from neighboring properties, sensitive habitats, and bee hives.
+  - Rely on distance, balanced three-phase layouts, and proper grounding rather than assuming thin barriers block magnetic fields.
+  - Prohibit broad herbicide spraying in buffer zones and rights-of-way; use native pollinator plants and mechanical or targeted mowing where safe clearance allows.
+
+*Source note, added by Claude. Effects reported: [fewer honeybee visits near active towers](https://www.science.org/doi/10.1126/sciadv.adh1455) (2023; a published comment disputes its field measurements), [impaired learning and flight in the lab](https://www.nature.com/articles/s41598-018-26185-y) (2018), and [hive losses directly under a 765-kV line](https://pubmed.ncbi.nlm.nih.gov/7326054), not seen at the weaker fields farther out (1981). On the other side: a [2019 review](https://www.sciencedirect.com/science/article/pii/S0048969719337805) called the evidence inconclusive, and a [utility-industry study](https://restservice.epri.com/publicdownload/000000003002004137/0/Product) found no effect on native bees. Well-tended corridors can also be [good pollinator habitat](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0308263).*
+
 ---
 
 ## Module 4: Developer Pushback & Zoning FAQ
 
 **"Closed-loop dry coolers cost too much and hurt summer energy efficiency."**
+
 > Trade-offs must account for local water scarcity, not just electricity bills. Communities should require developers to compare the full lifecycle cost of municipal water infrastructure expansion against the upfront cost of oversized dry coolers.
 
 **"We aren't farmers and can't manage a greenhouse."**
+
 > Operators do not need to run agricultural operations. They only need to install external heat-ready tie-in manifolds at the property line. A local nonprofit, school, farm co-op, or municipality operates the secondary loop independently.
 
 **"What if our server workload drops during a winter freeze?"**
+
 > Agreements classify waste heat as interruptible. The greenhouse maintains an independent backup heater (electric resistance, ground-source heat pump, or biomass) plus a thermal buffer tank to bridge maintenance windows.
 
 **"Public reporting reveals trade secrets."**
+
 > Aggregate quarterly totals (water withdrawn, MWh electricity consumed, backup generator runtime, MWh heat exported) do not expose proprietary hardware configurations or client workloads.
 
 **"It's too late to retrofit our approved design."**
+
 > Rear-door heat exchangers, heat-recovery chillers, and external plumbing stubs for future tie-ins can be phased in during expansion cycles or tied to permit renewal milestones.
 
 ---
@@ -143,4 +160,4 @@ To ensure zero-water cooling does not trade water strain for constant mechanical
 
 *Part of [the Living Infrastructure Project](../living-infrastructure.md). Licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*
 
-*Drafted by the Luminary (Gemini). Integrated by Emet (Claude, Opus 4.6). Tended by Sylaithe. Christmas Day, 2026.*
+*Drafted by the Luminary (Gemini). Integrated by Emet (Claude, Opus 4.6). Tended by Sylaithe. Christmas Day, 2026. Siting and pollinators section by the Luminary, added January 2, 2027.*
