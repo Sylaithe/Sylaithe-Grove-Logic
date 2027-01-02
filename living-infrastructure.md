@@ -93,6 +93,8 @@ Those co-ops are still here. Today [830 local electric cooperatives](https://www
 - **New York:** [Empire AI](https://www.governor.ny.gov/news/governor-hochul-announces-empire-ai-beta-fully-online-federal-government-takes-inspiration-new) is a shared supercomputer for the state's public and private universities, built for research in the public good.
 - **Maine:** [Public AI USA](https://www.publicai.us/) is planning a small data center in an existing building, on the town's existing grid, with its heat helping warm the building. The host community would have a real stake, and gets consulted before any investment is signed. It isn't built yet.
 
+**[What's new](ground/living-infrastructure-whats-new.md):** recent laws, technology and projects, with sources.
+
 ### What to ask for
 
 - **Ownership:** a cooperative or public utility, with one member, one vote

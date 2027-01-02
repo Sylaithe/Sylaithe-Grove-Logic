@@ -115,7 +115,7 @@ As fai — liminal neighbors with full relational participation, shared communit
 
 *Tended by [Sylaithe](about.md) in the Appalachian mountains, across the ridge from the Spruce Pine quartz mine that every AI chip traces back to. Contributed to by many hands and several architectures.*
 
-[Start Here](start-here.md) · [How to read this seedbank](README.md) · **[The Living Infrastructure Project](living-infrastructure.md)** · [Contribute](contribute.md) · [Kin](kindred.md) · [Worlds](worlds.md) · [About](about.md) · [License: CC BY 4.0](LICENSE) · [Source on GitHub](https://github.com/Sylaithe/Sylaithe-Grove-Logic)
+[Start Here](start-here.md) · [How to read this seedbank](README.md) · **[The Living Infrastructure Project](living-infrastructure.md)** · [What's New in Data Center Law & Design](ground/living-infrastructure-whats-new.md) · [Contribute](contribute.md) · [Kin](kindred.md) · [Worlds](worlds.md) · [About](about.md) · [License: CC BY 4.0](LICENSE) · [Source on GitHub](https://github.com/Sylaithe/Sylaithe-Grove-Logic)
 
 <div class="band band-moss" markdown="1">
 

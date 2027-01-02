@@ -155,10 +155,11 @@ To ensure zero-water cooling does not trade water strain for constant mechanical
 
 - **Secrecy & Who Gets Asked:** No nondisclosure agreements between local government and a developer. The application names the owner, the parent company, and the end user if known. Tribal nations with ties to the land and water are contacted before approval, early enough to change the plan, and sensitive sites they identify stay confidential.
 - **Forever Chemicals (PFAS):** "Closed-loop" describes the water, not the fluid. Two-phase cooling fluids and many common refrigerants are [PFAS or break down into persistent ones](https://link.springer.com/article/10.1186/s44147-025-00833-3). Require a full list of coolants, refrigerants, and additives, PFAS-free choices, leak detection, and a disposal plan.
-- **Power & Electric Bills:** No on-site gas or diesel as everyday power, including "temporary" turbines. Backup generators run only for outages and limited testing. The developer pays for grid upgrades built to serve it. (Electric rates are usually set by a state commission or a co-op board, so raise this there too.)
+- **Power & Electric Bills:** No on-site gas or diesel as everyday power, including "temporary" turbines. Backup generators run only for outages and limited testing. The developer pays for grid upgrades built to serve it. [Federal law](https://www.bakerlaw.com/insights/baaja-is-law-new-rules-for-federal-permits-the-power-grid-and-data-centers) now bars utilities from charging other customers the added cost of serving data centers connected on or after December 3, 2026. Ask the utility or co-op how it will comply.
 - **Battery & Fire Safety:** Batteries are cleaner than diesel but need their own plan. Require compliance with [NFPA 855](https://files.dep.state.pa.us/PublicParticipation/Citizens%20Advisory%20Council/CACPortalFiles/Meetings/2026_05/2026%20Data%20Center%20Ordinance%20Guide.pdf), the battery storage fire standard, and an emergency plan reviewed by the local fire department, with the developer paying for any special training or equipment, especially for volunteer departments.
 - **Growing Later:** The application shows the full build-out, not just the first building. Any increase in power, water, generators, or footprint beyond what was approved needs a new public hearing.
 - **Walking Away:** A closure plan and a bond or other financial guarantee, in place before construction and updated regularly, cover equipment removal, hazardous materials, and restoring the land. The duty passes to any new owner.
+- **Two Promises to Pin Down:** Ask for a signed heat buyer, not just a heat-ready pipe. Ask how many hours a year dry cooling alone won't be enough, and what takes over on those days.
 
 ### Companion Permit Clause (Use With the Clause in Module 5)
 
@@ -182,6 +183,7 @@ To ensure zero-water cooling does not trade water strain for constant mechanical
 - [ ] **No Secrecy:** No NDAs; owner, parent company, and known end users named; Tribal nations contacted before approval.
 - [ ] **Chemicals:** All coolants and refrigerants listed; PFAS-free.
 - [ ] **Power & Bills:** No on-site gas or diesel as everyday power; developer pays for its grid upgrades.
+- [ ] **Heat & Hot Days:** Signed heat buyer; written plan for days too hot for dry cooling.
 - [ ] **Battery & Fire Plan:** NFPA 855 compliance; plan reviewed by the local fire department.
 - [ ] **Growth:** Full build-out disclosed; any expansion needs a new public hearing.
 - [ ] **Closure:** Cleanup bond in place before construction.
