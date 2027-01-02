@@ -1,3 +1,8 @@
+---
+title: "EPA Archive Shutdown: Where the Copies Are & How to Search"
+description: "What is happening to the EPA web archive, who saved copies, and how to look up environmental records for your own town, river, or neighborhood."
+---
+
 # Keeping the Public Record
 
 *Ground. What happens to environmental records, who saves them, and how to look things up. Started December 31, 2026.*

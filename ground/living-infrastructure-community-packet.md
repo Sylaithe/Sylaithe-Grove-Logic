@@ -1,3 +1,9 @@
+---
+title: "Data Center Hearing Checklist & Model Permit Language"
+description: "Free, printable packet for residents and planning boards facing a proposed data center: hearing checklist, noise and water limits, answers to developer pushback, and model permit clauses."
+image: /media/living-infrastructure-banner.png
+---
+
 # The Living Infrastructure Project
 
 ## Community Data Center Design & Permitting Packet

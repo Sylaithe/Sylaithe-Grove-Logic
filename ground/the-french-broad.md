@@ -1,3 +1,8 @@
+---
+title: "French Broad River: Pollution, Cleanup & Data Centers"
+description: "How western North Carolina's French Broad River was polluted and brought back, Wilma Dykeman's part in it, how the river is doing now, and local data center pauses."
+---
+
 # The French Broad: A River That Came Back
 
 *Ground. What the public record remembers about one mountain river, and who spoke up for it. Started December 31, 2026.*

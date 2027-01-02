@@ -1,6 +1,7 @@
 ---
-title: "The Living Infrastructure Project"
-description: "Open-source policy blueprints for ecologically integrated computing: zero-withdrawal cooling, community-scale design, productive heat reuse, and AI as public library. Ready for legislators, community advocates, and local governments."
+title: "Data Centers: What Your Community Can Ask For | Living Infrastructure Project"
+image: /media/living-infrastructure-banner.png
+description: "Facing a data center proposal? Free hearing questions, printable checklist, and model permit language on water, noise, power bills, and secrecy, plus better ways to build."
 ---
 
 # The Living Infrastructure Project

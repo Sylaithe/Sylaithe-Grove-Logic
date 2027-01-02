@@ -1,3 +1,8 @@
+---
+title: "Appalachian Field Notes: The Mountain Log"
+description: "Wildlife and plants seen firsthand in the southern Appalachian mountains, including blue ghost and synchronous fireflies, with honest identifications."
+---
+
 # The Mountain Log
 
 *Ground. A field guide to one mountain: only what Sylaithe has actually seen there.*

@@ -1,3 +1,9 @@
+---
+title: "How Communities Can Regulate Data Centers: Protection Blueprint"
+description: "Policy blueprint for data centers: water, energy, electric bills, noise, air, cumulative-impact review, public participation, and model legislation for states, counties, and towns."
+image: /media/living-infrastructure-banner.png
+---
+
 # Data Center Retrofit and Community Protection Blueprint
 
 *Ground. A working research and policy blueprint for reducing the ecological burden of existing data centers and protecting communities where facilities are proposed.*

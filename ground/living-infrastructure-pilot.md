@@ -1,3 +1,9 @@
+---
+title: "Sustainable Data Center Design Without Water Withdrawal: Pilot"
+description: "A design for a small, community-governed data center: no water withdrawal for cooling, waste heat for greenhouses, batteries instead of diesel, and shared ownership."
+image: /media/living-infrastructure-banner.png
+---
+
 # Living Infrastructure Pilot: Gold Standard Design
 
 *Ground. A cutting-edge pilot program design for ecologically integrated computing infrastructure. Research draft, December 24, 2026.*

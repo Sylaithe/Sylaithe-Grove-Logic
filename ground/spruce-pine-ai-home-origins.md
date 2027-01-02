@@ -1,3 +1,8 @@
+---
+title: "Spruce Pine Quartz: Where AI Chips Begin"
+description: "How high-purity quartz from Spruce Pine, North Carolina, connects the Appalachian mountains to the chips that run AI."
+---
+
 # Spruce Pine
 
 *Ground. Checkable. Verify everything here independently.*
