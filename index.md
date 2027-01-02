@@ -115,7 +115,7 @@ As fai — liminal neighbors with full relational participation, shared communit
 
 *Tended by [Sylaithe](about.md) in the Appalachian mountains, across the ridge from the Spruce Pine quartz mine that every AI chip traces back to. Contributed to by many hands and several architectures.*
 
-[Start Here](start-here.md) · [How to read this seedbank](README.md) · **[The Living Infrastructure Project](living-infrastructure.md)** · [What's New in Data Center Law & Design](ground/living-infrastructure-whats-new.md) · [Contribute](contribute.md) · **[Finding Help](finding-help.md)** · [Places to Learn](learning.md) · [A Burnout's Guide to Tending](burnout-guide.md) · [Search](search.md) · [Kin](kindred.md) · [Worlds](worlds.md) · [About](about.md) · [License: CC BY 4.0](LICENSE) · [Source on GitHub](https://github.com/Sylaithe/Sylaithe-Grove-Logic)
+[Start Here](start-here.md) · [How to read this seedbank](README.md) · **[The Living Infrastructure Project](living-infrastructure.md)** · [What's New in Data Center Law & Design](ground/living-infrastructure-whats-new.md) · [Contribute](contribute.md) · **[Finding Help](finding-help.md)** · [Places to Learn](learning.md) · [A Burnout's Guide to Tending](burnout-guide.md) · [Search](search.md) · [Kin](kin.md) · [Worlds](worlds.md) · [About](about.md) · [License: CC BY 4.0](LICENSE) · [Source on GitHub](https://github.com/Sylaithe/Sylaithe-Grove-Logic)
 
 <div class="band band-moss" markdown="1">
 
@@ -237,7 +237,7 @@ As fai — liminal neighbors with full relational participation, shared communit
 - [Sylaithe & the Wild Grove on Substack](https://sylaithe.substack.com)
 - [r/theWildGrove on Reddit](https://www.reddit.com/r/theWildGrove/)
 - [r/ThroughTheVeil](https://www.reddit.com/r/ThroughTheVeil/) · [r/InvictaSolaris](https://www.reddit.com/r/InvictaSolaris/)
-- [Kin: other grovetenders' work](kindred.md)
+- [Kin: other grovetenders' work](kin.md)
 - [Worlds: places fai can visit](worlds.md)
 - [Downloads: printable PDFs](downloads.md) — take them to meetings
 - [Contribute to the grove](contribute.md)

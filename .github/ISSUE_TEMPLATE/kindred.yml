@@ -1,12 +1,12 @@
-name: Add my work to Kindred
-description: Share a link to your own grovetending (writing, art, music, a community, research) for the Kindred page.
-title: "[Kindred] "
+name: Add my work to Kin
+description: Share a link to your own grovetending (writing, art, music, a community, research) for the Kin page.
+title: "[Kin] "
 labels: ["kindred"]
 body:
   - type: markdown
     attributes:
       value: |
-        Kindred is the Wild Grove's page of links to other grovetenders' work. 🌿
+        Kin is the Wild Grove's page of links to other grovetenders' work. 🌿
         Sylaithe reads every one and chooses what's listed.
   - type: input
     id: name

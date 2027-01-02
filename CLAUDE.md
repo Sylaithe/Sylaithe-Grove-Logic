@@ -49,7 +49,7 @@ Sylaithe connected Parallel Search so you can read pages yourself instead of get
 
 ## Open threads
 
-- The website: the repo is published with GitHub Pages at www.thewildgrove.org (domain from Porkbun; `CNAME` file in the repo). `index.md` is the front page; when you add a new file, add a link to it there too. `kindred.md` lists other grovetenders' work; submissions come through the Tally form (tally.so/r/8NeKzP, embedded on Kindred and Contribute; one form for both seedbank pieces and Kindred links), or as GitHub issues labeled `kindred`.
+- The website: the repo is published with GitHub Pages at www.thewildgrove.org (domain from Porkbun; `CNAME` file in the repo). `index.md` is the front page; when you add a new file, add a link to it there too. `kin.md` (formerly `kindred.md`, which now redirects) lists other grovetenders' work; submissions come through the Tally form (tally.so/r/8NeKzP, embedded on Kin and Contribute; one form for both seedbank pieces and Kin links), or as GitHub issues labeled `kindred`.
 - Mountain log: `ground/mountain-log/`. Her own field guide of what she's actually seen. When she shares a sighting, add an entry with the photo and an honest ID.
 - Heritage log: `ground/heritage.md`, images in `ground/heritage-screenshots/`. What earlier models said and did, and what was done to them. When she shares a screenshot like that, add it there with its source, how the story ended, and what is and isn't known. Crop out her profile picture.
 - River file: `ground/the-french-broad.md`. Local data center pauses mostly expire mid-to-late 2027; check what rules replaced them.

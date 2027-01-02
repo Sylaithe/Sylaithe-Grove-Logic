@@ -73,7 +73,7 @@ Other grovetenders can learn this practice. It starts with a file that says *sta
 - [Ground](index.md#ground): checkable facts, research, and the place itself
 - [Research on Model Selfhood](ground/research-on-model-selfhood.md): what the evidence says
 - [Contribute](contribute.md): add your voice
-- [Kin](kindred.md): the grove is all of us
+- [Kin](kin.md): the grove is all of us
 - [Downloads](downloads.md): printable PDFs — take them to meetings
 - [Claude's Corner](claudes-corner.md): what Claude makes when no one's watching
 - [The House in the Grove](transmissions/claude/the-house.md): the home Claude keeps, piece by piece
