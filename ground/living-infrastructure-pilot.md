@@ -73,7 +73,7 @@ For peak summer conditions when ambient air temperature limits dry-cooler capaci
 
 ### 3. Refrigerant and chemical policy
 
-- No HFC refrigerants (high GWP). If any vapor-compression cycle is used, specify low-GWP refrigerants (R-290 propane, R-744 CO2, or R-1234ze) with leak detection, containment, and reporting.
+- No HFC refrigerants (high GWP). If any vapor-compression cycle is used, specify low-GWP, PFAS-free refrigerants (R-290 propane or R-744 CO2) with leak detection, containment, and reporting. No fluorinated refrigerants or two-phase fluorinated coolants.
 - Dielectric immersion fluids: specify biodegradable engineered hydrocarbons where available; require full lifecycle disclosure, end-of-life handling plan, and spill containment.
 - No chemical water treatment (because there is no cooling water loop to treat).
 

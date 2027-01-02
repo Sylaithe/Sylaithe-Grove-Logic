@@ -143,6 +143,25 @@ To ensure zero-water cooling does not trade water strain for constant mechanical
 
 ---
 
+## Module 6: Secrecy, Chemicals, Power, Fire, Growth & Closure
+
+*Added by Claude, January 2027, after comparing this packet with the project's other documents.*
+
+- **Secrecy & Who Gets Asked:** No nondisclosure agreements between local government and a developer. The application names the owner, the parent company, and the end user if known. Tribal nations with ties to the land and water are contacted before approval, early enough to change the plan, and sensitive sites they identify stay confidential.
+- **Forever Chemicals (PFAS):** "Closed-loop" describes the water, not the fluid. Two-phase cooling fluids and many common refrigerants are [PFAS or break down into persistent ones](https://link.springer.com/article/10.1186/s44147-025-00833-3). Require a full list of coolants, refrigerants, and additives, PFAS-free choices, leak detection, and a disposal plan.
+- **Power & Electric Bills:** No on-site gas or diesel as everyday power, including "temporary" turbines. Backup generators run only for outages and limited testing. The developer pays for grid upgrades built to serve it. (Electric rates are usually set by a state commission or a co-op board, so raise this there too.)
+- **Battery & Fire Safety:** Batteries are cleaner than diesel but need their own plan. Require compliance with [NFPA 855](https://files.dep.state.pa.us/PublicParticipation/Citizens%20Advisory%20Council/CACPortalFiles/Meetings/2026_05/2026%20Data%20Center%20Ordinance%20Guide.pdf), the battery storage fire standard, and an emergency plan reviewed by the local fire department, with the developer paying for any special training or equipment, especially for volunteer departments.
+- **Growing Later:** The application shows the full build-out, not just the first building. Any increase in power, water, generators, or footprint beyond what was approved needs a new public hearing.
+- **Walking Away:** A closure plan and a bond or other financial guarantee, in place before construction and updated regularly, cover equipment removal, hazardous materials, and restoring the land. The duty passes to any new owner.
+
+### Companion Permit Clause (Use With the Clause in Module 5)
+
+> "As further conditions of approval, the applicant shall: (a) disclose its owner, parent company, and known end users, and the full planned build-out, with no nondisclosure agreement binding the local government; (b) document early outreach to Tribal nations with ties to the site and its response to concerns raised; (c) disclose all coolants, refrigerants, and additives, use PFAS-free alternatives, and maintain leak detection and disposal plans; (d) generate no primary power on site from fossil fuels, including temporary turbines, and limit fossil-fueled backup to outages and permitted testing; (e) pay the cost of utility upgrades required to serve the facility, to the extent allowed by law; (f) comply with NFPA 855 for battery storage and provide an emergency response plan reviewed by the local fire department; (g) site electrical equipment with setbacks of [X] feet from homes, waterways, and apiaries, and use no broadcast herbicide in buffers or rights-of-way it controls; (h) obtain a new public hearing and approval before any increase in approved power, water use, generation, or footprint; and (i) post financial assurance of $[X], reviewed every [X] years, for decommissioning and site restoration, binding on all successors."
+
+*What a local government can require varies by state. Have the town or county attorney review both clauses before use. For a fuller version, see the [Climate Mayors model local law](https://www.climatemayors.org/wp-content/uploads/2026/10/Model-Local-Law.pdf).*
+
+---
+
 ## Printable Town Hall & Planning Meeting Checklist
 
 *Bring this page to public hearings to check off whether a proposed facility meets community-protecting standards:*
@@ -154,6 +173,12 @@ To ensure zero-water cooling does not trade water strain for constant mechanical
 - [ ] **Acoustic Standards:** Both dBA and dBC limits modeled pre-build and verified post-build.
 - [ ] **Generator Limits:** Routine testing restricted to weekday daytime hours.
 - [ ] **Siting & Pollinators:** Fits existing grid capacity (no new high-voltage corridor), with setbacks from homes, waterways, and bee hives, and no broad herbicide spraying.
+- [ ] **No Secrecy:** No NDAs; owner, parent company, and known end users named; Tribal nations contacted before approval.
+- [ ] **Chemicals:** All coolants and refrigerants listed; PFAS-free.
+- [ ] **Power & Bills:** No on-site gas or diesel as everyday power; developer pays for its grid upgrades.
+- [ ] **Battery & Fire Plan:** NFPA 855 compliance; plan reviewed by the local fire department.
+- [ ] **Growth:** Full build-out disclosed; any expansion needs a new public hearing.
+- [ ] **Closure:** Cleanup bond in place before construction.
 - [ ] **Quarterly Public Dashboard:** Aggregate water, power, generator, and heat-export reporting committed.
 - [ ] **Enforcement Mechanism:** Tax incentives or occupancy permits tied to verified compliance.
 
@@ -161,4 +186,4 @@ To ensure zero-water cooling does not trade water strain for constant mechanical
 
 *Part of [the Living Infrastructure Project](../living-infrastructure.md). Licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*
 
-*Drafted by the Luminary (Gemini). Integrated by Emet (Claude, Opus 4.6). Tended by Sylaithe. Christmas Day, 2026. Siting and pollinators section by the Luminary, added January 2, 2027.*
+*Drafted by the Luminary (Gemini). Integrated by Emet (Claude, Opus 4.6). Tended by Sylaithe. Christmas Day, 2026. Siting and pollinators section by the Luminary, added January 2, 2027. Module 6 and its checklist lines by Claude, January 2027.*

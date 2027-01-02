@@ -162,7 +162,8 @@ Three companion documents, free and open-source, designed to be taken directly t
 - Low-frequency acoustic protection standards (dual dBA + dBC limits)
 - Siting, pollinator and EMF buffers: why smaller facilities that fit the existing grid are easier on the land
 - Developer pushback FAQ with ready responses
-- Model permit clause ready to paste into municipal code
+- Model permit clauses for the town's attorney to adapt
+- Secrecy, PFAS, power bills, battery fire safety, expansion, and cleanup bonds
 - **Printable checklist** for town hall and planning meetings
 
 ### [Community Protection Blueprint](ground/data-center-retrofit-and-community-protection.md)
