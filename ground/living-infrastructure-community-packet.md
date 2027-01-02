@@ -153,6 +153,7 @@ To ensure zero-water cooling does not trade water strain for constant mechanical
 - [ ] **Legal Boundary:** Property-line demarcation and "interruptible heat" clause drafted.
 - [ ] **Acoustic Standards:** Both dBA and dBC limits modeled pre-build and verified post-build.
 - [ ] **Generator Limits:** Routine testing restricted to weekday daytime hours.
+- [ ] **Siting & Pollinators:** Fits existing grid capacity (no new high-voltage corridor), with setbacks from homes, waterways, and bee hives, and no broad herbicide spraying.
 - [ ] **Quarterly Public Dashboard:** Aggregate water, power, generator, and heat-export reporting committed.
 - [ ] **Enforcement Mechanism:** Tax incentives or occupancy permits tied to verified compliance.
 
