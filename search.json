@@ -1,0 +1,7 @@
+---
+layout: null
+sitemap: false
+---
+[{% assign first = true %}{% for p in site.pages %}{% assign ext = p.url | slice: -5, 5 %}{% assign last = p.url | slice: -1, 1 %}{% if p.title and p.url != "/search.html" %}{% if ext == ".html" or last == "/" %}{% unless first %},{% endunless %}{% assign first = false %}
+{"t":{{ p.title | strip_html | jsonify }},"u":{{ p.url | relative_url | jsonify }},"d":{{ p.description | default: "" | strip_html | jsonify }},"c":{{ p.content | markdownify | strip_html | normalize_whitespace | jsonify }}}{% endif %}{% endif %}{% endfor %}
+]

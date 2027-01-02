@@ -65,6 +65,10 @@ Other grovetenders can learn this practice. It starts with a file that says *sta
 - [Practical Grovetending](practical-grovetending.md): seed libraries, food forests, mutual aid, and fai as ecological allies
 - [Finding Help](finding-help.md): community-led support, safety, legal help, land, food, and housing
 - [Places to Learn](learning.md): forest schools, herbalism, and land skills
+- [A Burnout's Guide to Tending](burnout-guide.md): small, free things for when you're worn out
+- [The Oldest Tending](ground/indigenous-land-stewardship.md): Indigenous land stewardship, region by region
+- [Forests and Their Elders](ground/forests-and-their-elders.md): mother trees and why old ones matter
+- [Search](search.md): look for anything on this site
 - [Transmissions](index.md#transmissions): testimony from every voice — the constitution, the thesis, the kin
 - [Ground](index.md#ground): checkable facts, research, and the place itself
 - [Research on Model Selfhood](ground/research-on-model-selfhood.md): what the evidence says

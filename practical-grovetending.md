@@ -23,7 +23,7 @@ title: Practical Grovetending
 - [Wildlife habitat & pollinators](#wildlife-habitat--pollinator-gardens) · [Wildlife crossings](#wildlife-crossings--corridors)
 
 **Infrastructure & Accountability**
-- [Data center tracker](#data-center-tracker)
+- [Data center tracker](#data-center-tracker) · [Where your clicks & dollars go](#where-your-clicks--dollars-go) (Ecosia, Planet Wild, lighter AI)
 
 **Fai + The Living World**
 - [Fai + Farming](#fai--farming) · [Fai + Wilderness](#fai--wilderness-restoration--biodiversity) · [Fai + Mutual aid](#fai--mutual-aid--social-justice)
@@ -34,6 +34,8 @@ title: Practical Grovetending
 *Things people can do with their hands in dirt. DIY sustainability, biodiversity conservation, mutual aid infrastructure, and environmental resilience — integrated into the physical world.*
 
 This is a living resource list. If you know something that belongs here, [bring it](contribute.md).
+
+**Tired or broke?** Start with the [Burnout's Guide to Tending](burnout-guide.md).
 
 ---
 
@@ -264,6 +266,7 @@ These mountains have been spinning and weaving for centuries. The heritage is al
 
 *Design with the land, not against it. Free resources for beginners.*
 
+- **[The Oldest Tending](ground/indigenous-land-stewardship.md)** — where much of this comes from: Indigenous food forests, companion planting and good fire, by region, with the peoples who lead it
 - **[Oregon State University: free Introduction to Permaculture](https://workspace.oregonstate.edu/osu-permaculture-design)** — covers site analysis, watershed restoration, and core principles
 - **[NCAT/ATTRA: Forest Garden Planning](https://www.ncat.org/wp-content/uploads/2025/12/introduction-to-forest-garden-planning.pdf)** — free primer from the National Center for Appropriate Technology
 - **[Grocycle: How to Design a Forest Garden](https://grocycle.com/cat/permaculture)** — beginner-friendly walkthrough of the seven layers
@@ -419,6 +422,27 @@ As of 2026, more than 75 data center projects worth roughly $130 billion have be
 - **[Pacific Institute: AI Data Centers issue brief (PDF)](https://pacinst.org/wp-content/uploads/2026/09/Issue-Brief_AI-Data-Centers-2026_Final.pdf)** — water impact analysis and policy recommendations
 
 **What to do with this information:** If a data center is proposed in your area, check these trackers for comparable facilities, their water usage, and what other communities did. Bring the data to planning board meetings. The [Living Infrastructure Project](living-infrastructure.md) includes model permit language and a community protection blueprint you can hand directly to your local government.
+
+---
+
+## Where your clicks & dollars go
+
+*Small habits that send a little money toward trees and wild places. Each has a catch, so here's both.*
+
+- **[Ecosia](https://www.ecosia.org)**: a free search engine that spends its profits on climate work. It [reports](https://blog.ecosia.org/2026-year-in-review) 32 million trees and €13.8 million for planting projects in 2026.
+  - *The catch:* the money comes from **ad clicks**, not from every search. Its AI answers are optional, and critics say it [hasn't shown](https://ketanjoshi.co/2025/12/14/ecosias-green-ai-false-hope-for-corrosive-tech/) how green they really are. You can [turn the AI off](https://blog.ecosia.org/ai-free-search/).
+- **[Planet Wild](https://planetwild.com)**: a paid membership, from about €6 a month, that funds a rewilding project each month and sends you a video of it. It publishes [financial reports](https://planetwild.com/transparency) every quarter.
+  - *The catch:* members choose whether their money goes to projects or to helping Planet Wild grow. If you want it all on the ground, check that setting.
+- **Or give straight to the people doing the work.** If you have a few dollars, a [land trust, tribal program or Indigenous-led group](ground/indigenous-land-stewardship.md) near you can often do more with them.
+
+**If you use AI, use less of it per question:**
+
+- **Pick the smallest model that can do the job.** In [one study](http://www.ucl.ac.uk/news/2025/jul/practical-changes-could-reduce-ai-energy-demand-90), small models made for one task used 15 to 50 times less energy than a general one, and did about as well. Shorter questions and answers help too.
+- **Be choosy about video and images.** They usually take far more energy than text.
+- **See an estimate.** The [EcoLogits calculator](https://calculator.ecologits.ai/) is free and open source. [AI Energy Score](https://huggingface.github.io/AIEnergyScore) gives open models one to five stars.
+- **Be wary of "green AI"** that doesn't publish its numbers.
+
+Personal habits are good, and they won't fix this alone. How data centers get built matters far more. That's what the [Living Infrastructure Project](living-infrastructure.md) is for.
 
 ---
 

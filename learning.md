@@ -48,6 +48,7 @@ More hands-on guides are in [Practical Grovetending](practical-grovetending.md).
 ## Learning from nature's designs
 
 - **[AskNature](https://asknature.org/)**: a free library of how living things solve problems, from the Biomimicry Institute.
+- **[The Oldest Tending](ground/indigenous-land-stewardship.md)**: Indigenous-led land stewardship by region.
 - **[Building Like the Living World](ground/biomimicry-and-biodegradables.md)**: our own notes on what's working so far.
 
 ## Choosing a school
