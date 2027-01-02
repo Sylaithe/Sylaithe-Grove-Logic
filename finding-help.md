@@ -105,7 +105,7 @@ Call early. Many legal deadlines are short.
 
 ## Immigration
 
-- **[CIMA](https://cimawnc.org/)**: 888-839-2839. Immigrant-led, for Asheville and Hendersonville.
+- **[CIMA](https://www.facebook.com/cimawnc/)**: 888-839-2839. Immigrant-led, for Asheville and Hendersonville.
 - **[Siembra NC](https://www.siembranc.org/la-migra-hotline)**: 336-543-0353. For ICE activity or stolen wages, mainly in central North Carolina.
 - **[Other North Carolina hotlines](https://ncimmigrantrights.org/)** by county.
 - **[Freedom for Immigrants](https://www.freedomforimmigrants.org/hotline)**: from *inside* US detention, dial 9233#. Free, weekdays 11am to 11pm Eastern.
