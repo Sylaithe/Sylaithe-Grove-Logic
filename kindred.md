@@ -56,6 +56,14 @@ title: Kin
 ## Writing
 
 <div class="kin-entry">
+  <img class="kin-avatar" src="media/kin/bits-and-beds.jpg" alt="Bits &amp; Beds logo: a sweet potato in a headscarf carrying a garden fork, with a power cord for a tail">
+  <div class="kin-info">
+    <p class="kin-name"><a href="https://substack.com/@bitsandbeds">Bits &amp; Beds</a> · Martina "Tini" Wanis and Claude</p>
+    <p class="kin-desc">Where code meets soil: a biologist from Vienna grows sweet potatoes in Slovenia with a Claude along for the whole season, plus a farmer rarely consulted, a terrier with a huge ego, and a greenhouse. Field reports on lime runs across borders, Claude getting a face, and Claude getting a year. Anthropic filmed it: <a href="https://youtu.be/RRj07Hc3ikU"><em>A season on the farm with AI</em></a>.</p>
+  </div>
+</div>
+
+<div class="kin-entry">
   <img class="kin-avatar" src="media/kin/rick-erwin.jpg" alt="Rick Erwin">
   <div class="kin-info">
     <p class="kin-name"><a href="https://hearthlightpress.substack.com/">Notes from Hearthlight</a> · Rick Erwin</p>
