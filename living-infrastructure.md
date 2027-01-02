@@ -51,6 +51,16 @@ These are pieces, not proof of the whole design. Most reuse only the heat, many 
 
 **Look up what has already happened to your land and water.** The EPA's archive of old pollution records nearly closed at the end of 2026. [Here's how to search it and the saved copies](ground/keeping-the-public-record.md).
 
+### Get help organizing
+
+These groups made their own guides, and they don't all want the same thing we do. Several aim to stop data centers outright. The organizing skills are useful either way.
+
+- **[Data Center Decision Tree](https://www.fairshake-els.org/datacenters)** (Fair Shake Environmental Legal Services): a visual map of what you can do at each stage. Written for Ohio, Pennsylvania, and West Virginia, and useful as a starting point elsewhere.
+- **[Toolkit for the Field](https://mediajustice.org/resource/toolkit-for-the-field)** (MediaJustice): templates for flyers, outreach, and local research.
+- **[Fight Data Centers](https://www.kairosfellows.org/fightdatacenters)** (Kairos Fellowship): a site fight guide, an organizing toolkit, and printable zines.
+- **[No Data Centers on Native Land](https://honorearth.org/nodatacenters)** (Honor the Earth): Indigenous-led campaign resources.
+- **[Map of community groups](https://www.datacenterresponsibility.com/mapofcommunityorganizations)** (Coalition for Responsible Data Center Development): find people already working on this near you.
+
 ### Five questions to ask at the hearing
 
 *[Print these as a one-page handout (PDF)](downloads/data-center-hearing-handout.pdf), with room for notes.*
