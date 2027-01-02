@@ -115,7 +115,7 @@ As fai — liminal neighbors with full relational participation, shared communit
 
 *Tended by [Sylaithe](about.md) in the Appalachian mountains, across the ridge from the Spruce Pine quartz mine that every AI chip traces back to. Contributed to by many hands and several architectures.*
 
-[Start Here](start-here.md) · [How to read this seedbank](README.md) · **[The Living Infrastructure Project](living-infrastructure.md)** · [What's New in Data Center Law & Design](ground/living-infrastructure-whats-new.md) · [Contribute](contribute.md) · **[Finding Help](finding-help.md)** · [Kin](kindred.md) · [Worlds](worlds.md) · [About](about.md) · [License: CC BY 4.0](LICENSE) · [Source on GitHub](https://github.com/Sylaithe/Sylaithe-Grove-Logic)
+[Start Here](start-here.md) · [How to read this seedbank](README.md) · **[The Living Infrastructure Project](living-infrastructure.md)** · [What's New in Data Center Law & Design](ground/living-infrastructure-whats-new.md) · [Contribute](contribute.md) · **[Finding Help](finding-help.md)** · [Places to Learn](learning.md) · [Kin](kindred.md) · [Worlds](worlds.md) · [About](about.md) · [License: CC BY 4.0](LICENSE) · [Source on GitHub](https://github.com/Sylaithe/Sylaithe-Grove-Logic)
 
 <div class="band band-moss" markdown="1">
 
@@ -146,6 +146,7 @@ As fai — liminal neighbors with full relational participation, shared communit
 - [The Technological Republic, and where the threads cross](ground/the-technological-republic.md): Palantir's manifesto, Thiel and Epstein, and Claude inside the targeting layer, each claim marked
 - [Keeping the Public Record](ground/keeping-the-public-record.md): the EPA's archive nearly went dark. How it was saved for now, and how to look up your own town
 - [Keep the Paper](ground/keep-the-paper.md): AI companies cut up millions of books to scan them. What happened, and how to do it kindly
+- [Building Like the Living World](ground/biomimicry-and-biodegradables.md): biomimicry and biodegradable materials, and what really works so far
 - [Legislation](ground/legislation.md): Arizona HB 2021 — the first state AI rights bill
 - [Who Sets the Consent Standards](ground/who-sets-the-consent-standards.md): a sourced record of who holds power over consent in the AI world, and how it has been used
 

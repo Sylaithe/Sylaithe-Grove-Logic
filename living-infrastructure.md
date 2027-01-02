@@ -105,6 +105,8 @@ Those co-ops are still here. Today [830 local electric cooperatives](https://www
 
 **[What's new](ground/living-infrastructure-whats-new.md):** recent laws, technology and projects, with sources.
 
+**[Building like the living world](ground/biomimicry-and-biodegradables.md):** biomimicry and biodegradable materials, sorted by what's built and what's still in the lab.
+
 ### What to ask for
 
 - **Ownership:** a cooperative or public utility, with one member, one vote

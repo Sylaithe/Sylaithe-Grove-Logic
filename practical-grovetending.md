@@ -102,6 +102,7 @@ This is a living resource list. If you know something that belongs here, [bring 
 
 - **[National Geographic: how to forage food safely](https://nationalgeographic.com/environment/article/foraging-food-safely-wilderness)** — grounded overview covering safety, ethics, and getting started
 - **[Chestnut School of Herbal Medicine: Wildcrafting for Future Generations](https://chestnutherbs.com/wildcrafting/)** — Appalachian-based guide to sustainable medicinal herb harvesting
+- **[Places to Learn](learning.md)** — herbalism schools, forest schools, and land skills, with free and sliding-scale options first
 - **[Robin Greenfield: Foraging Guide for Beginners](https://robingreenfield.org/foraging)** — practical and accessible starting-point guide
 - **[Eatweeds: sustainable foraging and ethical harvesting guidelines](https://www.eatweeds.co.uk/foraging-guidelines)** — detailed principles for how much to take and when
 - **[Field Mag: a modern guide to ethical, sustainable foraging](https://www.fieldmag.com/articles/sustainable-ethical-foraging-guide)** — ethics-first approach
